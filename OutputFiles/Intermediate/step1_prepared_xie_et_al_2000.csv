@@ -1,0 +1,14 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;NA;NA;argentina;China;NA;NA;NA;NA;NA;freshwater-terrestrial;1986, 1990;1986;xie_et_al_2000
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;NA;NA;NA;NA;NA;NA;NA;north america;China;NA;NA;NA;NA;NA;freshwater-terrestrial;1927, 1950, 1955, 1957, 1958;1927;xie_et_al_2000
+Aristichthys nobilis;Aristichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;NA;NA;China;NA;NA;NA;NA;NA;freshwater-marine;1958, 1988;1958;xie_et_al_2000
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;NA;NA;united states;China;NA;NA;NA;NA;NA;freshwater-terrestrial;1911, 1924;1911;xie_et_al_2000
+Ampullaria gigas;Ampullaria gigas;7532642;NA;NA;NA;NA;NA;NA;NA;NA;amazonian basin;China;NA;NA;NA;NA;NA;freshwater;1981, 1984, 1988, 1985, 1992;1981;xie_et_al_2000
+NA;Hemiberlesia pitysophila;NA;NA;NA;NA;NA;NA;NA;NA;NA;japan;China;NA;NA;NA;NA;NA;NA;1983, 1986, 1987, 1990;1983;xie_et_al_2000
+NA;Oracella acuta;NA;NA;NA;NA;NA;NA;NA;NA;NA;georgia;China;NA;NA;NA;NA;NA;NA;1989, 1993;1989;xie_et_al_2000
+Lissorhoptrus oryzophilus;Lissorhoptrus oryzophilus;4290694;NA;NA;NA;NA;NA;NA;NA;NA;north america;China;NA;NA;NA;NA;NA;freshwater-terrestrial;1976, 1988, 1997;1976;xie_et_al_2000
+NA;Phylloxera vitifolii;NA;NA;NA;NA;NA;NA;NA;NA;NA;eastern north america;China;NA;NA;NA;NA;NA;NA;1892;1892;xie_et_al_2000
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;NA;brazil;China;NA;NA;NA;NA;NA;freshwater-terrestrial;1940, 1950, 1986;1940;xie_et_al_2000
+Ageratum conyzoides;Ageratum conyzoides;5401673;NA;NA;NA;NA;NA;NA;NA;NA;mexico;China;NA;NA;NA;NA;NA;freshwater;NA;NA;xie_et_al_2000
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;europe;China;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;xie_et_al_2000
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;south america;China;NA;NA;NA;NA;NA;freshwater-terrestrial;1901, 1994;1901;xie_et_al_2000

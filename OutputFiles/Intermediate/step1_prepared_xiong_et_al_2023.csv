@@ -1,0 +1,32 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;forage grass;NA;plant;south america;China;NA;NA;NA;competition, habitat and ecosystem alteration;NA;freshwater-terrestrial;NA;1930s;xiong_et_al_2023
+Atractosteus spatula;Atractosteus spatula;2346754;NA;NA;NA;NA;NA;ornamental trade;NA;fish;north america;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2010s;xiong_et_al_2023
+Canna indica;Canna indica;8034409;NA;NA;NA;NA;NA;ornamental trade;NA;plant;asia;China;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;2000s;xiong_et_al_2023
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;NA;NA;NA;NA;NA;aquaculture;NA;crustacea;oceania;China;NA;NA;NA;competition;NA;freshwater-terrestrial;NA;2000s;xiong_et_al_2023
+Cirrhinus molitorella;Cirrhinus molitorella;5206449;NA;NA;NA;NA;NA;aquaculture;NA;fish;asia;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2017;xiong_et_al_2023
+Cirrhinus mrigala;Cirrhinus mrigala;5206447;NA;NA;NA;NA;NA;aquaculture;NA;fish;asia;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2017;xiong_et_al_2023
+Clarias gariepinus;Clarias gariepinus;5202793;NA;NA;NA;NA;NA;aquaculture;NA;fish;africa;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2017;xiong_et_al_2023
+Cucumis melo;Cucumis melo;2874570;NA;NA;NA;NA;NA;food;NA;plant;asia;China;NA;NA;NA;NA;NA;freshwater;NA;2010s;xiong_et_al_2023
+Cynodon dactylon;Cynodon dactylon;6109637;NA;NA;NA;NA;NA;ornamental trade;NA;plant;africa;China;NA;NA;NA;NA;NA;freshwater;NA;2010s;xiong_et_al_2023
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;ornamental trade;NA;plant;south america;China;NA;NA;NA;competition, habitat and ecosystem alteration;NA;freshwater-terrestrial;NA;1900s;xiong_et_al_2023
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;biocontrol;NA;fish;north america;China;NA;NA;NA;competition, prey, habitat and ecosystem alteration;NA;freshwater-terrestrial;NA;2000s;xiong_et_al_2023
+Huso dauricus;Huso dauricus;2402100;NA;NA;NA;NA;NA;aquaculture;NA;fish;asia;China;NA;NA;NA;competition, prey;NA;freshwater-marine;NA;2016;xiong_et_al_2023
+Huso huso;Huso huso(?)xAcipenser;2402105;NA;NA;NA;NA;NA;aquaculture;NA;fish;asia;China;NA;NA;NA;competition, prey;NA;freshwater-marine;NA;2016;xiong_et_al_2023
+Hyriopsis schlegeli;Hyriopsis schlegelii;10132747;NA;NA;NA;NA;NA;aquaculture;NA;mollusca;asia;China;NA;NA;NA;hybridization and genetic introgression;NA;freshwater;NA;2000s;xiong_et_al_2023
+Lithobates catesbeianus;Lithobates catesbeiana(Shaw);2427091;NA;NA;NA;NA;NA;aquaculture;NA;amphibian;north america;China;NA;NA;NA;competition, prey;NA;freshwater-terrestrial;NA;1980s;xiong_et_al_2023
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;NA;NA;NA;NA;NA;aquaculture;NA;crustacea;asia;China;NA;NA;NA;competition;NA;freshwater-marine;NA;2000s;xiong_et_al_2023
+Macroclemys temminckii;Macroclemys temminckii;5220318;NA;NA;NA;NA;NA;ornamental trade;NA;reptilian;north america;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2010s;xiong_et_al_2023
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;aquaculture;NA;fish;north america;China;NA;NA;NA;competition, prey;NA;freshwater-terrestrial;NA;2017;xiong_et_al_2023
+Momordica charantia;Momordica charantia;2874581;NA;NA;NA;NA;NA;food;NA;plant;africa;China;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;2010s;xiong_et_al_2023
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;ornamental trade;NA;plant;south america;China;NA;NA;NA;competition, habitat and ecosystem alteration;NA;freshwater-terrestrial;NA;2020;xiong_et_al_2023
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;aquaculture;NA;fish;africa;China;NA;NA;NA;competition, prey, habitat and ecosystem alteration;NA;freshwater;NA;2010s;xiong_et_al_2023
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;aquaculture;NA;fish;africa;China;NA;NA;NA;competition, prey, habitat and ecosystem alteration;NA;freshwater;NA;2010s;xiong_et_al_2023
+Piaractus brachypomus;Piaractus brachypomus;2353225;NA;NA;NA;NA;NA;aquaculture;NA;fish;south america;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2010s;xiong_et_al_2023
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;ornamental trade;NA;plant;south america;China;NA;NA;NA;competition, habitat and ecosystem alteration;NA;freshwater-terrestrial;NA;1700s;xiong_et_al_2023
+Pomacea canaliculata;Pomacea canaliculata;2292582;NA;NA;NA;NA;NA;aquaculture;NA;mollusca;south america;China;NA;NA;NA;competition, host of parasites;NA;freshwater;NA;1980s;xiong_et_al_2023
+Portulaca oleracea;Portulaca oleracea;3084719;NA;NA;NA;NA;NA;medicinal;NA;plant;asia;China;NA;NA;NA;NA;NA;freshwater;NA;2010s;xiong_et_al_2023
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;aquaculture;NA;crustacea;north america;China;NA;NA;NA;competition, habitat and ecosystem alteration, host of parasites;NA;freshwater-terrestrial-marine;NA;1980s;xiong_et_al_2023
+Protopterus annectens;Protopterus annectens;2441257;NA;NA;NA;NA;NA;ornamental trade;NA;fish;africa;China;NA;NA;NA;competition, prey;NA;freshwater;NA;2010s;xiong_et_al_2023
+Sagittaria platyphylla;Sagittaria platyphylla;5329007;NA;NA;NA;NA;NA;ornamental trade;NA;plant;north america;China;NA;NA;NA;competition, habitat and ecosystem alteration;NA;freshwater;NA;2015;xiong_et_al_2023
+Taxodium distichum;Taxodium distichum;2684191;NA;NA;NA;NA;NA;ornamental trade;NA;plant;north america;China;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;2010s;xiong_et_al_2023
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;ornamental trade;NA;reptilian;south america;China;NA;NA;NA;competition, prey;NA;freshwater-terrestrial;NA;2010s;xiong_et_al_2023

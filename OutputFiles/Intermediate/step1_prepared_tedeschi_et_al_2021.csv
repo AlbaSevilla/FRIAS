@@ -1,0 +1,4 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Castor canadensis;Castor canadensis;2439838;NA;rodentia;Castoridae;NA;NA;NA;NA;NA;NA;Germany, Hungary, Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;tedeschi_et_al_2021
+Neovison vison;Neovison vison;5218823;NA;carnivora;Mustelidae;NA;NA;NA;NA;NA;NA;Russia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;tedeschi_et_al_2021
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;rodentia;Cricetidae;NA;NA;NA;NA;NA;NA;Belarus, Italy;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;tedeschi_et_al_2021

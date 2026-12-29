@@ -1,0 +1,127 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Cylindrospermopsis raciborskii;Cylindrospermopsis raciborskii;3219362;NA;NA;NA;NA;NA;NA;NA;NA;java;Brazil;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;pereira_et_al_2018
+Cordylophora caspia;Cordylophora caspia;2266009;NA;NA;NA;NA;NA;NA;NA;hydrozoan;caspian and black sea;Brazil;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;pereira_et_al_2018
+Craspedacusta sowerbii;Craspedacusta sowerbii;4408321;NA;NA;NA;NA;NA;NA;NA;NA;china;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Barbronia weberi;Barbronia weberi;2307447;NA;NA;NA;NA;NA;NA;NA;annelidean;asia;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Camallanus cotti;Camallanus cotti;4556967;NA;NA;NA;NA;NA;NA;NA;nematodean;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Bothriocephalus acheilognathi;Bothriocephalus acheilognathi;7758879;NA;NA;NA;NA;NA;NA;NA;platyhelminthes;china and russia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Diphyllobothrium latum;Diphyllobothrium latum;10442992;NA;NA;NA;NA;NA;NA;NA;NA;europe and asia;Brazil;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;pereira_et_al_2018
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;NA;NA;NA;NA;NA;NA;mollusk;asia;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Corbicula largillierti;Corbicula largillierti;8140432;NA;NA;NA;NA;NA;NA;NA;NA;china;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Helisoma duryi;Helisoma duryi;5189745;NA;NA;NA;NA;NA;NA;NA;NA;usa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Melanoides tuberculata;Melanoides tuberculata;4362965;NA;NA;NA;NA;NA;NA;NA;NA;india;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Physa acuta;Physa acuta;5189806;NA;NA;NA;NA;NA;NA;NA;NA;france;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;NA;zooplankton;australia, asia and africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Daphnia magna;Daphnia magna;2234822;NA;NA;NA;NA;NA;NA;NA;NA;china;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Daphnia similis;Daphnia similis;2234810;NA;NA;NA;NA;NA;NA;NA;NA;china;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Dendrocephalus brasiliensis;Dendrocephalus brasiliensis;5180078;NA;NA;NA;NA;NA;NA;NA;NA;natural from brazil;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Kellicottia bostoniensis;Kellicottia bostoniensis;1002572;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Lernaea cyprinacea;Lernaea cyprinacea;2117035;NA;NA;NA;NA;NA;NA;NA;NA;europe and asia;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Mesocyclops ogunnus;Mesocyclops ogunnus;2116984;NA;NA;NA;NA;NA;NA;NA;NA;africa and asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Dilocarcinus pagei;Dilocarcinus pagei;2224021;NA;NA;NA;NA;NA;NA;NA;crustacean;amazon, paraguay and parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Macrobrachium amazonicum;Macrobrachium amazonicum;2224710;NA;NA;NA;NA;NA;NA;NA;NA;amazon, orinoco and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Macrobrachium jelskii;Macrobrachium jelskii;2224835;NA;NA;NA;NA;NA;NA;NA;NA;amazon, orinoco and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;NA;NA;NA;NA;NA;NA;NA;NA;indo-west pacific;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;NA;NA;NA;usa;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;pereira_et_al_2018
+Ageneiosus ucayalensis;Ageneiosus ucayalensis;2344542;NA;NA;NA;NA;NA;NA;NA;fish;amazon, orinoco, and parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Amatitlania nigrofasciata;Amatitlania nigrofasciata;2370027;NA;NA;NA;NA;NA;NA;NA;NA;central america;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Arapaima gigas;Arapaima gigas;5212877;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Astronotus ocellatus;Astronotus ocellatus;2370243;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Auchenipterus osteomystax;Auchenipterus osteomystax;2344574;NA;NA;NA;NA;NA;NA;NA;NA;prata and tocantins basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Australoheros facetus;Australoheros facetus;2370771;NA;NA;NA;NA;NA;NA;NA;NA;parana basin and rio grande do sul state;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Betta splendens;Betta splendens;2393998;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Brycon cephalus;Brycon cephalus;2353487;NA;NA;NA;NA;NA;NA;NA;NA;upper amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Brycon hilarii;Brycon hilarii;2353507;NA;NA;NA;NA;NA;NA;NA;NA;paraguay river;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Callichthys callichthys;Callichthys callichthys;5202866;NA;NA;NA;NA;NA;NA;NA;NA;cis-andines basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Carassius auratus auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Clarias gariepinus;Clarias gariepinus;5202793;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Colisa lalia;Colisa lalia;5211200;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Colossoma macropomum;Colossoma macropomum;2353152;NA;NA;NA;NA;NA;NA;NA;NA;amazon and orinoco basins;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Corydoras undulatus;Corydoras undulatus;2342728;NA;NA;NA;NA;NA;NA;NA;NA;parana basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Crenicichla macrophthalma;Crenicichla macrophthalma;2371041;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;NA;china and russia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;NA;asia and europe;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Danio rerio;Danio rerio;9797255;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Devario malabaricus;Devario malabaricus;2361527;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Franciscodoras marmoratus;Franciscodoras marmoratus;2343829;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Geophagus proximus;Geophagus proximus;5208426;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Geophagus surinamensis;Geophagus surinamensis;5208434;NA;NA;NA;NA;NA;NA;NA;NA;suriname, saramacca, marowijne and amazon rivers;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Gymnocorymbus ternetzi;Gymnocorymbus ternetzi;2353920;NA;NA;NA;NA;NA;NA;NA;NA;paraguay and guapore basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Helostoma temminkii;Helostoma temminkii;2392012;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hemichromis bimaculatus;Hemichromis bimaculatus;2371368;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hoplerythrinus unitaeniatus;Hoplerythrinus unitaeniatus;2352216;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco, parana, amazon, orinoco and magdalena basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hoplias lacerdae;Hoplias lacerdae;2352254;NA;NA;NA;NA;NA;NA;NA;NA;ribeira do iguape basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hoplosternum littorale;Hoplosternum littorale;2342499;NA;NA;NA;NA;NA;NA;NA;NA;cis-andines basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hyphessobrycon eques;Hyphessobrycon eques;2354612;NA;NA;NA;NA;NA;NA;NA;NA;amazon, paraguay and guapore basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Hypophthalmus edentatus;Hypophthalmus edentatus;5201977;NA;NA;NA;NA;NA;NA;NA;NA;amazonas and orinoco basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Laetacara curviceps;Laetacara curviceps;2370406;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Lepomis macrochirus;Lepomis macrochirus;2394503;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Leporinus elongatus;Leporinus elongatus;2355431;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco, prata and parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Leporinus friderici;Leporinus friderici;2355324;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Leporinus macrocephalus;Leporinus macrocephalus;2355378;NA;NA;NA;NA;NA;NA;NA;NA;paraguay basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Lophiosilurus alexandri;Lophiosilurus alexandri;2344122;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Loricariichthys platymetopon;Loricariichthys platymetopon;2339173;NA;NA;NA;NA;NA;NA;NA;NA;prata basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Macropodus opercularis;Macropodus opercularis;5211160;NA;NA;NA;NA;NA;NA;NA;NA;china;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Metynnis maculatus;Metynnis maculatus;2353417;NA;NA;NA;NA;NA;NA;NA;NA;amazon and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Mikrogeophagus altispinosus;Mikrogeophagus altispinosus;2373109;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Mikrogeophagus ramirezi;Mikrogeophagus ramirezi;2373104;NA;NA;NA;NA;NA;NA;NA;NA;colombia and venezuela;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Mylossoma duriventre;Mylossoma duriventre;2352710;NA;NA;NA;NA;NA;NA;NA;NA;amazon, orinoco, parana and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Nannostomus beckfordi;Nannostomus beckfordi;2355627;NA;NA;NA;NA;NA;NA;NA;NA;amazon and negro basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Odontesthes bonariensis;Odontesthes bonariensis;2412370;NA;NA;NA;NA;NA;NA;NA;NA;argentina and prata river;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;pereira_et_al_2018
+Oreochromis macrochir;Oreochromis macrochir;2372347;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Oreochromis urolepis;Oreochromis urolepis;4285689;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pachyurus bonariensis;Pachyurus bonariensis;5212481;NA;NA;NA;NA;NA;NA;NA;NA;uruguay, paraguay and parana;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;NA;NA;NA;NA;NA;NA;costa rica and honduras;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pelvicachromis pulcher;Pelvicachromis pulcher;2372929;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Piaractus brachypomus;Piaractus brachypomus;2353225;NA;NA;NA;NA;NA;NA;NA;NA;amazon and orinoco basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Piaractus mesopotamicus;Piaractus mesopotamicus;2353219;NA;NA;NA;NA;NA;NA;NA;NA;parana and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Plagioscion squamosissimus;Plagioscion squamosissimus;2399821;NA;NA;NA;NA;NA;NA;NA;NA;amazon, orinoco, guianas, paraguay and parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Plagioscion surinamensis;Plagioscion surinamensis;2399816;NA;NA;NA;NA;NA;NA;NA;NA;amazon, magdalena and suriname rivers;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Poecilia latipinna;Poecilia latipinna;5203752;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;pereira_et_al_2018
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;NA;NA;NA;venezuela, barbados, trinidad, guianas and northeasthern brazil;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Poecilia sphenops;Poecilia sphenops;5203748;NA;NA;NA;NA;NA;NA;NA;NA;central to south america;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Poecilia velifera;Poecilia velifera;5203757;NA;NA;NA;NA;NA;NA;NA;NA;central america;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Polycentrus schomburgkii;Polycentrus schomburgkii;2392050;NA;NA;NA;NA;NA;NA;NA;NA;trinidade and coastal rivers of venezuela, guiana, suriname, french guiana and brazil (amapa);Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Prochilodus argenteus;Prochilodus argenteus;2352177;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Prochilodus costatus;Prochilodus costatus;2352169;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Prochilodus lineatus;Prochilodus lineatus;2352154;NA;NA;NA;NA;NA;NA;NA;NA;parana, paraguay and paraiba do sul basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pseudoplatystoma fasciatum;Pseudoplatystoma fasciatum;2338673;NA;NA;NA;NA;NA;NA;NA;NA;amazon, essequibo, orinoco and parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pterodoras granulosus;Pterodoras granulosus;2343967;NA;NA;NA;NA;NA;NA;NA;NA;amazon, guiana, suriname and lower parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pterophyllum scalare;Pterophyllum scalare;5208518;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pygocentrus nattereri;Pygocentrus nattereri;2352479;NA;NA;NA;NA;NA;NA;NA;NA;amazon, parana and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pygocentrus piraya;Pygocentrus piraya;2352472;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Salminus brasiliensis;Salminus brasiliensis;2354769;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco, tocantins, upper parana, amazonas and orinoco basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Satanoperca jurupari;Satanoperca jurupari;5208447;NA;NA;NA;NA;NA;NA;NA;NA;amazon, parana and paraguay basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Satanoperca pappaterra;Satanoperca pappaterra;5208456;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Serrasalmus brandtii;Serrasalmus brandtii;2354138;NA;NA;NA;NA;NA;NA;NA;NA;sao francisco basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Serrasalmus marginatus;Serrasalmus marginatus;2354121;NA;NA;NA;NA;NA;NA;NA;NA;paraguai and lower parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Serrasalmus spilopleura;Serrasalmus spilopleura;2354120;NA;NA;NA;NA;NA;NA;NA;NA;guapore and parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Steindachnerina brevipinna;Steindachnerina brevipinna;2355160;NA;NA;NA;NA;NA;NA;NA;NA;paraguai and lower parana basins;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Tanichthys albonubes;Tanichthys albonubes;5207572;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Coptodon rendalli;Coptodon rendalli;9312593;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Trachelyopterus galeatus;Trachelyopterus galeatus;2344685;NA;NA;NA;NA;NA;NA;NA;NA;north and northeeastern brazil;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Trachydoras paraguayensis;Trachydoras paraguayensis;2344041;NA;NA;NA;NA;NA;NA;NA;NA;lower parana basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Triportheus angulatus;Triportheus angulatus;2353244;NA;NA;NA;NA;NA;NA;NA;NA;amazon basin;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;NA;NA;NA;NA;NA;NA;NA;amphibian;north america;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Trachemys dorbigni;Trachemys dorbigni;2442977;NA;NA;NA;NA;NA;NA;NA;reptiles;south brazil, uruguay and argentina;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;NA;NA;north america;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Ceratophyllum demersum;Ceratophyllum demersum;2882398;NA;NA;NA;NA;NA;NA;NA;macrophytes;unknown;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Echinochloa polystachya;Echinochloa polystachya;2702800;NA;NA;NA;NA;NA;NA;NA;NA;amazon, pantanal and parana river;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;south brazil, uruguay and argentina;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Egeria najas;Egeria najas;5329255;NA;NA;NA;NA;NA;NA;NA;NA;pantanal, bolivia, argentina and uruguay;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;pantanal and amazon;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;NA;NA;NA;NA;NA;NA;asia;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;NA;unknown;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;pereira_et_al_2018
+Salvinia auriculata;Salvinia auriculata;5274861;NA;NA;NA;NA;NA;NA;NA;NA;pantanal and amazon;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018
+Urochloa mutica;Urochloa mutica;2705848;NA;NA;NA;NA;NA;NA;NA;NA;africa;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;pereira_et_al_2018

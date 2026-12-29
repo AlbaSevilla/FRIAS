@@ -1,0 +1,54 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;XX Century;zenni_et_al_2024
+Betta splendens;Betta splendens;2393998;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2005;zenni_et_al_2024
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1920 - 1929;zenni_et_al_2024
+Ceratium furcoides;Ceratium furcoides;5424753;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2007;zenni_et_al_2024
+Clarias gariepinus;Clarias gariepinus;5202793;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1986;zenni_et_al_2024
+Coptodon rendalli;Coptodon rendalli;9312593;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1951;zenni_et_al_2024
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1970;zenni_et_al_2024
+Corbicula largillierti;Corbicula largillierti;8140432;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Cordylophora caspia;Cordylophora caspia;2266009;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1971;zenni_et_al_2024
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1882;zenni_et_al_2024
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2000;zenni_et_al_2024
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2021;zenni_et_al_2024
+Helostoma temminckii;Helostoma temminckii;2392012;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2007;zenni_et_al_2024
+Heterotilapia buttikoferi;Heterotilapia buttikoferi;9466990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2012;zenni_et_al_2024
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2005;zenni_et_al_2024
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1983;zenni_et_al_2024
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1979;zenni_et_al_2024
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1971;zenni_et_al_2024
+Kellicottia bostoniensis;Kellicottia bostoniensis;1002572;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1997;zenni_et_al_2024
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1966;zenni_et_al_2024
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1998;zenni_et_al_2024
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1978;zenni_et_al_2024
+Macropodus opercularis;Macropodus opercularis;5211160;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2001;zenni_et_al_2024
+Mesocyclops ogunnus;Mesocyclops ogunnus;2116984;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1922;zenni_et_al_2024
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2000;zenni_et_al_2024
+Nymphaea maculata;Nymphaea maculata;8004446;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Nymphoides indica;Nymphoides indica;5341503;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1816;zenni_et_al_2024
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1913;zenni_et_al_2024
+Oreochromis macrochir;Oreochromis macrochir;2372347;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;Decade of 1960;zenni_et_al_2024
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1933;zenni_et_al_2024
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2003;zenni_et_al_2024
+Pelvicachromis pulcher;Pelvicachromis pulcher;2372929;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2006;zenni_et_al_2024
+Physella acuta;Physella acuta;5189806;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1966;zenni_et_al_2024
+NA;Piaractus mesopotamicus;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2007;zenni_et_al_2024
+Poecilia sphenops;Poecilia sphenops;5203748;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2001;zenni_et_al_2024
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Rhithropanopeus harrisii;Rhithropanopeus harrisii;2227663;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1998;zenni_et_al_2024
+Sidneioides peregrinus;Sidneioides peregrinus;6486659;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Silurus glanis;Silurus glanis;2337607;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2006;zenni_et_al_2024
+Sus scrofa;Sus scrofa;7705930;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;1864;zenni_et_al_2024
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;NA;zenni_et_al_2024
+Trichopodus trichopterus;Trichopodus trichopterus;5211169;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2001;zenni_et_al_2024
+Trichopsis vittata;Trichopsis vittata;5211201;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2014;zenni_et_al_2024
+Urochloa arrecta;Urochloa arrecta;2705837;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;NA;zenni_et_al_2024
+Urochloa dictyoneura;Urochloa dictyoneura;4150823;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;Decade of 1970;zenni_et_al_2024
+Urochloa mutica;Urochloa mutica;2705848;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;XIV Century;zenni_et_al_2024
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;1950;zenni_et_al_2024
+Xiphophorus hellerii;Xiphophorus hellerii;8246728;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;Decade of 1990;zenni_et_al_2024
+Xiphophorus maculatus;Xiphophorus maculatus;2350164;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2001;zenni_et_al_2024
+Xiphophorus variatus;Xiphophorus variatus;2350220;NA;NA;NA;NA;NA;NA;NA;NA;NA;Brazil;NA;NA;NA;NA;NA;freshwater;NA;2007;zenni_et_al_2024

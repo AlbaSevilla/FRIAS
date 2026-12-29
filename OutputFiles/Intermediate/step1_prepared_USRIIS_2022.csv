@@ -1,0 +1,556 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Acanthogobius flavimanus;Acanthogobius flavimanus;2375974;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1963;1963;USRIIS_2022
+Acorus calamus;Acorus calamus;2873769;Plantae;acorales;Acoraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1968;1968;USRIIS_2022
+Aedes albopictus;Aedes albopictus;1651430;Animalia;diptera;Culicidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1902, 1985;1902;USRIIS_2022
+Aedes japonicus;Aedes japonicus;1652212;Animalia;diptera;Culicidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2004, 1998;2004;USRIIS_2022
+Ageratum conyzoides;Ageratum conyzoides;5401673;Plantae;asterales;Asteraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1825;1825;USRIIS_2022
+Aldrovanda vesiculosa;Aldrovanda vesiculosa;3190715;Plantae;caryophyllales;Droseraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Alisma lanceolatum;Alisma lanceolatum;2865125;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Alisma plantago-aquatica;Alisma plantago-aquatica;2865100;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Alona cambouei;Alona cambouei;5800916;Animalia;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Alopochen aegyptiaca;Alopochen aegyptiaca;2498252;Animalia;anseriformes;Anatidae;chordata;aves;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1877;1877;USRIIS_2022
+Alosa sapidissima;Alosa sapidissima;2412661;Animalia;clupeiformes;Clupeidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1891;1891;USRIIS_2022
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;Plantae;caryophyllales;Amaranthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Alysicarpus vaginalis;Alysicarpus vaginalis;2948605;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1909;1909;USRIIS_2022
+Ammannia coccinea;Ammannia coccinea;3188711;Plantae;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1977;1977;USRIIS_2022
+Amphilophus citrinellus;Amphilophus citrinellus;2370102;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1976;1976;USRIIS_2022
+Amphilophus labiatus;Amphilophus labiatus;2370147;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Amynthas corticis;Amynthas corticis;2307610;Animalia;opisthopora;Megascolecidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1919;1919;USRIIS_2022
+Andropogon bicornis;Andropogon bicornis;2706079;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Anguillicoloides crassus;Anguillicoloides crassus;4346612;Animalia;spirurida;Anguillicolidae;nematoda;secernentea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1995;1995;USRIIS_2022
+Apalone spinifera;Apalone spinifera;2442680;Animalia;testudines;Trionychidae;chordata;reptilia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1995;1995;USRIIS_2022
+Aponogeton distachyos;Aponogeton distachyos;5328593;Plantae;alismatales;Aponogetonaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Aporrectodea caliginosa;Aporrectodea caliginosa;2307759;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1956, 1892;1956;USRIIS_2022
+Aporrectodea limicola;Aporrectodea limicola;4410778;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1981;1981;USRIIS_2022
+Archocentrus nigrofasciatus;Archocentrus nigrofasciatus;2370027;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1963;1963;USRIIS_2022
+Archocentrus spilurus;Archocentrus spilurus;2370311;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1984;1984;USRIIS_2022
+Argulus japonicus;Argulus japonicus;2114151;Animalia;arguloida;Argulidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2003, 1989;2003;USRIIS_2022
+Arum italicum;Arum italicum;5330661;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;USRIIS_2022
+Arundo donax;Arundo donax;2703041;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1909, 1700;1909;USRIIS_2022
+Ascocotyle tenuicollis;Ascocotyle tenuicollis;8213253;Animalia;opisthorchiida;Heterophyidae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1993;1993;USRIIS_2022
+Asellus hilgendorfii;Asellus hilgendorfii;5176426;Animalia;isopoda;Asellidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1978;1978;USRIIS_2022
+Astatotilapia calliptera;Astatotilapia calliptera;2371453;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1998;1998;USRIIS_2022
+Astronotus ocellatus;Astronotus ocellatus;2370243;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1952, 1960;1952;USRIIS_2022
+Asystasia gangetica;Asystasia gangetica;3173254;Plantae;lamiales;Acanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Azolla caroliniana;Azolla caroliniana;2650105;Plantae;salviniales;Azollaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1985;1985;USRIIS_2022
+Azolla filiculoides;Azolla filiculoides;2650107;Plantae;salviniales;Azollaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1937;1937;USRIIS_2022
+Azolla pinnata;Azolla pinnata;2650106;Plantae;salviniales;Azollaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2002;2002;USRIIS_2022
+Baldellia ranunculoides;Baldellia ranunculoides;2864546;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Barbronia weberi;Barbronia weberi;2307447;Animalia;euhirudinea;Salifidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Batillaria attramentaria;Batillaria attramentaria;2300712;Animalia;neotaenioglossa;Batillariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1925;1925;USRIIS_2022
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;Fungi;rhizophydiales;undefined;chytridiomycota;chytridiomycetes;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Belonesox belizanus;Belonesox belizanus;2350149;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1957;1957;USRIIS_2022
+Bithynia tentaculata;Bithynia tentaculata;2299854;Animalia;littorinimorpha;Bithyniidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1871;1871;USRIIS_2022
+Blyxa aubertii;Blyxa aubertii;2865952;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Boccardiella ligerica;Boccardiella ligerica;2321001;Animalia;spionida;Spionidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1935;1935;USRIIS_2022
+Bosmina coregoni;Bosmina coregoni;2234705;Animalia;diplostraca;Bosminidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1966;1966;USRIIS_2022
+Bosmina meridionalis;Bosmina meridionalis;5800906;Animalia;diplostraca;Bosminidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Brachionus forficula;Brachionus forficula;4984093;Animalia;ploima;Brachionidae;rotifera;monogonta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1998;1998;USRIIS_2022
+Brachydeutera hebes;Brachydeutera hebes;1618197;Animalia;diptera;Ephydridae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Branchiodrilus hortensis;Branchiodrilus hortensis;4812260;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Branchiura sowerbyi;Branchiura sowerbyi;2308574;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1930;1930;USRIIS_2022
+Brassica rapa;Brassica rapa;7903057;Plantae;brassicales;Brassicaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1925, 1909;1925;USRIIS_2022
+Bruguiera sexangula;Bruguiera sexangula;6370882;Plantae;malpighiales;Rhizophoraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1922;1922;USRIIS_2022
+Bryocyclops anninae;Bryocyclops anninae;2116763;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Bryocyclops muscicola;Bryocyclops muscicola;2116762;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1999;1999;USRIIS_2022
+Bulbostylis capillaris;Bulbostylis capillaris;5292341;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1911;1911;USRIIS_2022
+Butomus umbellatus;Butomus umbellatus;2864467;Plantae;alismatales;Butomaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1905;1905;USRIIS_2022
+Bythotrephes longimanus;Bythotrephes longimanus;2234644;Animalia;diplostraca;Cercopagididae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1984;1984;USRIIS_2022
+Cabomba palaeformis;Cabomba palaeformis;3986532;Plantae;nymphaeales;Cabombaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Caenis nigropunctata;Caenis nigropunctata;6932820;Animalia;ephemeroptera;Caenidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Caesalpinia pulcherrima;Caesalpinia pulcherrima;2958715;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Caiman crocodilus;Caiman crocodilus;8953936;Animalia;crocodilia;Alligatoridae;chordata;reptilia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1955;1955;USRIIS_2022
+Callitriche brutia;Callitriche brutia;8402883;Plantae;lamiales;Plantaginaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Camallanus cotti;Camallanus cotti;4556967;Animalia;camallanida;Camallanidae;nematoda;chromadorea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1994;1994;USRIIS_2022
+Canna indica;Canna indica;8034409;Plantae;zingiberales;Cannaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1817;1817;USRIIS_2022
+Caperonia castaneifolia;Caperonia castaneifolia;3054965;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Caperonia palustris;Caperonia palustris;3055012;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Carassius auratus;Carassius auratus;4286942;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1900, 1680;1900;USRIIS_2022
+Carassius langsdorfii;Carassius langsdorfii;4837765;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cardamine hirsuta;Cardamine hirsuta;3046258;Plantae;brassicales;Brassicaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1840;1840;USRIIS_2022
+Carex longii;Carex longii;2729850;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Caridina brevirostris;Caridina brevirostris;5863005;Animalia;decapoda;Atyidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Caridina weberi;Caridina weberi;5178419;Animalia;decapoda;Atyidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cenchrus clandestinus;Cenchrus clandestinus;5828201;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Cenchrus purpureus;Cenchrus purpureus;5828220;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Centella asiatica;Centella asiatica;3034128;Plantae;apiales;Apiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1909;1909;USRIIS_2022
+Centrocestus formosanus;Centrocestus formosanus;4415375;Animalia;plagiochiida;Heterophyidae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Centrosema molle;Centrosema molle;2965010;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Ceratophyllum demersum;Ceratophyllum demersum;2882398;Plantae;ceratophyllales;Ceratophyllaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1934;1934;USRIIS_2022
+Cercopagis pengoi;Cercopagis pengoi;2234642;Animalia;diplostraca;Cercopagididae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1998;1998;USRIIS_2022
+Cercyon laminatus;Cercyon laminatus;1034447;Animalia;coleoptera;Hydrophilidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Ceriodaphnia cornuta;Ceriodaphnia cornuta;2234853;Animalia;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Ceriodaphnia dubia;Ceriodaphnia dubia;2234860;Animalia;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Channa argus;Channa argus;4284921;Animalia;perciformes;Channidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2002;2002;USRIIS_2022
+Channa maculata;Channa maculata;2391554;Animalia;perciformes;Channidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;Animalia;decapoda;Parastacidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2018;2018;USRIIS_2022
+Chitala ornata;Chitala ornata;2402260;Animalia;osteoglossiformes;Notopteridae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1994;1994;USRIIS_2022
+Chlamydotheca unispinosa;Chlamydotheca unispinosa;1029052;Animalia;podocopida;Cyprididae;arthropoda;ostracoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Chydorus sphaericus;Chydorus sphaericus;2234958;Animalia;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Cichla ocellaris;Cichla ocellaris;5208153;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1957, 1964;1957;USRIIS_2022
+Cichlasoma bimaculatum;Cichlasoma bimaculatum;2371933;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1965;1965;USRIIS_2022
+Cichlasoma dimerus;Cichlasoma dimerus;2371909;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2000;2000;USRIIS_2022
+Cichlasoma salvini;Cichlasoma salvini;9321404;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1980;1980;USRIIS_2022
+Cipangopaludina chinensis;Cipangopaludina chinensis;9738098;Animalia;architaenioglossa;Viviparidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1900, 1911;1900;USRIIS_2022
+Clarias batrachus;Clarias batrachus;5202683;Animalia;siluriformes;Clariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1965;1965;USRIIS_2022
+Clarias fuscus;Clarias fuscus;5202694;Animalia;siluriformes;Clariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1900;1900;USRIIS_2022
+Coccocypselum hirsutum;Coccocypselum hirsutum;2906875;Plantae;gentianales;Rubiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cocos nucifera;Cocos nucifera;2735117;Plantae;arecales;Arecaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;USRIIS_2022
+Cognettia sphagnetorum;Cognettia sphagnetorum;2308302;Animalia;enchytraeida;Enchytraeidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1989;1989;USRIIS_2022
+Commelina diffusa;Commelina diffusa;2764202;Plantae;commelinales;Commelinaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1835;1835;USRIIS_2022
+Coptodon zillii;Coptodon zillii;2370703;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1964;1964;USRIIS_2022
+Corbicula fluminea;Corbicula fluminea;8190231;Animalia;veneroida, venerida;Corbiculidae, Cyrenidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1935;1935;USRIIS_2022
+Corbicula largillierti;Corbicula largillierti;8140432;Animalia;veneroida;Corbiculidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2002;2002;USRIIS_2022
+Cordylophora caspia;Cordylophora caspia;2266009;Animalia;anthoathecatae;Oceanidae;cnidaria;hydrozoa;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1967, 1870;1967;USRIIS_2022
+Corydoras aeneus;Corydoras aeneus;2342606;Animalia;siluriformes;Callichthyidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1984;1984;USRIIS_2022
+Cotula coronopifolia;Cotula coronopifolia;3112110;Plantae;asterales;Asteraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1932, 1968;1932;USRIIS_2022
+Craspedacusta sowerbii;Craspedacusta sowerbii;4408321;Animalia;limnomedusae;Olindiidae;cnidaria;hydrozoa;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1916;1916;USRIIS_2022
+Crassostrea gigas;Crassostrea gigas;7820753;Animalia;ostreoida;Ostreidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1938, 1915;1938;USRIIS_2022
+Crotalaria incana;Crotalaria incana;2942375;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1895;1895;USRIIS_2022
+Crotalaria pallida;Crotalaria pallida;8260433;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1965;1965;USRIIS_2022
+Crotalaria retusa;Crotalaria retusa;2942610;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1919;1919;USRIIS_2022
+Croton argenteus;Croton argenteus;3054483;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Croton trinitatis;Croton trinitatis;3058861;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1963;1963;USRIIS_2022
+Cucumis melo;Cucumis melo;2874570;Plantae;cucurbitales;Cucurbitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cucurbita maxima;Cucurbita maxima;2874515;Plantae;cucurbitales;Cucurbitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Culex pipiens;Culex pipiens;1652991;Animalia;diptera;Culicidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Cuphea carthagenensis;Cuphea carthagenensis;3188685;Plantae;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1855;1855;USRIIS_2022
+Cyclestheria hislopi;Cyclestheria hislopi;2234686;Animalia;diplostraca;Cyclestheriidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cyclops strenuus;Cyclops strenuus;2116860;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1967;1967;USRIIS_2022
+Cyclotella atomus;Cyclotella atomus;3193108;Chromista;thalassiosirales;Stephanodiscaceae;ochrophyta;bacillariophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1964;1964;USRIIS_2022
+Cyclotella pseudostelligera;Cyclotella pseudostelligera;3193247;Chromista;thalassiosirales;Stephanodiscaceae;ochrophyta;bacillariophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1935;1935;USRIIS_2022
+Cygnus olor;Cygnus olor;2498343;Animalia;anseriformes;Anatidae;chordata;aves;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1890;1890;USRIIS_2022
+Cylindrospermopsis raciborskii;Cylindrospermopsis raciborskii;3219362;Bacteria;nostocales;Nostocaceae;cyanobacteria;cyanophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;1971;1971;USRIIS_2022
+Cynodon dactylon;Cynodon dactylon;6109637;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1895;1895;USRIIS_2022
+Cyperus aggregatus;Cyperus aggregatus;2713662;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cyperus blepharoleptos;Cyperus blepharoleptos;2710884;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1882;1882;USRIIS_2022
+Cyperus esculentus;Cyperus esculentus;2716226;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1956;1956;USRIIS_2022
+Cyperus haspan;Cyperus haspan;2715828;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1957;1957;USRIIS_2022
+Cyperus involucratus;Cyperus involucratus;NA;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1921, 1877;1921;USRIIS_2022
+Cyperus iria;Cyperus iria;2715729;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cyperus papyrus;Cyperus papyrus;2716311;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1938;1938;USRIIS_2022
+Cyperus prolifer;Cyperus prolifer;2715505;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1947, 1995;1947;USRIIS_2022
+Cyperus rotundus;Cyperus rotundus;2714818;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1850;1850;USRIIS_2022
+Cyperus unioloides;Cyperus unioloides;2730590;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Cyprinus carpio;Cyprinus carpio;4286975;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1831;1831;USRIIS_2022
+Cyprinus rubrofuscus;Cyprinus rubrofuscus;2367196;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2016, 2003;2016;USRIIS_2022
+Dactylogyrus amphibothrium;Dactylogyrus amphibothrium;4412383;Animalia;monopisthocotylea;Dactylogyridae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1992;1992;USRIIS_2022
+Dactylogyrus hemiamphibothrium;Dactylogyrus hemiamphibothrium;4412364;Animalia;monopisthocotylea;Dactylogyridae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1992;1992;USRIIS_2022
+Dactylosternum abdominale;Dactylosternum abdominale;1034043;Animalia;coleoptera;Hydrophilidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;USRIIS_2022
+Dalechampia scandens;Dalechampia scandens;3055569;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;Animalia;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1983;1983;USRIIS_2022
+Dendrobaena octaedra;Dendrobaena octaedra;7772922;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1937, 1821, 1914;1937;USRIIS_2022
+Desmodium incanum;Desmodium incanum;2967060;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1916;1916;USRIIS_2022
+Diaphanosoma brevireme;Diaphanosoma brevireme;5180009;Animalia;diplostraca;Sididae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1960;1960;USRIIS_2022
+Diaphanosoma fluviatile;Diaphanosoma fluviatile;5180005;Animalia;diplostraca;Sididae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1960;1960;USRIIS_2022
+Dichogaster bolaui;Dichogaster bolaui;4410238;Animalia;opisthopora;Acanthodrilidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1901;1901;USRIIS_2022
+Dichogaster saliens;Dichogaster saliens;4410240;Animalia;opisthopora;Acanthodrilidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Digitaria ciliaris;Digitaria ciliaris;5289998;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1903;1903;USRIIS_2022
+Digitaria horizontalis;Digitaria horizontalis;5289958;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Ditylenchus dipsaci;Ditylenchus dipsaci;2283953;Animalia;rhabditida;Anguinidae;nematoda;chromadorea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Dohrniphora cornuta;Dohrniphora cornuta;1548900;Animalia;diptera;Phoridae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;USRIIS_2022
+Dorosoma petenense;Dorosoma petenense;2413553;Animalia;clupeiformes;Clupeidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1958;1958;USRIIS_2022
+Dreissena bugensis;Dreissena bugensis;2287073;Animalia;veneroida;Dreissenidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1991;1991;USRIIS_2022
+Dreissena polymorpha;Dreissena polymorpha;2287072;Animalia;myida;Dreissenidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;USRIIS_2022
+Drepanotrema kermatoides;Drepanotrema kermatoides;2290952;Animalia;basommatophora;Planorbidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1949;1949;USRIIS_2022
+Dunhevedia crassa;Dunhevedia crassa;2234983;Animalia;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Echinochloa colona;Echinochloa colona;6431411;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1864;1864;USRIIS_2022
+Echinochloa crus-pavonis;Echinochloa crus-pavonis;2702804;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;Animalia;amphipoda;Gammaridae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1995;1995;USRIIS_2022
+Egeria densa;Egeria densa;5329263;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1932, 1920;1932;USRIIS_2022
+Eichhornia azurea;Eichhornia azurea;7494501;Plantae;commelinales;Pontederiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1931;1931;USRIIS_2022
+Eichhornia crassipes;Eichhornia crassipes;2765942;Plantae;commelinales;Pontederiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1930, 1893;1930;USRIIS_2022
+Eichhornia paniculata;Eichhornia paniculata;2765966;Plantae;commelinales;Pontederiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Eisenia andrei;Eisenia andrei;5815559;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2020, 1955;2020;USRIIS_2022
+Eisenia fetida;Eisenia fetida;5815560;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1899;1899;USRIIS_2022
+Eiseniella neapolitana;Eiseniella neapolitana;8282211;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Elaphoidella dispersa;Elaphoidella dispersa;2112436;Animalia;harpacticoida;Canthocamptidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Elaphoidella grandidieri;Elaphoidella grandidieri;2112429;Animalia;harpacticoida;Canthocamptidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Eleocharis acutangula;Eleocharis acutangula;2716800;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Eleocharis dulcis;Eleocharis dulcis;2717712;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;1961;1961;USRIIS_2022
+Eleocharis exigua;Eleocharis exigua;2717287;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Eleocharis geniculata;Eleocharis geniculata;2716850;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1909;1909;USRIIS_2022
+Eleocharis schaffneri;Eleocharis schaffneri;2717979;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Eleusine indica;Eleusine indica;2705953;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1940;1940;USRIIS_2022
+Eleutherodactylus planirostris;Eleutherodactylus planirostris;2424089;Animalia;anura;Eleutherodactylidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1992, 1863;1992;USRIIS_2022
+Elodea callitrichoides;Elodea callitrichoides;5329198;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Elodea canadensis;Elodea canadensis;NA;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1982;1982;USRIIS_2022
+Elodea nuttallii;Elodea nuttallii;5329212;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1982;1982;USRIIS_2022
+Enterolobium cyclocarpum;Enterolobium cyclocarpum;2961150;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1917;1917;USRIIS_2022
+Epactophanes richardi;Epactophanes richardi;8348007;Animalia;harpacticoida;Canthocamptidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Epidendrum radicans;Epidendrum radicans;5320619;Plantae;asparagales;Orchidaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Eragrostis bahiensis;Eragrostis bahiensis;2705452;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Eragrostis japonica;Eragrostis japonica;2705394;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1891;1891;USRIIS_2022
+Eriocaulon cinereum;Eriocaulon cinereum;2691022;Plantae;poales;Eriocaulaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Eriocheir sinensis;Eriocheir sinensis;2225776;Animalia;decapoda;Varunidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1991;1991;USRIIS_2022
+Eukerria saltensis;Eukerria saltensis;4410232;Animalia;opisthopora;Ocnerodrilidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1971;1971;USRIIS_2022
+Euphorbia thymifolia;Euphorbia thymifolia;3066919;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Euryhaliotrema anguiforme;Euryhaliotrema anguiforme;8006189;Animalia;dactylogyridea;Ancyrocephalidae;platyhelminthes;monogenea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Exopalaemon modestus;Exopalaemon modestus;9526094;Animalia;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1995;1995;USRIIS_2022
+Festuca rubra;Festuca rubra;2704922;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1912;1912;USRIIS_2022
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;Animalia;sabellida;Serpulidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1937, 1921;1937;USRIIS_2022
+Ficopomatus uschakovi;Ficopomatus uschakovi;2327740;Animalia;sabellida;Serpulidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1997;1997;USRIIS_2022
+Fimbristylis ferruginea;Fimbristylis ferruginea;2708137;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Fimbristylis littoralis;Fimbristylis littoralis;2709087;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Fredericella sultana;Fredericella sultana;1003574;Animalia;plumatellida;Fredericellidae;bryozoa;phylactolaemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1999;1999;USRIIS_2022
+Fundulus grandis;Fundulus grandis;5203686;Animalia;cyprinodontiformes;Fundulidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1905;1905;USRIIS_2022
+Gambusia affinis;Gambusia affinis;2350580;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1905;1905;USRIIS_2022
+Garveia franciscana;Garveia franciscana;2266546;Animalia;anthoathecatae;Bougainvilliidae;cnidaria;hydrozoa;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Gianius aquaedulcis;Gianius aquaedulcis;4410174;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1983;1983;USRIIS_2022
+Girardia dorotocephala;Girardia dorotocephala;5892110;Animalia;neoophora;Dugesiidae;platyhelminthes;trepaxonemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Glandirana rugosa;Glandirana rugosa;2427326;Animalia;anura;Ranidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1895;1895;USRIIS_2022
+Gliricidia sepium;Gliricidia sepium;8082978;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1917;1917;USRIIS_2022
+Glossiphonia lata;Glossiphonia lata;9463608;Animalia;hirudinida;Glossiphoniidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Glyceria maxima;Glyceria maxima;2705484;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1941;1941;USRIIS_2022
+Grandidierella japonica;Grandidierella japonica;2219149;Animalia;amphipoda;Aoridae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1996, 1975;1996;USRIIS_2022
+Gymnocephalus cernua;Gymnocephalus cernua;5209574;Animalia;perciformes;Percidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1986;1986;USRIIS_2022
+Gyrodactylus anguillae;Gyrodactylus anguillae;5892489;Animalia;monopisthocotylea;Gyrodactylidae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1977;1977;USRIIS_2022
+Haplorchis pumilio;Haplorchis pumilio;4414202;Animalia;plagiochiida;Heterophyidae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;2014;2014;USRIIS_2022
+Harpacticella paradoxa;Harpacticella paradoxa;2111136;Animalia;harpacticoida;Harpacticidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2000;2000;USRIIS_2022
+Hediste diadroma;Hediste diadroma;2316424;Animalia;phyllodocida;Nereididae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;2009;2009;USRIIS_2022
+Hediste diversicolor;Hediste diversicolor;2316416;Animalia;phyllodocida;Nereididae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1963;1963;USRIIS_2022
+Hedychium coronarium;Hedychium coronarium;7883492;Plantae;zingiberales;Zingiberaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1913, 1959;1913;USRIIS_2022
+Heliconia latispatha;Heliconia latispatha;2760940;Plantae;zingiberales;Heliconiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1942;1942;USRIIS_2022
+Heliotropium indicum;Heliotropium indicum;2925788;Plantae;boraginales;Heliotropiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;USRIIS_2022
+Helminthotheca echioides;Helminthotheca echioides;3141855;Plantae;asterales;Asteraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Helodrilus oculatus;Helodrilus oculatus;4410412;Animalia;opisthopora;Lumbricidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2014;2014;USRIIS_2022
+Helophorus aquaticus;Helophorus aquaticus;1033938;Animalia;coleoptera;Helophoridae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1927;1927;USRIIS_2022
+Helophorus sibiricus;Helophorus sibiricus;4433631;Animalia;coleoptera;Helophoridae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1961;1961;USRIIS_2022
+Hemichromis elongatus;Hemichromis elongatus;2371378;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1991;1991;USRIIS_2022
+Hemichromis letourneuxi;Hemichromis letourneuxi;2371363;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1965;1965;USRIIS_2022
+Hemigrapsus sanguineus;Hemigrapsus sanguineus;2225772;Animalia;decapoda;Varunidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;USRIIS_2022
+Hemimysis anomala;Hemimysis anomala;2220312;Animalia;mysida;Mysidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;2006;2006;USRIIS_2022
+Herichthys carpintis;Herichthys carpintis;2373122;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2012;2012;USRIIS_2022
+Herklotsichthys quadrimaculatus;Herklotsichthys quadrimaculatus;2413096;Animalia;clupeiformes;Clupeidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1972;1972;USRIIS_2022
+Heros severus;Heros severus;5208367;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1980;1980;USRIIS_2022
+Heteranthera reniformis;Heteranthera reniformis;2766151;Plantae;commelinales;Pontederiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2013;2013;USRIIS_2022
+Heterogen japonica;Heterogen japonica;2292566;Animalia;architaenioglossa;Viviparidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1892;1892;USRIIS_2022
+Heteromastus filiformis;Heteromastus filiformis;5197090;Animalia;undefined;Capitellidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1971;1971;USRIIS_2022
+Hirudo medicinalis;Hirudo medicinalis;2308887;Animalia;hirudinida;Hirudinidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Holcus lanatus;Holcus lanatus;2706164;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1906, 1909;1906;USRIIS_2022
+Hoplosternum littorale;Hoplosternum littorale;2342499;Animalia;siluriformes;Callichthyidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1995;1995;USRIIS_2022
+Hydrilla verticillata;Hydrilla verticillata;5329570;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1905;1905;USRIIS_2022
+Hydrocharis morsus-ranae;Hydrocharis morsus-ranae;5329266;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1958;1958;USRIIS_2022
+Hydrochoerus hydrochaeris;Hydrochoerus hydrochaeris;5786666;Animalia;rodentia;Caviidae;chordata;mammalia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1990;1990;USRIIS_2022
+Hydrocleys nymphoides;Hydrocleys nymphoides;2864584;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1875;1875;USRIIS_2022
+Hydrocotyle verticillata;Hydrocotyle verticillata;3034602;Plantae;apiales;Araliaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1817;1817;USRIIS_2022
+Hygrophila polysperma;Hygrophila polysperma;5415355;Plantae;lamiales;Acanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1965;1965;USRIIS_2022
+Hymenocallis littoralis;Hymenocallis littoralis;2860119;Plantae;asparagales;Amaryllidaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Hypomesus nipponensis;Hypomesus nipponensis;2410890;Animalia;osmeriformes;Osmeridae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1959;1959;USRIIS_2022
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1975;1975;USRIIS_2022
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1972;1972;USRIIS_2022
+Hypostomus plecostomus;Hypostomus plecostomus;5202178;Animalia;siluriformes;Loricariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1977;1977;USRIIS_2022
+Hypsophrys nicaraguensis;Hypsophrys nicaraguensis;2370817;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Ichthyocotylurus pileatus;Ichthyocotylurus pileatus;4345512;Animalia;diplostomida;Strigeidae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1929;1929;USRIIS_2022
+Ictalurus punctatus;Ictalurus punctatus;5202520;Animalia;siluriformes;Ictaluridae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1953;1953;USRIIS_2022
+Ipomoea aquatica;Ipomoea aquatica;2928525;Plantae;solanales;Convolvulaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1928, 1981;1928;USRIIS_2022
+Ipomoea triloba;Ipomoea triloba;2928547;Plantae;solanales;Convolvulaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1943;1943;USRIIS_2022
+Iris pseudacorus;Iris pseudacorus;5298231;Plantae;asparagales;Iridaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2006, 1886;2006;USRIIS_2022
+Ischnura ramburii;Ischnura ramburii;1423387;Animalia;odonata;Coenagrionidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1973;1973;USRIIS_2022
+Juncus bufonius;Juncus bufonius;6413649;Plantae;poales;Juncaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1910;1910;USRIIS_2022
+Juncus effusus;Juncus effusus;2701311;Plantae;poales;Juncaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1932;1932;USRIIS_2022
+Juncus tenuis;Juncus tenuis;2702084;Plantae;poales;Juncaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1915;1915;USRIIS_2022
+Justicia carnea;Justicia carnea;3770188;Plantae;lamiales;Acanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Justicia secunda;Justicia secunda;3173080;Plantae;lamiales;Acanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2018;2018;USRIIS_2022
+Karualona karua;Karualona karua;2234910;Animalia;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Kontikia ventrolineata;Kontikia ventrolineata;2502805;Animalia;neoophora;Geoplanidae;platyhelminthes;trepaxonemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Lagerstroemia indica;Lagerstroemia indica;3188725;Plantae;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Lamium amplexicaule;Lamium amplexicaule;2926679;Plantae;lamiales;Lamiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;2011;2011;USRIIS_2022
+Landoltia punctata;Landoltia punctata;2871376;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Latonopsis australis;Latonopsis australis;4418506;Animalia;diplostraca;Sididae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Leberis davidi;Leberis davidi;8115280;Animalia;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Lemna aequinoctialis;Lemna aequinoctialis;2867616;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1990;1990;USRIIS_2022
+Lemna obscura;Lemna obscura;2867608;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1987;1987;USRIIS_2022
+Leonurus sibiricus;Leonurus sibiricus;5341392;Plantae;lamiales;Lamiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;USRIIS_2022
+Lepomis cyanellus;Lepomis cyanellus;2394494;Animalia;perciformes;Centrarchidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Lepomis macrochirus;Lepomis macrochirus;2394503;Animalia;perciformes;Centrarchidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1946;1946;USRIIS_2022
+Leptocaris brevicornis;Leptocaris brevicornis;5166114;Animalia;harpacticoida;Darcythompsoniidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Lernaea cyprinacea;Lernaea cyprinacea;2117035;Animalia;cyclopoida;Lernaeidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1930;1930;USRIIS_2022
+Ligia exotica;Ligia exotica;5175654;Animalia;isopoda;Ligiidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1996, 1878;1996;USRIIS_2022
+Limia vittata;Limia vittata;5203831;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1950;1950;USRIIS_2022
+Limnoithona sinensis;Limnoithona sinensis;2116686;Animalia;cyclopoida;Oithonidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1995;1995;USRIIS_2022
+Limnoithona tetraspina;Limnoithona tetraspina;2116687;Animalia;cyclopoida;Oithonidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1993;1993;USRIIS_2022
+Limnophila sessiliflora;Limnophila sessiliflora;5415001;Plantae;lamiales;Plantaginaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1964;1964;USRIIS_2022
+Lindernia crustacea;Lindernia crustacea;3171892;Plantae;lamiales;Linderniaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1954;1954;USRIIS_2022
+Lindernia diffusa;Lindernia diffusa;5414978;Plantae;lamiales;Linderniaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;Animalia;anura;Ranidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1898;1898;USRIIS_2022
+Lobohalacarus weberi;Lobohalacarus weberi;4337999;Animalia;trombidiformes;Halacaridae;arthropoda;euchelicerata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Lonchocarpus punctatus;Lonchocarpus punctatus;2969116;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Lophopodella carteri;Lophopodella carteri;1003647;Animalia;plumatellida;Lophopodidae;bryozoa;phylactolaemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1987, 1935;1987;USRIIS_2022
+Ludwigia grandiflora;Ludwigia grandiflora;5421039;Plantae;myrtales;Onagraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Ludwigia palustris;Ludwigia palustris;5421025;Plantae;myrtales;Onagraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1934;1934;USRIIS_2022
+Ludwigia peruviana;Ludwigia peruviana;5421024;Plantae;myrtales;Onagraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1894;1894;USRIIS_2022
+Lunularia cruciata;Lunularia cruciata;5286308;Plantae;lunulariales;Lunulariaceae;marchantiophyta;marchantiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1967, 1953;1967;USRIIS_2022
+Lutjanus fulvus;Lutjanus fulvus;2385096;Animalia;perciformes;Lutjanidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1956;1956;USRIIS_2022
+Luziola peruviana;Luziola peruviana;2706177;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Luziola subintegra;Luziola subintegra;4125429;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2007;2007;USRIIS_2022
+Lythrum salicaria;Lythrum salicaria;3188736;Plantae;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2006, 1820;2006;USRIIS_2022
+Macrobrachium lar;Macrobrachium lar;2224565;Animalia;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1956;1956;USRIIS_2022
+Macrobrachium nipponense;Macrobrachium nipponense;2224515;Animalia;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2014;2014;USRIIS_2022
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;Animalia;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1965, 2001;1965;USRIIS_2022
+Macrognathus siamensis;Macrognathus siamensis;5204055;Animalia;synbranchiformes;Mastacembelidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2002;2002;USRIIS_2022
+Macroptilium lathyroides;Macroptilium lathyroides;2945063;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1865;1865;USRIIS_2022
+Macrothrix spinosa;Macrothrix spinosa;4418602;Animalia;diplostraca;Macrothricidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Macrothrix triserialis;Macrothrix triserialis;4667984;Animalia;diplostraca;Macrothricidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Manayunkia speciosa;Manayunkia speciosa;2329463;Animalia;sabellida;Fabriciidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Marionina coatesae;Marionina coatesae;4812557;Animalia;undefined;Enchytraeidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;2001;2001;USRIIS_2022
+Marisa cornuarietis;Marisa cornuarietis;2292586;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1957;1957;USRIIS_2022
+Marsilea minuta;Marsilea minuta;5274876;Plantae;salviniales;Marsileaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;2003;2003;USRIIS_2022
+Marsilea mutica;Marsilea mutica;5613347;Plantae;salviniales;Marsileaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2001;2001;USRIIS_2022
+Marsilea quadrifolia;Marsilea quadrifolia;5274875;Plantae;salviniales;Marsileaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1860;1860;USRIIS_2022
+Mediomastus californiensis;Mediomastus californiensis;2318049;Animalia;undefined;Capitellidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1980;1980;USRIIS_2022
+Megacyclops viridis;Megacyclops viridis;2116908;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1994;1994;USRIIS_2022
+Melanochromis johannii;Melanochromis johannii;2373191;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Melanoides tuberculatus;Melanoides tuberculatus;4362965;Animalia;neotaenioglossa;Thiaridae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1994, 1954;1994;USRIIS_2022
+Melinis repens;Melinis repens;2702504;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;USRIIS_2022
+Mesocyclops aspericornis;Mesocyclops aspericornis;2116978;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Mesocyclops pehpeiensis;Mesocyclops pehpeiensis;2116960;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1987;1987;USRIIS_2022
+Micropterus dolomieu;Micropterus dolomieu;5211250;Animalia;perciformes;Centrarchidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1953;1953;USRIIS_2022
+Micropterus salmoides;Micropterus salmoides;2394563;Animalia;perciformes;Centrarchidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1897;1897;USRIIS_2022
+Mieniplotia scabra;Mieniplotia scabra;7843893;Animalia;undefined;Thiaridae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2006;2006;USRIIS_2022
+Mimosa pigra;Mimosa pigra;2969431;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1953;1953;USRIIS_2022
+Mimosa pudica;Mimosa pudica;2969284;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;Animalia;cypriniformes;Cobitidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1939;1939;USRIIS_2022
+Moina micrura;Moina micrura;2234776;Animalia;diplostraca;Moinidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Momordica charantia;Momordica charantia;2874581;Plantae;cucurbitales;Cucurbitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1909;1909;USRIIS_2022
+Monochoria vaginalis;Monochoria vaginalis;8238520;Plantae;commelinales;Pontederiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1935;1935;USRIIS_2022
+Monopterus albus;Monopterus albus;5204081;Animalia;synbranchiformes;Synbranchidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1900, 1997;1900;USRIIS_2022
+Monopterus cuchia;Monopterus cuchia;5204099;Animalia;synbranchiformes;Synbranchidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2019;2019;USRIIS_2022
+Mugilogobius cavifrons;Mugilogobius cavifrons;2376903;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;USRIIS_2022
+Muntingia calabura;Muntingia calabura;3152036;Plantae;malvales;Muntingiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Murdannia keisak;Murdannia keisak;2764809;Plantae;commelinales;Commelinaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1935;1935;USRIIS_2022
+Musculista senhousia;Musculista senhousia;6531311;Animalia;mytiloida;Mytilidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;marine-freshwater;1955;1955;USRIIS_2022
+Mya arenaria;Mya arenaria;7791733;Animalia;myoida;Myidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1965;1965;USRIIS_2022
+Mylopharyngodon piceus;Mylopharyngodon piceus;2362110;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1975;1975;USRIIS_2022
+Myocastor coypus;Myocastor coypus;4264680;Animalia;rodentia;Myocastoridae;chordata;mammalia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1899;1899;USRIIS_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;Plantae;saxifragales;Haloragaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1919, 1880;1919;USRIIS_2022
+Myriophyllum spicatum;Myriophyllum spicatum;5361760;Plantae;saxifragales;Haloragaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1880;1880;USRIIS_2022
+Myxobolus cerebralis;Myxobolus cerebralis;4579979;Animalia;bivalvulida;Myxobolidae;cnidaria;myxosporea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2007, 1956;2007;USRIIS_2022
+Myzobdella lugubris;Myzobdella lugubris;2307807;Animalia;hirudinida;Piscicolidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1994;1994;USRIIS_2022
+Nagurus cristatus;Nagurus cristatus;2209044;Animalia;isopoda;Trachelipodidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1966;1966;USRIIS_2022
+Najas graminea;Najas graminea;5329404;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Najas guadalupensis;Najas guadalupensis;5329293;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Najas marina;Najas marina;5329324;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1783;1783;USRIIS_2022
+Najas minor;Najas minor;5329434;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1934;1934;USRIIS_2022
+Najas wrightiana;Najas wrightiana;5329424;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1913;1913;USRIIS_2022
+Namalycastis abiuma;Namalycastis abiuma;2315369;Animalia;phyllodocida;Nereididae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Nasturtium microphyllum;Nasturtium microphyllum;9184619;Plantae;brassicales;Brassicaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1910;1910;USRIIS_2022
+Nasturtium officinale;Nasturtium officinale;7701037;Plantae;brassicales;Brassicaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1946, 1847;1946;USRIIS_2022
+Neascus brevicaudatus;Neascus brevicaudatus;2503627;Animalia;strigeatida;Diplostomatidae;platyhelminthes;trematoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1992;1992;USRIIS_2022
+Nelumbo nucifera;Nelumbo nucifera;2882449;Plantae;proteales;Nelumbonaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Neocaridina denticulata;Neocaridina denticulata;2223025;Animalia;decapoda;Atyidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1991;1991;USRIIS_2022
+Neoergasilus japonicus;Neoergasilus japonicus;2110451;Animalia;poecilostomatoida;Ergasilidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1993;1993;USRIIS_2022
+Neogobius melanostomus;Neogobius melanostomus;2379089;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1990;1990;USRIIS_2022
+Neptunia oleracea;Neptunia oleracea;5353534;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Nitokra hibernica;Nitokra hibernica;2111832;Animalia;harpacticoida;Ameiridae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1972;1972;USRIIS_2022
+Nymphaea alba;Nymphaea alba;2882437;Plantae;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Nymphaea caerulea;Nymphaea caerulea;7326947;Plantae;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;1992;1992;USRIIS_2022
+Nymphaea capensis;Nymphaea capensis;8074971;Plantae;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1897;1897;USRIIS_2022
+Nymphaea jamesoniana;Nymphaea jamesoniana;2882430;Plantae;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1982;1982;USRIIS_2022
+Nymphaea lotus;Nymphaea lotus;2882429;Plantae;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2000;2000;USRIIS_2022
+Nymphaea odorata;Nymphaea odorata;2882412;Plantae;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1997;1997;USRIIS_2022
+Nymphoides indica;Nymphoides indica;5341503;Plantae;asterales;Menyanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1983;1983;USRIIS_2022
+Nymphoides peltata;Nymphoides peltata;8810827;Plantae;asterales;Menyanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1882;1882;USRIIS_2022
+Ocnerodrilus occidentalis;Ocnerodrilus occidentalis;4410231;Animalia;opisthopora;Ocnerodrilidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1883;1883;USRIIS_2022
+Odhneripisidium moitessierianum;Odhneripisidium moitessierianum;7983644;Animalia;veneroida;Pisidiidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1895;1895;USRIIS_2022
+Oithona davisae;Oithona davisae;5166638;Animalia;cyclopoida;Oithonidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1963;1963;USRIIS_2022
+Omobranchus ferox;Omobranchus ferox;2396165;Animalia;perciformes;Blenniidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1998;1998;USRIIS_2022
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;Animalia;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1920;1920;USRIIS_2022
+Oplismenus burmannii;Oplismenus burmannii;2705738;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Oreochromis aureus;Oreochromis aureus;2372367;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1960;1960;USRIIS_2022
+Oreochromis macrochir;Oreochromis macrochir;2372347;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1957;1957;USRIIS_2022
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1951, 1961;1951;USRIIS_2022
+Oreochromis niloticus;Oreochromis niloticus;4285694;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1997;1997;USRIIS_2022
+Oreochromis urolepis;Oreochromis urolepis;4285689;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1984;1984;USRIIS_2022
+Oryza sativa;Oryza sativa;2703459;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Osteopilus septentrionalis;Osteopilus septentrionalis;2428083;Animalia;anura;Hylidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1985, 1850;1985;USRIIS_2022
+Ottelia alismoides;Ottelia alismoides;5329515;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Pacifastacus leniusculus;Pacifastacus leniusculus;2226990;Animalia;decapoda;Astacidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1997;1997;USRIIS_2022
+Palaemon elegans;Palaemon elegans;2224979;Animalia;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2010;2010;USRIIS_2022
+Palaemon macrodactylus;Palaemon macrodactylus;2224970;Animalia;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1975;1975;USRIIS_2022
+Palea steindachneri;Palea steindachneri;2442749;Animalia;testudines;Trionychidae;chordata;reptilia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1880;1880;USRIIS_2022
+Pantala hymenaea;Pantala hymenaea;1427861;Animalia;odonata;Libellulidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Parachromis managuensis;Parachromis managuensis;5208202;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1988;1988;USRIIS_2022
+Paracorophium lucasi;Paracorophium lucasi;2217370;Animalia;amphipoda;Corophiidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2000;2000;USRIIS_2022
+Paracyclops poppei;Paracyclops poppei;5166678;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Paramisgurnus dabryanus;Paramisgurnus dabryanus;2368319;Animalia;cypriniformes;Cobitidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2014;2014;USRIIS_2022
+Paranais frici;Paranais frici;2308113;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1975;1975;USRIIS_2022
+Parapoynx diminutalis;Parapoynx diminutalis;1884479;Animalia;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1975;1975;USRIIS_2022
+Parapoynx fluctuosalis;Parapoynx fluctuosalis;1884437;Animalia;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Parkinsonia aculeata;Parkinsonia aculeata;5357217;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1936;1936;USRIIS_2022
+Paspalum conjugatum;Paspalum conjugatum;2705656;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1895;1895;USRIIS_2022
+Paspalum distichum;Paspalum distichum;2705622;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1916;1916;USRIIS_2022
+Paspalum vaginatum;Paspalum vaginatum;8100050;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1936;1936;USRIIS_2022
+Pelodiscus sinensis;Pelodiscus sinensis;5220435;Animalia;testudines;Trionychidae;chordata;reptilia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1880;1880;USRIIS_2022
+Pelvicachromis pulcher;Pelvicachromis pulcher;2372929;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1984;1984;USRIIS_2022
+Phoenicodrilus taste;Phoenicodrilus taste;9553127;Animalia;opisthopora;Ocnerodrilidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1900;1900;USRIIS_2022
+Phragmites australis;Phragmites australis;5290149;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Phyla nodiflora;Phyla nodiflora;5341112;Plantae;lamiales;Verbenaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1980;1980;USRIIS_2022
+Phyllognathopus viguieri;Phyllognathopus viguieri;2111042;Animalia;harpacticoida;Phyllognathopodidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Physa compacta;Physa compacta;3477335;Animalia;basommatophora;Physidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Physella acuta;Physella acuta;5189806;Animalia;basommatophora;Physidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1994;1994;USRIIS_2022
+Physella gyrina;Physella gyrina;5189789;Animalia;basommatophora;Physidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Pila scutata;Pila scutata;7830566;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1969;1969;USRIIS_2022
+Pinellia ternata;Pinellia ternata;8678824;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Pinus patula;Pinus patula;5285090;Plantae;pinales;Pinaceae;tracheophyta;pinopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;1944;1944;USRIIS_2022
+Pisidium amnicum;Pisidium amnicum;2286691;Animalia;sphaeriida;Sphaeriidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1897;1897;USRIIS_2022
+Pisidium henslowanum;Pisidium henslowanum;7857878;Animalia;veneroida;Pisidiidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1916;1916;USRIIS_2022
+Pisidium punctiferum;Pisidium punctiferum;2286703;Animalia;veneroida;Pisidiidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1994;1994;USRIIS_2022
+Pisidium supinum;Pisidium supinum;7403632;Animalia;veneroida;Pisidiidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1959;1959;USRIIS_2022
+Pistia stratiotes;Pistia stratiotes;2870583;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1938;1938;USRIIS_2022
+Planorbella duryi;Planorbella duryi;5189745;Animalia;basommatophora;Planorbidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1994;1994;USRIIS_2022
+Platychirograpsus spectabilis;Platychirograpsus spectabilis;2225793;Animalia;decapoda;Glyptograpsidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1936;1936;USRIIS_2022
+Pleiostachya pruinosa;Pleiostachya pruinosa;2762184;Plantae;zingiberales;Marantaceae;tracheophyta;liliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1940;1940;USRIIS_2022
+Poecilia latipinna;Poecilia latipinna;5203752;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1905;1905;USRIIS_2022
+Poecilia mexicana;Poecilia mexicana;8400492;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1945, 1963;1945;USRIIS_2022
+Poecilia reticulata;Poecilia reticulata;2350050;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1922, 1945;1922;USRIIS_2022
+Poecilia sphenops;Poecilia sphenops;5203748;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1967;1967;USRIIS_2022
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1919, 1909;1919;USRIIS_2022
+Pomacea bridgesii;Pomacea bridgesii;2292581;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1962, 1973;1962;USRIIS_2022
+Pomacea canaliculata;Pomacea canaliculata;2292582;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1989, 1997;1989;USRIIS_2022
+Pomacea diffusa;Pomacea diffusa;8110535;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2003;2003;USRIIS_2022
+Pomacea haustrum;Pomacea haustrum;2292579;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1978;1978;USRIIS_2022
+Pomacea linnaei;Pomacea linnaei;11190970;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Pomacea maculata;Pomacea maculata;7532642;Animalia;architaenioglossa;Ampullariidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1989;1989;USRIIS_2022
+Porcellio laevis;Porcellio laevis;6284535;Animalia;isopoda;Porcellionidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Porcellionides pruinosus;Porcellionides pruinosus;2211355;Animalia;isopoda;Porcellionidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1923;1923;USRIIS_2022
+Porphyrio porphyrio;Porphyrio porphyrio;2474416;Animalia;gruiformes;Rallidae;chordata;aves;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1992;1992;USRIIS_2022
+Portulaca oleracea;Portulaca oleracea;3084719;Plantae;caryophyllales;Portulacaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1817;1817;USRIIS_2022
+Potamocorbula amurensis;Potamocorbula amurensis;2288926;Animalia;myoida;Corbulidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1986;1986;USRIIS_2022
+Potamogeton crispus;Potamogeton crispus;5301162;Plantae;alismatales;Potamogetonaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1865;1865;USRIIS_2022
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;Animalia;neotaenioglossa;Tateidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1995;1995;USRIIS_2022
+Potamothrix bavaricus;Potamothrix bavaricus;2308606;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Potamothrix bedoti;Potamothrix bedoti;2308604;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1978;1978;USRIIS_2022
+Potamothrix moldaviensis;Potamothrix moldaviensis;2308609;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1952;1952;USRIIS_2022
+Potamothrix vejdovskyi;Potamothrix vejdovskyi;2308605;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1965;1965;USRIIS_2022
+Potimirim potimirim;Potimirim potimirim;2223068;Animalia;decapoda;Atyidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1960;1960;USRIIS_2022
+Procambarus clarkii;Procambarus clarkii;2227300;Animalia;decapoda;Cambaridae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;USRIIS_2022
+Propappus volki;Propappus volki;7770832;Animalia;tubificida;Propappidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Proterorhinus semilunaris;Proterorhinus semilunaris;2379245;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1990;1990;USRIIS_2022
+Pseudacris regilla;Pseudacris regilla;2428132;Animalia;anura;Hylidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1960;1960;USRIIS_2022
+Pseudodactylogyrus anguillae;Pseudodactylogyrus anguillae;4343706;Animalia;dactylogyridea;Pseudodactylogyridae;platyhelminthes;monogenea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Pseudodactylogyrus bini;Pseudodactylogyrus bini;4343705;Animalia;dactylogyridea;Pseudodactylogyridae;platyhelminthes;monogenea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Pseudodiaptomus forbesi;Pseudodiaptomus forbesi;2114770;Animalia;calanoida;Pseudodiaptomidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1987;1987;USRIIS_2022
+Pseudodiaptomus inopinus;Pseudodiaptomus inopinus;2114764;Animalia;calanoida;Pseudodiaptomidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1995;1995;USRIIS_2022
+Pseudopolydora kempi;Pseudopolydora kempi;2320983;Animalia;spionida;Spionidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1955;1955;USRIIS_2022
+Pseudopolydora paucibranchiata;Pseudopolydora paucibranchiata;2320993;Animalia;spionida;Spionidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1975;1975;USRIIS_2022
+Pseudosuccinea columella;Pseudosuccinea columella;2291334;Animalia;basommatophora;Lymnaeidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1950;1950;USRIIS_2022
+Psittacula krameri;Psittacula krameri;2479226;Animalia;psittaciformes;Psittacidae;chordata;aves;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1933;1933;USRIIS_2022
+Pterois volitans;Pterois volitans;2334438;Animalia;scorpaeniformes;Scorpaenidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;marine-freshwater;1995;1995;USRIIS_2022
+Pterygoplichthys anisitsi;Pterygoplichthys anisitsi;2339979;Animalia;siluriformes;Loricariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1996;1996;USRIIS_2022
+Pterygoplichthys disjunctivus;Pterygoplichthys disjunctivus;2340003;Animalia;siluriformes;Loricariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1971;1971;USRIIS_2022
+Pterygoplichthys multiradiatus;Pterygoplichthys multiradiatus;2339962;Animalia;siluriformes;Loricariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1985, 1981;1985;USRIIS_2022
+Pterygoplichthys pardalis;Pterygoplichthys pardalis;2339971;Animalia;siluriformes;Loricariidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1997;1997;USRIIS_2022
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;Animalia;passeriformes;Pycnonotidae;chordata;aves;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1965, 1960;1965;USRIIS_2022
+Radix auricularia;Radix auricularia;5189888;Animalia;basommatophora;Lymnaeidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1864;1864;USRIIS_2022
+Rana aurora;Rana aurora;2426808;Animalia;anura;Ranidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1982;1982;USRIIS_2022
+Reductoniscus costulatus;Reductoniscus costulatus;2202641;Animalia;isopoda;Armadillidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1973;1973;USRIIS_2022
+Rhinella marina;Rhinella marina;5216933;Animalia;anura;Bufonidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1932, 1936;1932;USRIIS_2022
+Rhinoclemmys punctularia;Rhinoclemmys punctularia;2443655;Animalia;testudines;Geoemydidae;chordata;reptilia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1996;1996;USRIIS_2022
+Rhinogobius brunneus;Rhinogobius brunneus;2377583;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;2004;2004;USRIIS_2022
+Rhynchospora globularis;Rhynchospora globularis;2721796;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Ricinus communis;Ricinus communis;5380041;Plantae;malpighiales;Euphorbiaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1819;1819;USRIIS_2022
+Ripistes parasita;Ripistes parasita;2308186;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1978;1978;USRIIS_2022
+Rivulus hartii;Rivulus hartii;7924816;Animalia;cyprinodontiformes;Aplocheilidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1967;1967;USRIIS_2022
+Rocio octofasciata;Rocio octofasciata;2369703;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1991, 2009;1991;USRIIS_2022
+Ruellia blechum;Ruellia blechum;5415469;Plantae;lamiales;Acanthaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Sagittaria guayanensis;Sagittaria guayanensis;5329055;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Sagittaria latifolia;Sagittaria latifolia;5328909;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1919;1919;USRIIS_2022
+Sagittaria montevidensis;Sagittaria montevidensis;5329111;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Sagittaria platyphylla;Sagittaria platyphylla;5329007;Plantae;alismatales;Alismataceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1991;1991;USRIIS_2022
+Salmo trutta;Salmo trutta;8215487;Animalia;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1883;1883;USRIIS_2022
+Salsuginus seculus;Salsuginus seculus;4343299;Animalia;dactylogyridea;Ancyrocephalidae;platyhelminthes;monogenea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1975;1975;USRIIS_2022
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;Animalia;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;USRIIS_2022
+Salvinia minima;Salvinia minima;5274860;Plantae;salviniales;Salviniaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1928;1928;USRIIS_2022
+Salvinia molesta;Salvinia molesta;5274863;Plantae;salviniales;Salviniaceae;tracheophyta;polypodiopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1993, 1992;1993;USRIIS_2022
+Samanea saman;Samanea saman;2972960;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1919;1919;USRIIS_2022
+Sander lucioperca;Sander lucioperca;2382155;Animalia;perciformes;Percidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1989;1989;USRIIS_2022
+Sansevieria trifasciata;Sansevieria trifasciata;11041822;Plantae;asparagales;Asparagaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;terrestrial-freshwater;1931;1931;USRIIS_2022
+Sarotherodon melanotheron;Sarotherodon melanotheron;4285710;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1962, 1959;1962;USRIIS_2022
+Sauvagesia erecta;Sauvagesia erecta;5421109;Plantae;malpighiales;Ochnaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1897;1897;USRIIS_2022
+Schizopera borutzkyi;Schizopera borutzkyi;2113475;Animalia;harpacticoida;Diosaccidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;USRIIS_2022
+Schmidtea polychroa;Schmidtea polychroa;5892124;Animalia;neoophora;Dugesiidae;platyhelminthes;trepaxonemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1968;1968;USRIIS_2022
+Schoenoplectus californicus;Schoenoplectus californicus;2711108;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1912;1912;USRIIS_2022
+Schoenoplectus lacustris;Schoenoplectus lacustris;2710941;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Schyzocotyle acheilognathi;Schyzocotyle acheilognathi;7758879;Animalia;bothriocephalidea;Bothriocephalidae;platyhelminthes;cestoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1993, 2001;1993;USRIIS_2022
+Scleria eggersiana;Scleria eggersiana;2712456;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2017;2017;USRIIS_2022
+Scleria microcarpa;Scleria microcarpa;2712277;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2016;2016;USRIIS_2022
+Scolex pleuronectis;Scolex pleuronectis;4344778;Animalia;tetraphyllidea;undefined;platyhelminthes;cestoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1994;1994;USRIIS_2022
+Scutellonema bradys;Scutellonema bradys;2284133;Animalia;rhabditida;Hoplolaimidae;nematoda;chromadorea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1982;1982;USRIIS_2022
+Scylla serrata;Scylla serrata;2225562;Animalia;decapoda;Portunidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1926;1926;USRIIS_2022
+Senna obtusifolia;Senna obtusifolia;2957408;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1940;1940;USRIIS_2022
+Senna occidentalis;Senna occidentalis;2957966;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1836;1836;USRIIS_2022
+Sesbania punicea;Sesbania punicea;2970728;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Setaria parviflora;Setaria parviflora;5289679;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1851;1851;USRIIS_2022
+Simocephalus serrulatus;Simocephalus serrulatus;2234808;Animalia;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Sinocalanus doerrii;Sinocalanus doerrii;4331540;Animalia;calanoida;Centropagidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1995;1995;USRIIS_2022
+Skeletonema potamos;Skeletonema potamos;3193599;Chromista;thalassiosirales;Skeletonemataceae;ochrophyta;bacillariophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1963;1963;USRIIS_2022
+Skeletonema subsalsum;Skeletonema subsalsum;9138018;Chromista;thalassiosirales;Skeletonemataceae;ochrophyta;bacillariophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1973;1973;USRIIS_2022
+Soldanellonyx monardi;Soldanellonyx monardi;4336786;Animalia;trombidiformes;Halacaridae;arthropoda;euchelicerata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Sparganium erectum;Sparganium erectum;7679536;Plantae;poales;Typhaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1995;1995;USRIIS_2022
+Spartina anglica;Spartina anglica;9398259;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;USRIIS_2022
+Spartina densiflora;Spartina densiflora;9258547;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Spartium junceum;Spartium junceum;5355395;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1956;1956;USRIIS_2022
+Sphaerium corneum;Sphaerium corneum;2286709;Animalia;sphaeriida;Sphaeriidae;mollusca;bivalvia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1900;1900;USRIIS_2022
+Sphaeroma walkeri;Sphaeroma walkeri;5176589;Animalia;isopoda;Sphaeromatidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1943;1943;USRIIS_2022
+Sphenoclea zeylanica;Sphenoclea zeylanica;3158672;Plantae;solanales;Sphenocleaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1950;1950;USRIIS_2022
+Spirosperma ferox;Spirosperma ferox;2308512;Animalia;tubificida;Naididae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Stenocypris major;Stenocypris major;4417764;Animalia;podocopida;Cyprididae;arthropoda;ostracoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Stenopelmus rufinasus;Stenopelmus rufinasus;1247584;Animalia;coleoptera;Erirhinidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Stephanella hina;Stephanella hina;4984325;Animalia;plumatellida;Stephanellidae;bryozoa;phylactolaemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1985;1985;USRIIS_2022
+Stephanodiscus binderanus;Stephanodiscus binderanus;3193318;Chromista;thalassiosirales;Stephanodiscaceae;ochrophyta;bacillariophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1930;1930;USRIIS_2022
+Stephanodiscus subtilis;Stephanodiscus subtilis;9366472;Chromista;thalassiosirales;Stephanodiscaceae;ochrophyta;bacillariophyceae;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1946;1946;USRIIS_2022
+Streblospio benedicti;Streblospio benedicti;2321343;Animalia;spionida;Spionidae;annelida;polychaeta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1977;1977;USRIIS_2022
+Stuckenia pectinata;Stuckenia pectinata;7871428;Plantae;alismatales;Potamogetonaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Stylodrilus heringianus;Stylodrilus heringianus;2308015;Animalia;lumbriculida;Lumbriculidae;annelida;clitellata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Synclita obliteralis;Synclita obliteralis;1887087;Animalia;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Synidotea laevidorsalis;Synidotea laevidorsalis;2204780;Animalia;isopoda;Idoteidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1985;1985;USRIIS_2022
+Synidotea laticauda;Synidotea laticauda;2204831;Animalia;isopoda;Idoteidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1897;1897;USRIIS_2022
+Tanichthys albonubes;Tanichthys albonubes;5207572;Animalia;cypriniformes;Cyprinidae;chordata;actinopterygii;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2022;2022;USRIIS_2022
+Tarebia granifera;Tarebia granifera;2300928;Animalia;neotaenioglossa;Thiaridae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1856, 1949;1856;USRIIS_2022
+Tarenaya spinosa;Tarenaya spinosa;3872451;Plantae;brassicales;Cleomaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Telmatogeton japonicus;Telmatogeton japonicus;1450317;Animalia;diptera;Chironomidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1946;1946;USRIIS_2022
+Thermocyclops crassus;Thermocyclops crassus;2117025;Animalia;cyclopoida;Cyclopidae;arthropoda;maxillopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1991;1991;USRIIS_2022
+Thorichthys meeki;Thorichthys meeki;2370898;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1940;1940;USRIIS_2022
+Tilapia buttikoferi;Tilapia buttikoferi;9466990;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1999;1999;USRIIS_2022
+Tilapia mariae;Tilapia mariae;9552432;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1974;1974;USRIIS_2022
+Tinca tinca;Tinca tinca;2362524;Animalia;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1877;1877;USRIIS_2022
+Tramea abdominalis;Tramea abdominalis;1428473;Animalia;odonata;Libellulidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Tramea lacerata;Tramea lacerata;1428475;Animalia;odonata;Libellulidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1873;1873;USRIIS_2022
+Trapa natans;Trapa natans;3188757;Plantae;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1880;1880;USRIIS_2022
+Trichodorus viruliferus;Trichodorus viruliferus;4555381;Animalia;triplonchida;Trichodoridae;nematoda;enoplea;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1997;1997;USRIIS_2022
+Trichopsis vittata;Trichopsis vittata;5211201;Animalia;perciformes;Osphronemidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1978;1978;USRIIS_2022
+Trichorhina tomentosa;Trichorhina tomentosa;2204981;Animalia;isopoda;Platyarthridae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1959;1959;USRIIS_2022
+Tridentiger bifasciatus;Tridentiger bifasciatus;2376461;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1984;1984;USRIIS_2022
+Tridentiger trigonocephalus;Tridentiger trigonocephalus;2376462;Animalia;perciformes;Gobiidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1960;1960;USRIIS_2022
+Triops longicaudatus;Triops longicaudatus;2235060;Animalia;notostraca;Triopsidae;arthropoda;branchiopoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Tropisternus lateralis;Tropisternus lateralis;1034206;Animalia;coleoptera;Hydrophilidae;arthropoda;insecta;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1949;1949;USRIIS_2022
+Typha angustifolia;Typha angustifolia;5289461;Plantae;poales;Typhaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1877;1877;USRIIS_2022
+Typha domingensis;Typha domingensis;5289534;Plantae;poales;Typhaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1929;1929;USRIIS_2022
+Typha latifolia;Typha latifolia;5289423;Plantae;poales;Typhaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1977;1977;USRIIS_2022
+Typha laxmannii;Typha laxmannii;5289503;Plantae;poales;Typhaceae;tracheophyta;liliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;2017;2017;USRIIS_2022
+Uncinia hamata;Uncinia hamata;2718069;Plantae;poales;Cyperaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Urochloa mollis;Urochloa mollis;4115197;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Urochloa mutica;Urochloa mutica;2705848;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Utricularia breviscapa;Utricularia breviscapa;4087664;Plantae;lamiales;Lentibulariaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;NA;NA;USRIIS_2022
+Utricularia gibba;Utricularia gibba;3172407;Plantae;lamiales;Lentibulariaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Vallisneria americana;Vallisneria americana;2865501;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1933;1933;USRIIS_2022
+Vallisneria australis;Vallisneria australis;2865524;Plantae;alismatales;Hydrocharitaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2016;2016;USRIIS_2022
+Vallisneria spiralis;Vallisneria spiralis;2865526;Plantae;alismatales;Hydrocharitaceae;tracheophyta;liliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1985;1985;USRIIS_2022
+Valvata piscinalis;Valvata piscinalis;2298076;Animalia;heterostropha;Valvatidae;mollusca;gastropoda;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1897;1897;USRIIS_2022
+Varanus niloticus;Varanus niloticus;2470656;Animalia;squamata;Varanidae;chordata;reptilia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1981;1981;USRIIS_2022
+Venezillo parvus;Venezillo parvus;2202566;Animalia;isopoda;Armadillidae;arthropoda;malacostraca;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1928;1928;USRIIS_2022
+Victorella pavida;Victorella pavida;4985433;Animalia;ctenostomata;Victorellidae;bryozoa;gymnolaemata;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1967;1967;USRIIS_2022
+Vieja melanura;Vieja melanura;2372015;Animalia;perciformes;Cichlidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;2001;2001;USRIIS_2022
+Vigna luteola;Vigna luteola;2982573;Plantae;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Wolffia globosa;Wolffia globosa;5330098;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Xenentodon cancila;Xenentodon cancila;2369064;Animalia;beloniformes;Belonidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;USRIIS_2022
+Xenopus laevis;Xenopus laevis;5217334;Animalia;anura;Pipidae;chordata;amphibia;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;1964;1964;USRIIS_2022
+Xiphophorus hellerii;Xiphophorus hellerii;8246728;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1922, 1928;1922;USRIIS_2022
+Xiphophorus maculatus;Xiphophorus maculatus;2350164;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1922, 1971;1922;USRIIS_2022
+Xiphophorus variatus;Xiphophorus variatus;2350220;Animalia;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1967;1967;USRIIS_2022
+Zantedeschia aethiopica;Zantedeschia aethiopica;2868827;Plantae;alismatales;Araceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater;1984;1984;USRIIS_2022
+Zizania latifolia;Zizania latifolia;10919373;Plantae;poales;Poaceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;USRIIS_2022
+Zostera japonica;Zostera japonica;2863943;Plantae;alismatales;Zosteraceae;tracheophyta;magnoliopsida;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;marine-freshwater;1957;1957;USRIIS_2022

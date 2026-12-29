@@ -1,0 +1,13 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;Amaranthaceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;2006;urrutia_et_al_2017
+Ceratophyllum demersum;Ceratophyllum demersum;2882398;NA;NA;Ceratophyllaceae;NA;NA;NA;NA;NA;europa;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1960;urrutia_et_al_2017
+Egeria densa;Egeria densa;5329263;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1966;urrutia_et_al_2017
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;Pontederiaceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1928;urrutia_et_al_2017
+Elodea canadensis;Elodea canadensis;NA;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;NA;norteamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1950;urrutia_et_al_2017
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;Apiaceae;NA;NA;NA;NA;NA;norteamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1916;urrutia_et_al_2017
+Limnobium laevigatum;Limnobium laevigatum;11055820;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater;NA;1954;urrutia_et_al_2017
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;Onagraceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1897;urrutia_et_al_2017
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;Haloragaceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1914;urrutia_et_al_2017
+Nasturtium officinale;Nasturtium officinale;7701037;NA;NA;Brassicaceae;NA;NA;NA;NA;NA;europa;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1846;urrutia_et_al_2017
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;Araceae;NA;NA;NA;NA;NA;sudamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1985;urrutia_et_al_2017
+Utricularia gibba;Utricularia gibba;3172407;NA;NA;Lentibulariaceae;NA;NA;NA;NA;NA;norteamerica;Chile;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1923;urrutia_et_al_2017

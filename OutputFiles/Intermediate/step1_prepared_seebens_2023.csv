@@ -1,0 +1,314 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Abbottina rivularis;Abbottina rivularis;5206304;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1960;1960;seebens_2023
+Acheilognathus macropterus;Acheilognathus macropterus;2359405;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;2001;2001;seebens_2023
+Acipenser baerii;Acipenser baerii;4287131;NA;acipenseriformes;Acipenseridae;chordata;NA;NA;NA;fishes;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1997;1997;seebens_2023
+Acipenser gueldenstaedtii;Acipenser gueldenstaedtii;2402129;NA;acipenseriformes;Acipenseridae;chordata;NA;NA;NA;fishes;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1997;1997;seebens_2023
+Acipenser ruthenus;Acipenser ruthenus;2402168;NA;acipenseriformes;Acipenseridae;chordata;NA;NA;NA;fishes;NA;Greece, Russia;NA;NA;NA;NA;NA;freshwater-marine;1763, 1995;1763;seebens_2023
+Aedes albopictus;Aedes albopictus;1651430;NA;diptera;Culicidae;arthropoda;insecta;NA;NA;insects;NA;Argentina, Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;1988, 1996;1988;seebens_2023
+Agassiziella angulipennis;Agassiziella angulipennis;1888554;NA;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;insects;NA;United Kingdom;NA;NA;NA;NA;NA;freshwater;1977;1977;seebens_2023
+Aix sponsa;Aix sponsa;2498387;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;2002;2002;seebens_2023
+Alona rustica;Alona rustica;5180055;NA;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater;1995;1995;seebens_2023
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;caryophyllales;Amaranthaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1989;1989;seebens_2023
+Amatitlania nigrofasciata;Amatitlania nigrofasciata;2370027;NA;perciformes;Cichlidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1990;1990;seebens_2023
+Amazonetta brasiliensis;Amazonetta brasiliensis;2498411;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;2007;2007;seebens_2023
+Ameiurus melas;Ameiurus melas;2340977;NA;siluriformes;Ictaluridae;chordata;NA;NA;NA;fishes;NA;Chile;NA;NA;NA;NA;NA;freshwater;1907;1907;seebens_2023
+Ameiurus natalis;Ameiurus natalis;2340969;NA;siluriformes;Ictaluridae;chordata;teleostei;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1978;1978;seebens_2023
+Ameiurus nebulosus;Ameiurus nebulosus;2340989;NA;siluriformes;Ictaluridae;chordata;NA;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater;1871;1871;seebens_2023
+Anas bahamensis;Anas bahamensis;2498090;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Portugal, Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1993, 2002;1993;seebens_2023
+Anas castanea;Anas castanea;2498097;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;2000;2000;seebens_2023
+Anas flavirostris;Anas flavirostris;2498065;NA;anseriformes;Anatidae;chordata;aves;na, uncertain;NA;birds;NA;Portugal, South Georgia and the South Sandwich Islands;NA;NA;NA;NA;NA;freshwater-terrestrial;1971, 2010;1971;seebens_2023
+Anas platyrhynchos;Anas platyrhynchos;9761484;NA;anseriformes;Anatidae;chordata;aves;introduced;NA;birds;NA;Campbell, Macquarie;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1949, 1959;1949;seebens_2023
+Anas poecilorhyncha;Anas poecilorhyncha;9450106;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;1995;1995;seebens_2023
+Andrias davidianus;Andrias davidianus;2432037;NA;caudata;Cryptobranchidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater;1972;1972;seebens_2023
+Andropogon bicornis;Andropogon bicornis;2706079;NA;poales;Poaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Colombia;NA;NA;NA;NA;NA;freshwater-terrestrial;1960;1960;seebens_2023
+Anguilla japonica;Anguilla japonica;5213022;NA;anguilliformes;Anguillidae;chordata;teleostei;NA;NA;fishes;NA;Brazil;NA;NA;NA;NA;NA;freshwater-marine;1977;1977;seebens_2023
+Anser cygnoides;Anser cygnoides;2498034;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Portugal, Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1988, 2008;1988;seebens_2023
+Anser indicus;Anser indicus;2498035;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Portugal, Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;1955, 2000;1955;seebens_2023
+Apalone ferox;Apalone ferox;2442665;NA;testudines;Trionychidae;chordata;testudines;NA;NA;reptiles;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;2018;2018;seebens_2023
+Aphanomyces astaci;Aphanomyces astaci;3202936;NA;saprolegniales;Leptolegniaceae;oomycota;peronosporea;NA;NA;fungi;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1892;1892;seebens_2023
+Apocyclops borneoensis;Apocyclops borneoensis;4326622;NA;cyclopoida;Cyclopidae;arthropoda;copepoda;NA;NA;crustaceans;NA;Brazil;NA;NA;NA;NA;NA;freshwater;1983;1983;seebens_2023
+Aporrectodea caliginosa;Aporrectodea caliginosa;2307759;NA;crassiclitellata;Lumbricidae;annelida;clitellata;introduced;NA;invertebrates (excl. arthropods, molluscs);NA;Falkland Islands, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1926, 2002;1926;seebens_2023
+Arapaima gigas;Arapaima gigas;5212877;NA;osteoglossiformes;Arapaimidae;chordata;teleostei;NA;NA;fishes;NA;Mexico, Peru;NA;NA;NA;NA;NA;freshwater;1963, 1964;1963;seebens_2023
+Armeria maritima;Armeria maritima;8930531;NA;caryophyllales;Plumbaginaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Czech Republic;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1890;1890;seebens_2023
+Astronotus ocellatus;Astronotus ocellatus;2370243;NA;perciformes;Cichlidae;chordata;NA;NA;NA;fishes;NA;Brazil, Peru;NA;NA;NA;NA;NA;freshwater;1938, 1965;1938;seebens_2023
+Atyaephyra desmarestii;Atyaephyra desmarestii;4309705;NA;decapoda;Atyidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;1886;1886;seebens_2023
+Azolla cristata;Azolla cristata;4196474;NA;salviniales;Salviniaceae;tracheophyta;polypodiopsida;NA;NA;vascular plants;NA;Japan;NA;NA;NA;NA;NA;freshwater;1991;1991;seebens_2023
+Azolla filiculoides;Azolla filiculoides;2650107;NA;salviniales;Salviniaceae;tracheophyta;polypodiopsida;NA;NA;vascular plants;NA;Czech Republic, Luxembourg;NA;NA;NA;NA;NA;freshwater-terrestrial;1895, 2009;1895;seebens_2023
+Barbronia weberi;Barbronia weberi;2307447;NA;euhirudinea;Salifidae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Italy;NA;NA;NA;NA;NA;freshwater-terrestrial;2005;2005;seebens_2023
+Batillaria attramentaria;Batillaria attramentaria;2300712;NA;NA;Batillariidae;mollusca;gastropoda;NA;NA;molluscs;NA;Canada;NA;NA;NA;NA;NA;freshwater;1959;1959;seebens_2023
+Bdellocephala punctata;Bdellocephala punctata;2502946;NA;tricladida;Dendrocoelidae;platyhelminthes;NA;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater;1972;1972;seebens_2023
+Biwia zezera;Biwia zezera;2364662;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1960;1960;seebens_2023
+Branta canadensis;Branta canadensis;5232437;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1985;1985;seebens_2023
+Brassica rapa;Brassica rapa;7903057;NA;brassicales;Brassicaceae, NA;tracheophyta;magnoliopsida;vagrant, na, introduced;NA;vascular plants;NA;Crozet Islands Group, Cyprus, Czech Republic, Denmark, Nigeria, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1106, 1866, 1938, 1964, 1981, 1984;1106;seebens_2023
+Bratislavia dadayi;Bratislavia dadayi;9442679;NA;tubificida;Naididae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;2002;2002;seebens_2023
+Brycon cephalus;Brycon cephalus;2353487;NA;characiformes;Bryconidae;chordata;teleostei;NA;NA;fishes;NA;Peru;NA;NA;NA;NA;NA;freshwater;1967;1967;seebens_2023
+Brycon melanopterus;Brycon melanopterus;2353460;NA;characiformes;Bryconidae;chordata;teleostei;NA;NA;fishes;NA;Peru;NA;NA;NA;NA;NA;freshwater;1968;1968;seebens_2023
+Bubalus bubalis;Bubalus bubalis;7422937;NA;artiodactyla;Bovidae;chordata;mammalia;intentional;NA;mammals;NA;Tunisia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;seebens_2023
+Bubulcus ibis;Bubulcus ibis;2480830;NA;pelecaniformes;Ardeidae;chordata;aves;NA;NA;birds;NA;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;1999;1999;seebens_2023
+Bufo gargarizans;Bufo gargarizans;5217144;NA;anura;Bufonidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1972;1972;seebens_2023
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;nymphaeales;Cabombaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Canada, Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1929, 1991;1929;seebens_2023
+Caiman crocodilus;Caiman crocodilus;8953936;NA;NA;Alligatoridae;chordata;crocodylia;NA;NA;reptiles;NA;Colombia, Cuba;NA;NA;NA;NA;NA;freshwater-terrestrial;1959, 1976;1959;seebens_2023
+Callinectes sapidus;Callinectes sapidus;2225646;NA;decapoda;Portunidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1967;1967;seebens_2023
+Callitriche deflexa;Callitriche deflexa;5372479;NA;lamiales;Plantaginaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Portugal;NA;NA;NA;NA;NA;freshwater;1977;1977;seebens_2023
+Camptocercus uncinatus;Camptocercus uncinatus;4418560;NA;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater;1999;1999;seebens_2023
+Carassius auratus;Carassius auratus;4286942;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Brazil, Finland;NA;NA;NA;NA;NA;freshwater;1923, 2005;1923;seebens_2023
+Carassius cuvieri;Carassius cuvieri;2366641;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1931;1931;seebens_2023
+Carassius gibelio;Carassius gibelio;2366634;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;1750;1750;seebens_2023
+Cardamine hirsuta;Cardamine hirsuta;3046258;NA;brassicales;Brassicaceae;tracheophyta;magnoliopsida;introduced, vagrant;NA;vascular plants;NA;Campbell, Saint Paul (France), South Georgia and the South Sandwich Islands;NA;NA;NA;NA;NA;freshwater-terrestrial;1945, 1989, 2005;1945;seebens_2023
+Carex aquatilis;Carex aquatilis;2724150;NA;poales;Cyperaceae;tracheophyta;liliopsida;introduced;NA;vascular plants;NA;South Georgia and the South Sandwich Islands;NA;NA;NA;NA;NA;freshwater;1964;1964;seebens_2023
+Caryophyllaeides fennica;Caryophyllaeides fennica;4413915;NA;caryophyllidea;Lytocestidae;platyhelminthes;cestoda;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater;1965;1965;seebens_2023
+Castor canadensis;Castor canadensis;2439838;NA;rodentia;Castoridae;chordata;mammalia;intentional;NA;mammals;NA;Hungary;NA;NA;NA;NA;NA;freshwater-terrestrial;1991;1991;seebens_2023
+Catostomus catostomus;Catostomus catostomus;4286868;NA;cypriniformes;Catostomidae;chordata;NA;NA;NA;fishes;NA;Russia;NA;NA;NA;NA;NA;freshwater;1978;1978;seebens_2023
+Cenchrus clandestinus;Cenchrus clandestinus;5828201;NA;poales;Poaceae;tracheophyta;liliopsida;introduced;NA;vascular plants;NA;Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1976;1976;seebens_2023
+Cenchrus purpureus;Cenchrus purpureus;5828220;NA;poales;NA;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Colombia;NA;NA;NA;NA;NA;freshwater-terrestrial;1929;1929;seebens_2023
+Ceratophyllum submersum;Ceratophyllum submersum;2882404;NA;ceratophyllales;Ceratophyllaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Sweden;NA;NA;NA;NA;NA;freshwater-terrestrial;1779;1779;seebens_2023
+Cercyon laminatus;Cercyon laminatus;1034447;NA;coleoptera;Hydrophilidae;arthropoda;insecta;NA;NA;insects;NA;Czech Republic, Denmark, Finland, France, Italy;NA;NA;NA;NA;NA;terrestrial-freshwater;1950, 1959, 1960;1950;seebens_2023
+Cereopsis novaehollandiae;Cereopsis novaehollandiae;5232432;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;2008;2008;seebens_2023
+Chaetogammarus trichiatus;Chaetogammarus trichiatus;4417132;NA;amphipoda;Gammaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Belgium;NA;NA;NA;NA;NA;freshwater;2009;2009;seebens_2023
+Channa argus;Channa argus;4284921;NA;perciformes;Channidae;chordata;NA;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1923;1923;seebens_2023
+Channa asiatica;Channa asiatica;2391557;NA;perciformes;Channidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1960;1960;seebens_2023
+Channa maculata;Channa maculata;2391554;NA;perciformes;Channidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1906;1906;seebens_2023
+Chelicorophium curvispinum;Chelicorophium curvispinum;4314683;NA;amphipoda;Corophiidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Switzerland;NA;NA;NA;NA;NA;freshwater-marine;1980;1980;seebens_2023
+Chelydra serpentina;Chelydra serpentina;2441905;NA;testudines;Chelydridae;chordata;testudines;NA;NA;reptiles;NA;Ireland, Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1964, 2008;1964;seebens_2023
+Chenonetta jubata;Chenonetta jubata;2498046;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Portugal, Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;1994, 2013;1994;seebens_2023
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;NA;decapoda;Parastacidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Israel, Martinique, New Caledonia, Peru, Reunion;NA;NA;NA;NA;NA;freshwater-terrestrial;1991, 1992, 1998, 2006, 2007;1991;seebens_2023
+Cichla ocellaris;Cichla ocellaris;5208153;NA;perciformes;Cichlidae;chordata;teleostei;NA;NA;fishes;NA;Peru;NA;NA;NA;NA;NA;freshwater;1967;1967;seebens_2023
+Clarias batrachus;Clarias batrachus;5202683;NA;siluriformes;Clariidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;2005;2005;seebens_2023
+Clarias gariepinus;Clarias gariepinus;5202793;NA;siluriformes;Clariidae;chordata;NA;NA;NA;fishes;NA;Brazil, Cuba, Greece;NA;NA;NA;NA;NA;freshwater;1986, 1994, 1999;1986;seebens_2023
+Claviceps purpurea;Claviceps purpurea;9378152;NA;hypocreales;Clavicipitaceae;ascomycota;sordariomycetes;NA;NA;fungi;NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1960;1960;seebens_2023
+Cocos nucifera;Cocos nucifera;2735117;NA;arecales;Arecaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1485;1485;seebens_2023
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;venerida;Cyrenidae;mollusca;bivalvia;NA;NA;molluscs;NA;Italy;NA;NA;NA;NA;NA;freshwater-marine;2004;2004;seebens_2023
+Corbicula fluminea;Corbicula fluminea;8190231;NA;venerida;Cyrenidae;mollusca;bivalvia;NA;NA;molluscs;NA;Canada, Ireland, Japan, Mexico, Poland;NA;NA;NA;NA;NA;freshwater-marine;1900, 1982, 1985, 2003, 2010;1900;seebens_2023
+Corbicula largillierti;Corbicula largillierti;8140432;NA;venerida;Cyrenidae;mollusca;bivalvia;NA;NA;molluscs;NA;Argentina;NA;NA;NA;NA;NA;freshwater;1970;1970;seebens_2023
+Cordioniscus stebbingi;Cordioniscus stebbingi;2203165;NA;isopoda;Styloniscidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Germany;NA;NA;NA;NA;NA;freshwater;1952;1952;seebens_2023
+Cordylophora caspia;Cordylophora caspia;2266009;NA;anthoathecata;Cordylophoridae;cnidaria;hydrozoa;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Chile, Ireland;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1979, 2006;1979;seebens_2023
+Coregonus autumnalis;Coregonus autumnalis;2351006;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1953;1953;seebens_2023
+Coregonus clupeaformis;Coregonus clupeaformis;2351119;NA;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;fishes;NA;Argentina;NA;NA;NA;NA;NA;freshwater;1904;1904;seebens_2023
+Coregonus lavaretus;Coregonus lavaretus;2351211;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater;1978;1978;seebens_2023
+Coregonus maraena;Coregonus maraena;2351174;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater-marine;1929;1929;seebens_2023
+Coregonus muksun;Coregonus muksun;2351196;NA;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;fishes;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1965;1965;seebens_2023
+Coregonus nasus;Coregonus nasus;2351064;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Russia;NA;NA;NA;NA;NA;freshwater;1960;1960;seebens_2023
+Coregonus peled;Coregonus peled;2351136;NA;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;1978;1978;seebens_2023
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;asterales;Asteraceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;France;NA;NA;NA;NA;NA;freshwater;1895;1895;seebens_2023
+Crangonyx floridanus;Crangonyx floridanus;2217983;NA;amphipoda;Crangonyctidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Japan;NA;NA;NA;NA;NA;freshwater;1989;1989;seebens_2023
+Crangonyx pseudogracilis;Crangonyx pseudogracilis;2217982;NA;amphipoda;Crangonyctidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine;1969;1969;seebens_2023
+Craspedacusta sowerbii;Craspedacusta sowerbii;4408321;NA;limnomedusae;Olindiidae;cnidaria;hydrozoa;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Serbia;NA;NA;NA;NA;NA;freshwater-marine;1998;1998;seebens_2023
+Cryptopleurum subtile;Cryptopleurum subtile;1034244;NA;coleoptera;Hydrophilidae;arthropoda;insecta;NA;NA;insects;NA;Finland, France, Italy, Sweden;NA;NA;NA;NA;NA;terrestrial-freshwater;1950, 1953, 1960, 1986;1950;seebens_2023
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Belgium, Canada, Mexico, Peru;NA;NA;NA;NA;NA;freshwater;1965, 1967, 1979, 1988;1965;seebens_2023
+Cucumis melo;Cucumis melo;2874570;NA;cucurbitales;Cucurbitaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Czech Republic;NA;NA;NA;NA;NA;freshwater;1963;1963;seebens_2023
+Cucurbita maxima;Cucurbita maxima;2874515;NA;cucurbitales;Cucurbitaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater;1508;1508;seebens_2023
+Cygnus melancoryphus;Cygnus melancoryphus;2498335;NA;anseriformes;Anatidae;chordata;aves;NA;NA;birds;NA;Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;2014;2014;seebens_2023
+Cylindrospermopsis raciborskii;Cylindrospermopsis raciborskii;3219362;NA;cyanobacteriales;Aphanizomenonaceae;cyanobacteria;cyanobacteriia;NA;NA;bacteria and protozoans;NA;Greece;NA;NA;NA;NA;NA;terrestrial-freshwater;1937;1937;seebens_2023
+Cyperus esculentus;Cyperus esculentus;2716226;NA;poales;Cyperaceae;tracheophyta;liliopsida;na, introduced;NA;vascular plants;NA;Japan, Nigeria, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1662, 1968, 1980;1662;seebens_2023
+Cyperus odoratus;Cyperus odoratus;2715219;NA;poales;Cyperaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Israel;NA;NA;NA;NA;NA;freshwater-terrestrial;2006;2006;seebens_2023
+Cyperus rotundus;Cyperus rotundus;2714818;NA;poales;Cyperaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Brazil, French Polynesia;NA;NA;NA;NA;NA;freshwater;1600, 1922;1600;seebens_2023
+Cyprinus carpio;Cyprinus carpio;4286975;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Mexico, New Caledonia, Peru;NA;NA;NA;NA;NA;freshwater-terrestrial;1872, 1946, 1950;1872;seebens_2023
+Dactylogyrus vastator;Dactylogyrus vastator;2505275;NA;dactylogyridea;Dactylogyridae;platyhelminthes;monogenea;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater;1969;1969;seebens_2023
+Dallia pectoralis;Dallia pectoralis;5203120;NA;esociformes;Umbridae;chordata;teleostei;NA;NA;fishes;NA;Canada;NA;NA;NA;NA;NA;freshwater;1956;1956;seebens_2023
+Danio albolineatus;Danio albolineatus;2362695;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;2000;2000;seebens_2023
+Danio rerio;Danio rerio;9797255;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;2000;2000;seebens_2023
+Daphnia atkinsoni;Daphnia atkinsoni;4418629;NA;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Ireland;NA;NA;NA;NA;NA;freshwater;1974;1974;seebens_2023
+Daphnia parvula;Daphnia parvula;2234831;NA;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater-marine;2002;2002;seebens_2023
+Desmodium incanum;Desmodium incanum;2967060;NA;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;French Polynesia;NA;NA;NA;NA;NA;freshwater-terrestrial;1962;1962;seebens_2023
+Dikerogammarus haemobaphes;Dikerogammarus haemobaphes;4315703;NA;amphipoda;Gammaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Belgium, Russia;NA;NA;NA;NA;NA;freshwater;1993, 1998;1993;seebens_2023
+Dikerogammarus villosus;Dikerogammarus villosus;4315705;NA;amphipoda;Gammaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;1998;1998;seebens_2023
+Diphyllobothrium latum;Diphyllobothrium latum;10442992;NA;diphyllobothriidea;Diphyllobothriidae;platyhelminthes;cestoda;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1940;1940;seebens_2023
+Diplozoon paradoxum;Diplozoon paradoxum;2503926;NA;mazocraeidea;Diplozoidae;platyhelminthes;monogenea;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine;1957;1957;seebens_2023
+Dreissena bugensis;Dreissena bugensis;2287073;NA;myida;Dreissenidae;mollusca;bivalvia;NA;NA;molluscs;NA;Canada;NA;NA;NA;NA;NA;freshwater-marine;1995;1995;seebens_2023
+Dryophytes japonicus;Dryophytes japonicus;10857535;NA;anura;Hylidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1994;1994;seebens_2023
+Echinocystis lobata;Echinocystis lobata;5331404;NA;cucurbitales;Cucurbitaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Czech Republic;NA;NA;NA;NA;NA;terrestrial-freshwater;1911;1911;seebens_2023
+Eisenia fetida;Eisenia fetida;5815560;NA;crassiclitellata;Lumbricidae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Brazil;NA;NA;NA;NA;NA;freshwater-terrestrial;1983;1983;seebens_2023
+Elodea nuttallii;Elodea nuttallii;5329212;NA;alismatales;Hydrocharitaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Japan, Luxembourg;NA;NA;NA;NA;NA;freshwater-terrestrial;1921, 1975;1921;seebens_2023
+Emys orbicularis;Emys orbicularis;8909809;NA;NA;Emydidae;chordata;testudines;NA;NA;reptiles;NA;Denmark;NA;NA;NA;NA;NA;freshwater-terrestrial;1996;1996;seebens_2023
+Equisetum palustre;Equisetum palustre;2687932;NA;equisetales;Equisetaceae;tracheophyta;polypodiopsida;NA;NA;vascular plants;NA;Bulgaria;NA;NA;NA;NA;NA;freshwater-terrestrial;2017;2017;seebens_2023
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;decapoda;Varunidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Ireland, Serbia;NA;NA;NA;NA;NA;freshwater-marine;2004, 2006;2004;seebens_2023
+Erpobdella testacea;Erpobdella testacea;4411080;NA;arhynchobdellida;Erpobdellidae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;United Kingdom;NA;NA;NA;NA;NA;freshwater;1979;1979;seebens_2023
+Eudocimus ruber;Eudocimus ruber;5229204;NA;pelecaniformes;Threskiornithidae;chordata;aves;NA;NA;birds;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;1989;1989;seebens_2023
+Eukerria saltensis;Eukerria saltensis;4410232;NA;crassiclitellata;Ocnerodrilidae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Italy;NA;NA;NA;NA;NA;freshwater;1996;1996;seebens_2023
+Faxonius limosus;Faxonius limosus;8909595;NA;decapoda;Cambaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Czech Republic, Serbia;NA;NA;NA;NA;NA;freshwater;1960, 2004;1960;seebens_2023
+Faxonius rusticus;Faxonius rusticus;8979506;NA;decapoda;Cambaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;France;NA;NA;NA;NA;NA;freshwater;2005;2005;seebens_2023
+Ferrissia californica;Ferrissia californica;9520065;NA;NA;Planorbidae;mollusca;gastropoda;NA;NA;molluscs;NA;Ireland;NA;NA;NA;NA;NA;freshwater;2006;2006;seebens_2023
+Festuca rubra;Festuca rubra;2704922;NA;poales;Poaceae;tracheophyta;liliopsida;introduced, na;NA;vascular plants;NA;South Georgia and the South Sandwich Islands, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1937, 1961;1937;seebens_2023
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;sabellida;Serpulidae;annelida;polychaeta;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Argentina, Japan;NA;NA;NA;NA;NA;freshwater-marine;1940, 1966;1940;seebens_2023
+Ficopomatus uschakovi;Ficopomatus uschakovi;2327740;NA;sabellida;Serpulidae;annelida;polychaeta;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Brazil;NA;NA;NA;NA;NA;freshwater-marine;2004;2004;seebens_2023
+Gambusia affinis;Gambusia affinis;2350580;NA;cyprinodontiformes;Poeciliidae;chordata;NA;NA;NA;fishes;NA;Chile, Japan, Peru;NA;NA;NA;NA;NA;freshwater-terrestrial;1916, 1937, 1940;1916;seebens_2023
+Gila orcuttii;Gila orcuttii;2360106;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1955;1955;seebens_2023
+Girardia tigrina;Girardia tigrina;5892120;NA;tricladida;Dugesiidae;platyhelminthes;NA;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine;2001;2001;seebens_2023
+Glandirana rugosa;Glandirana rugosa;2427326;NA;anura;Ranidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater;1985;1985;seebens_2023
+Gymnocoronis spilanthoides;Gymnocoronis spilanthoides;6063677;NA;asterales;Asteraceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Japan;NA;NA;NA;NA;NA;terrestrial-freshwater;1995;1995;seebens_2023
+Helisoma anceps;Helisoma anceps;5189722;NA;NA;Planorbidae;mollusca;gastropoda;NA;NA;molluscs;NA;Italy;NA;NA;NA;NA;NA;freshwater;1963;1963;seebens_2023
+Helminthotheca echioides;Helminthotheca echioides;3141855;NA;asterales;Asteraceae;tracheophyta;magnoliopsida;vagrant;NA;vascular plants;NA;Crozet Islands Group;NA;NA;NA;NA;NA;freshwater-terrestrial;1978;1978;seebens_2023
+Hemimysis anomala;Hemimysis anomala;2220312;NA;mysida;Mysidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1960;1960;seebens_2023
+Heteranthera reniformis;Heteranthera reniformis;2766151;NA;commelinales;Pontederiaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;France;NA;NA;NA;NA;NA;freshwater-terrestrial;1978;1978;seebens_2023
+Himantopus mexicanus;Himantopus mexicanus;5229128;NA;charadriiformes;Recurvirostridae;chordata;aves;NA;NA;birds;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;2001;2001;seebens_2023
+Hippopotamus amphibius;Hippopotamus amphibius;2441247;NA;artiodactyla;Hippopotamidae;chordata;mammalia;NA;NA;mammals;NA;Colombia;NA;NA;NA;NA;NA;freshwater-terrestrial;1981;1981;seebens_2023
+Hucho hucho;Hucho hucho;2351413;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Belgium, Canada, Ireland;NA;NA;NA;NA;NA;freshwater;1954, 1968, 1993;1954;seebens_2023
+Hypania invalida;Hypania invalida;5199161;NA;NA;Ampharetidae;annelida;polychaeta;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;2000;2000;seebens_2023
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Belgium, Colombia, Greece, Japan, Mexico, Peru, Switzerland;NA;NA;NA;NA;NA;freshwater;1878, 1965, 1970, 1974, 1975, 1979, 1988;1878;seebens_2023
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Canada, Colombia, Japan, Mexico, Peru;NA;NA;NA;NA;NA;freshwater-marine;1878, 1970, 1975, 1988, 2000;1878;seebens_2023
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;siluriformes;Ictaluridae;chordata;teleostei;NA;NA;fishes;NA;Brazil, Cuba, Mexico, Russia;NA;NA;NA;NA;NA;freshwater;1971, 1972, 1978, 1979;1971;seebens_2023
+Ictiobus cyprinellus;Ictiobus cyprinellus;2359081;NA;cypriniformes;Catostomidae;chordata;teleostei;NA;NA;fishes;NA;Cuba, Israel;NA;NA;NA;NA;NA;freshwater;1956, 1981;1956;seebens_2023
+Ictiobus niger;Ictiobus niger;2359079;NA;cypriniformes;Catostomidae;chordata;teleostei;NA;NA;fishes;NA;Cuba;NA;NA;NA;NA;NA;freshwater;1981;1981;seebens_2023
+Ipomoea aquatica;Ipomoea aquatica;2928525;NA;solanales;Convolvulaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Israel;NA;NA;NA;NA;NA;freshwater-terrestrial;2009;2009;seebens_2023
+Juncus articulatus;Juncus articulatus;2701261;NA;poales;Juncaceae;tracheophyta;liliopsida;vagrant, introduced;NA;vascular plants;NA;Campbell, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1970, 2007;1970;seebens_2023
+Juncus effusus;Juncus effusus;2701311;NA;poales;Juncaceae;tracheophyta;liliopsida;na, introduced;NA;vascular plants;NA;Canada, Falkland Islands, Saint Paul (France), Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1874, 1909, 1938, 1965;1874;seebens_2023
+Juncus tenuis;Juncus tenuis;2702084;NA;poales;Juncaceae;tracheophyta;liliopsida;na, introduced;NA;vascular plants;NA;Czech Republic, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1851, 1852;1851;seebens_2023
+Kellicottia bostoniensis;Kellicottia bostoniensis;1002572;NA;ploima;Brachionidae;rotifera;eurotatoria;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Argentina;NA;NA;NA;NA;NA;freshwater-marine;1997;1997;seebens_2023
+Latonopsis australis;Latonopsis australis;4418506;NA;diplostraca;Sididae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater-marine;1986;1986;seebens_2023
+Lemna perpusilla;Lemna perpusilla;2867627;NA;alismatales;Araceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;France;NA;NA;NA;NA;NA;freshwater-terrestrial;1961;1961;seebens_2023
+Leuciscus aspius;Leuciscus aspius;5851603;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Russia, Switzerland;NA;NA;NA;NA;NA;freshwater;1994, 1998;1994;seebens_2023
+Ligula intestinalis;Ligula intestinalis;2505904;NA;diphyllobothriidea;Diphyllobothriidae;platyhelminthes;cestoda;NA;NA;invertebrates (excl. arthropods, molluscs);NA;United Kingdom;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1973;1973;seebens_2023
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;mytilida;Mytilidae;mollusca;bivalvia;NA;NA;molluscs;NA;Argentina, Japan;NA;NA;NA;NA;NA;freshwater-marine;1991, 1993;1991;seebens_2023
+Limnophyes minimus;Limnophyes minimus;1454495;NA;diptera;Chironomidae;arthropoda;insecta;introduced;NA;insects;NA;Kerguelen Islands, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1874, 1989;1874;seebens_2023
+Lissorhoptrus oryzophilus;Lissorhoptrus oryzophilus;4290694;NA;coleoptera;Brachyceridae;arthropoda;insecta;NA;NA;insects;NA;Italy, Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1976, 2004;1976;seebens_2023
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;NA;anura;Ranidae;chordata;amphibia;NA;NA;amphibians;NA;Argentina, Brazil, Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1918, 1935;1918;seebens_2023
+Lophopus crystallinus;Lophopus crystallinus;1003642;NA;plumatellida;Lophopodidae;bryozoa;phylactolaemata;NA;NA;bryozoa;NA;Ireland;NA;NA;NA;NA;NA;freshwater;1856;1856;seebens_2023
+Ludwigia grandiflora;Ludwigia grandiflora;5421039;NA;myrtales;Onagraceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Ireland;NA;NA;NA;NA;NA;freshwater-terrestrial;2009;2009;seebens_2023
+Lysichiton camtschatcensis;Lysichiton camtschatcensis;2869301;NA;alismatales;Araceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Denmark, Finland;NA;NA;NA;NA;NA;freshwater-terrestrial;1700, 1941;1700;seebens_2023
+Lythrum salicaria;Lythrum salicaria;3188736;NA;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;1814;1814;seebens_2023
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;NA;decapoda;Palaemonidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Brazil, Colombia, French Polynesia, Israel, Peru;NA;NA;NA;NA;NA;freshwater-marine;1970, 1974, 1978, 1979, 1982;1970;seebens_2023
+Macrochelys temminckii;Macrochelys temminckii;5220318;NA;testudines;Chelydridae;chordata;testudines;NA;NA;reptiles;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;2011;2011;seebens_2023
+Macropodus opercularis;Macropodus opercularis;5211160;NA;perciformes;Osphronemidae;chordata;NA;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1914;1914;seebens_2023
+Marenzelleria neglecta;Marenzelleria neglecta;2321010;NA;spionida;Spionidae;annelida;polychaeta;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;2000;2000;seebens_2023
+Marenzelleria viridis;Marenzelleria viridis;2321012;NA;NA;Spionidae;annelida;polychaeta;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1966;1966;seebens_2023
+Melanoides tuberculata;Melanoides tuberculata;4362965;NA;NA;Thiaridae;mollusca;gastropoda;NA;NA;molluscs;NA;Peru;NA;NA;NA;NA;NA;freshwater-terrestrial;1974;1974;seebens_2023
+Micropterus dolomieu;Micropterus dolomieu;5211250;NA;perciformes;Centrarchidae;chordata;NA;NA;NA;fishes;NA;Belgium, Japan, Mexico;NA;NA;NA;NA;NA;freshwater;1873, 1925, 1975;1873;seebens_2023
+Micropterus salmoides;Micropterus salmoides;2394563;NA;perciformes;Centrarchidae;chordata;NA;NA;NA;fishes;NA;Colombia, Croatia, Russia;NA;NA;NA;NA;NA;freshwater-terrestrial;1902, 1957, 1984;1902;seebens_2023
+Mimosa pigra;Mimosa pigra;2969431;NA;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater-terrestrial;1822;1822;seebens_2023
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;cypriniformes;Cobitidae;chordata;NA;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1961;1961;seebens_2023
+Moina weismanni;Moina weismanni;2234780;NA;diplostraca;Moinidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater;1986;1986;seebens_2023
+Monopterus albus;Monopterus albus;5204081;NA;synbranchiformes;Synbranchidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater-marine;1900;1900;seebens_2023
+Morone americana;Morone americana;2394604;NA;perciformes;Moronidae;chordata;teleostei;NA;NA;fishes;NA;Canada;NA;NA;NA;NA;NA;freshwater-marine;1950;1950;seebens_2023
+Morone saxatilis;Morone saxatilis;2394612;NA;perciformes;Moronidae;chordata;teleostei;NA;NA;fishes;NA;Mexico, Russia;NA;NA;NA;NA;NA;freshwater-marine;1886, 1965;1886;seebens_2023
+Mustela vison;Mustela vison;5218823;NA;carnivora;Mustelidae;chordata;mammalia;na, unintentional;NA;mammals;NA;Japan, Sardinia;NA;NA;NA;NA;NA;freshwater-terrestrial;1928, 1994;1928;seebens_2023
+Mylopharyngodon piceus;Mylopharyngodon piceus;2362110;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Cuba;NA;NA;NA;NA;NA;freshwater;1984;1984;seebens_2023
+Myocastor coypus;Myocastor coypus;4264680;NA;rodentia;Myocastoridae;chordata;mammalia;NA;NA;mammals;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1901;1901;seebens_2023
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;saxifragales;Haloragaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Japan, Luxembourg;NA;NA;NA;NA;NA;freshwater-terrestrial;1920, 1990;1920;seebens_2023
+Myriophyllum spicatum;Myriophyllum spicatum;5361760;NA;saxifragales;Haloragaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;1961;1961;seebens_2023
+Mytilopsis leucophaeata;Mytilopsis leucophaeata;2287076;NA;myida;Dreissenidae;mollusca;bivalvia;NA;NA;molluscs;NA;Brazil;NA;NA;NA;NA;NA;freshwater-marine;2004;2004;seebens_2023
+Nais elinguis;Nais elinguis;2308093;NA;tubificida;Naididae;annelida;clitellata;introduced;NA;invertebrates (excl. arthropods, molluscs);NA;Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1989;1989;seebens_2023
+Najas graminea;Najas graminea;5329404;NA;alismatales;Hydrocharitaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Corse;NA;NA;NA;NA;NA;freshwater-terrestrial;1987;1987;seebens_2023
+Najas marina;Najas marina;5329324;NA;alismatales;Hydrocharitaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Corse;NA;NA;NA;NA;NA;freshwater;1988;1988;seebens_2023
+Nasturtium officinale;Nasturtium officinale;7701037;NA;brassicales;Brassicaceae;tracheophyta;magnoliopsida;na, introduced;NA;vascular plants;NA;Nigeria, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater-terrestrial;1700, 1962;1700;seebens_2023
+Neogobius fluviatilis;Neogobius fluviatilis;2379105;NA;perciformes;Gobiidae;chordata;NA;NA;NA;fishes;NA;Croatia;NA;NA;NA;NA;NA;freshwater-marine;1990;1990;seebens_2023
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;perciformes;Gobiidae;chordata;NA;NA;NA;fishes;NA;Croatia, Estonia;NA;NA;NA;NA;NA;freshwater-marine;1990, 2002;1990;seebens_2023
+Notemigonus crysoleucas;Notemigonus crysoleucas;2363714;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1973;1973;seebens_2023
+Nuphar pumila;Nuphar pumila;6435002;NA;nymphaeales;Nymphaeaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Ireland;NA;NA;NA;NA;NA;freshwater;1800;1800;seebens_2023
+Nycticorax nycticorax;Nycticorax nycticorax;2480863;NA;pelecaniformes;Ardeidae;chordata;aves;NA;NA;birds;NA;Israel;NA;NA;NA;NA;NA;freshwater-terrestrial;1984;1984;seebens_2023
+Nypa fruticans;Nypa fruticans;2738422;NA;arecales;Arecaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1906;1906;seebens_2023
+Obesogammarus obesus;Obesogammarus obesus;4417156;NA;amphipoda;Pontogammaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1972;1972;seebens_2023
+Ocnerodrilus occidentalis;Ocnerodrilus occidentalis;4410231;NA;crassiclitellata;Ocnerodrilidae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Italy;NA;NA;NA;NA;NA;freshwater-terrestrial;1980;1980;seebens_2023
+Odontesthes bonariensis;Odontesthes bonariensis;2412370;NA;atheriniformes;Atherinopsidae;chordata;teleostei;NA;NA;fishes;NA;Japan, Peru;NA;NA;NA;NA;NA;freshwater-marine;1955, 1966;1955;seebens_2023
+Oithona similis;Oithona similis;5166639;NA;cyclopoida;Oithonidae;arthropoda;copepoda;NA;NA;crustaceans;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;2004;2004;seebens_2023
+Oncorhynchus aguabonita;Oncorhynchus aguabonita;5204029;NA;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;fishes;NA;Canada;NA;NA;NA;NA;NA;freshwater;1959;1959;seebens_2023
+Oncorhynchus kisutch;Oncorhynchus kisutch;5204034;NA;salmoniformes;Salmonidae;chordata;teleostei;NA;NA;fishes;NA;Argentina;NA;NA;NA;NA;NA;freshwater-marine;1904;1904;seebens_2023
+Oncorhynchus masou;Oncorhynchus masou;5711979;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Argentina, Japan;NA;NA;NA;NA;NA;freshwater-marine;1873, 1987;1873;seebens_2023
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Argentina, Belgium, Colombia, Israel, Japan, Madeira;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1877, 1882, 1904, 1926, 1931, 2002;1877;seebens_2023
+Oncorhynchus nerka;Oncorhynchus nerka;5204039;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Argentina;NA;NA;NA;NA;NA;freshwater-marine;1904;1904;seebens_2023
+Oncorhynchus tshawytscha;Oncorhynchus tshawytscha;5204024;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Argentina, Denmark;NA;NA;NA;NA;NA;freshwater-marine;1897, 1904;1897;seebens_2023
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;rodentia;Cricetidae;chordata;mammalia;translocated, unintentional, na;NA;mammals;NA;Belarus, Italy, Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1939, 1953, 1992;1939;seebens_2023
+Oreochromis aureus;Oreochromis aureus;2372367;NA;perciformes;Cichlidae;chordata;teleostei;NA;NA;fishes;NA;Cuba, Mexico, Reunion;NA;NA;NA;NA;NA;freshwater;1964, 1968, 1994;1964;seebens_2023
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;perciformes;Cichlidae;chordata;teleostei;NA;NA;fishes;NA;Colombia, French Polynesia, Israel, Japan, Peru, Reunion, Russia;NA;NA;NA;NA;NA;freshwater;1923, 1954, 1957, 1960, 1966, 1981;1923;seebens_2023
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;perciformes;Cichlidae;chordata;NA;NA;NA;fishes;NA;Brazil, Colombia, Cuba, Japan, Peru;NA;NA;NA;NA;NA;freshwater;1933, 1962, 1967, 1974, 1979;1933;seebens_2023
+Oreochromis urolepis;Oreochromis urolepis;4285689;NA;perciformes;Cichlidae;chordata;NA;NA;NA;fishes;NA;Brazil;NA;NA;NA;NA;NA;freshwater;1971;1971;seebens_2023
+Orontium aquaticum;Orontium aquaticum;5330733;NA;alismatales;Araceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Denmark;NA;NA;NA;NA;NA;freshwater;1866;1866;seebens_2023
+Oryza sativa;Oryza sativa;2703459;NA;poales;Poaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater;1502;1502;seebens_2023
+Oryzias latipes;Oryzias latipes;2368377;NA;beloniformes;Adrianichthyidae;chordata;NA;NA;NA;fishes;NA;Cuba;NA;NA;NA;NA;NA;freshwater;1976;1976;seebens_2023
+Oryzias sinensis;Oryzias sinensis;2368375;NA;beloniformes;Adrianichthyidae;chordata;teleostei;NA;NA;fishes;NA;Russia;NA;NA;NA;NA;NA;freshwater;1970;1970;seebens_2023
+Otopharynx lithobates;Otopharynx lithobates;2372521;NA;perciformes;Cichlidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1996;1996;seebens_2023
+Pachysternum capense;Pachysternum capense;4434183;NA;coleoptera;Hydrophilidae;arthropoda;insecta;NA;NA;insects;NA;Italy;NA;NA;NA;NA;NA;terrestrial-freshwater;2004;2004;seebens_2023
+Parachromis managuensis;Parachromis managuensis;5208202;NA;perciformes;Cichlidae;chordata;teleostei;NA;NA;fishes;NA;Cuba, Reunion;NA;NA;NA;NA;NA;freshwater;1983, 2007;1983;seebens_2023
+Paracyclops poppei;Paracyclops poppei;5166678;NA;cyclopoida;Cyclopidae;arthropoda;copepoda;introduced;NA;crustaceans;NA;Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1989;1989;seebens_2023
+Parapoynx bilinealis;Parapoynx bilinealis;1884441;NA;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;insects;NA;Denmark;NA;NA;NA;NA;NA;freshwater-terrestrial;1978;1978;seebens_2023
+Parapoynx crisonalis;Parapoynx crisonalis;1884461;NA;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;insects;NA;United Kingdom;NA;NA;NA;NA;NA;freshwater-terrestrial;1979;1979;seebens_2023
+Parapoynx diminutalis;Parapoynx diminutalis;1884479;NA;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;insects;NA;Denmark, United Kingdom;NA;NA;NA;NA;NA;freshwater-terrestrial;1977, 1978;1977;seebens_2023
+Parapoynx fluctuosalis;Parapoynx fluctuosalis;1884437;NA;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;insects;NA;United Kingdom;NA;NA;NA;NA;NA;freshwater-terrestrial;1979;1979;seebens_2023
+Parapoynx obscuralis;Parapoynx obscuralis;1884435;NA;lepidoptera;Crambidae;arthropoda;insecta;NA;NA;insects;NA;United Kingdom;NA;NA;NA;NA;NA;freshwater-terrestrial;1967;1967;seebens_2023
+Pelodiscus sinensis;Pelodiscus sinensis;5220435;NA;testudines;Trionychidae;chordata;testudines;NA;NA;reptiles;NA;Portugal;NA;NA;NA;NA;NA;freshwater;2019;2019;seebens_2023
+Pelophylax bedriagae;Pelophylax bedriagae;2426640;NA;anura;Ranidae;chordata;amphibia;NA;NA;amphibians;NA;France;NA;NA;NA;NA;NA;freshwater-terrestrial;2001;2001;seebens_2023
+Peracantha truncata;Peracantha truncata;6454074;NA;diplostraca;Chydoridae;arthropoda;branchiopoda;introduced;NA;crustaceans;NA;South Georgia and the South Sandwich Islands;NA;NA;NA;NA;NA;freshwater;1928;1928;seebens_2023
+Phragmites australis;Phragmites australis;5290149;NA;poales;Poaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;1920;1920;seebens_2023
+Phreatalona protzi;Phreatalona protzi;8002735;NA;diplostraca;Chydoridae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater;2001;2001;seebens_2023
+Physella acuta;Physella acuta;5189806;NA;NA;Physidae;mollusca;gastropoda;NA;NA;molluscs;NA;Netherlands, United Kingdom;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1800, 1993;1800;seebens_2023
+Physella gyrina;Physella gyrina;5189789;NA;NA;Physidae;mollusca;gastropoda;NA;NA;molluscs;NA;Ireland;NA;NA;NA;NA;NA;freshwater;1906;1906;seebens_2023
+Piaractus brachypomus;Piaractus brachypomus;2353225;NA;characiformes;Serrasalmidae;chordata;teleostei;NA;NA;fishes;NA;Peru;NA;NA;NA;NA;NA;freshwater;1980;1980;seebens_2023
+Pilumnoides inglei;Pilumnoides inglei;4377566;NA;decapoda;Pilumnoididae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine;1900;1900;seebens_2023
+Placobdella costata;Placobdella costata;4411145;NA;rhynchobdellida;Glossiphoniidae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;United Kingdom;NA;NA;NA;NA;NA;freshwater;1979;1979;seebens_2023
+Planorbella duryi;Planorbella duryi;5189745;NA;NA;Planorbidae;mollusca;gastropoda;NA;NA;molluscs;NA;Israel;NA;NA;NA;NA;NA;freshwater-terrestrial;1975;1975;seebens_2023
+Platichthys flesus;Platichthys flesus;2409330;NA;pleuronectiformes;Pleuronectidae;chordata;NA;NA;NA;fishes;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;2000;2000;seebens_2023
+Plecoglossus altivelis;Plecoglossus altivelis;4283980;NA;osmeriformes;Plecoglossidae;chordata;NA;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater-marine;1992;1992;seebens_2023
+Plumatella emarginata;Plumatella emarginata;1003614;NA;plumatellida;Plumatellidae;bryozoa;phylactolaemata;NA;NA;bryozoa;NA;Argentina;NA;NA;NA;NA;NA;freshwater-marine;1983;1983;seebens_2023
+Podonevadne trigona;Podonevadne trigona;4309235;NA;diplostraca;Podonidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Russia;NA;NA;NA;NA;NA;freshwater-marine;1966;1966;seebens_2023
+Poecilia latipinna;Poecilia latipinna;5203752;NA;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;fishes;NA;Canada;NA;NA;NA;NA;NA;freshwater-marine;1960;1960;seebens_2023
+Poecilia reticulata;Poecilia reticulata;2350050;NA;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;fishes;NA;Japan, Peru, Russia;NA;NA;NA;NA;NA;freshwater;1940, 1955, 1986;1940;seebens_2023
+Poecilia sphenops;Poecilia sphenops;5203748;NA;cyprinodontiformes;Poeciliidae;chordata;teleostei;NA;NA;fishes;NA;French Polynesia;NA;NA;NA;NA;NA;freshwater;1970;1970;seebens_2023
+Polyodon spathula;Polyodon spathula;5212833;NA;acipenseriformes;Polyodontidae;chordata;NA;NA;NA;fishes;NA;Greece;NA;NA;NA;NA;NA;freshwater;1997;1997;seebens_2023
+Polypedates leucomystax;Polypedates leucomystax;2423785;NA;anura;Rhacophoridae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1964;1964;seebens_2023
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;NA;poales;Poaceae;tracheophyta;liliopsida;na, introduced;NA;vascular plants;NA;Czech Republic, Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1909, 1961;1909;seebens_2023
+Pomoxis annularis;Pomoxis annularis;2394534;NA;perciformes;Centrarchidae;chordata;teleostei;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1952;1952;seebens_2023
+Pontastacus leptodactylus;Pontastacus leptodactylus;8946295;NA;decapoda;Astacidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Czech Republic, Switzerland;NA;NA;NA;NA;NA;freshwater;1850, 1983;1850;seebens_2023
+Pontederia crassipes;Pontederia crassipes;2765942;NA;commelinales;Pontederiaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;French Polynesia, Japan, Nigeria, Romania;NA;NA;NA;NA;NA;freshwater-terrestrial;1885, 1950, 1973, 1984;1885;seebens_2023
+Ponticola kessleri;Ponticola kessleri;4285968;NA;perciformes;Gobiidae;chordata;teleostei;NA;NA;fishes;NA;Croatia;NA;NA;NA;NA;NA;freshwater;1990;1990;seebens_2023
+Porcellio laevis;Porcellio laevis;6284535;NA;isopoda;Porcellionidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Germany;NA;NA;NA;NA;NA;freshwater;1929;1929;seebens_2023
+Porcellionides pruinosus;Porcellionides pruinosus;2211355;NA;isopoda;Porcellionidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Germany;NA;NA;NA;NA;NA;freshwater;1931;1931;seebens_2023
+Potamogeton nodosus;Potamogeton nodosus;5301233;NA;alismatales;Potamogetonaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;1965;1965;seebens_2023
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;littorinimorpha;Tateidae;mollusca;gastropoda;NA;NA;molluscs;NA;Japan;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1990;1990;seebens_2023
+Potamothrix moldaviensis;Potamothrix moldaviensis;2308609;NA;tubificida;Naididae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine;2002;2002;seebens_2023
+Potamothrix vejdovskyi;Potamothrix vejdovskyi;2308605;NA;tubificida;Naididae;annelida;clitellata;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine;2002;2002;seebens_2023
+Potamotrygon falkneri;Potamotrygon falkneri;2419343;NA;myliobatiformes;Potamotrygonidae;chordata;elasmobranchii;NA;NA;fishes;NA;Brazil;NA;NA;NA;NA;NA;freshwater-marine;1982;1982;seebens_2023
+Potamotrygon motoro;Potamotrygon motoro;2419333;NA;myliobatiformes;Potamotrygonidae;chordata;elasmobranchii;NA;NA;fishes;NA;Brazil;NA;NA;NA;NA;NA;freshwater-marine;1982;1982;seebens_2023
+Pristina aequiseta;Pristina aequiseta;5194062;NA;tubificida;Naididae;annelida;clitellata;introduced;NA;invertebrates (excl. arthropods, molluscs);NA;Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1989;1989;seebens_2023
+Pristina jenkinae;Pristina jenkinae;5739724;NA;tubificida;Naididae;annelida;clitellata;introduced;NA;invertebrates (excl. arthropods, molluscs);NA;Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1989;1989;seebens_2023
+Pristina osborni;Pristina osborni;5194065;NA;tubificida;Naididae;annelida;clitellata;introduced;NA;invertebrates (excl. arthropods, molluscs);NA;Tristan da Cunha;NA;NA;NA;NA;NA;freshwater;1989;1989;seebens_2023
+Procambarus clarkii;Procambarus clarkii;2227300;NA;decapoda;Cambaridae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Israel, Japan;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;1927, 2008;1927;seebens_2023
+Proterorhinus marmoratus;Proterorhinus marmoratus;2379235;NA;perciformes;Gobiidae;chordata;NA;NA;NA;fishes;NA;Canada, Netherlands;NA;NA;NA;NA;NA;freshwater-marine;1990, 2002;1990;seebens_2023
+Proterorhinus semilunaris;Proterorhinus semilunaris;2379245;NA;perciformes;Gobiidae;chordata;NA;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;2008;2008;seebens_2023
+Proteus anguinus;Proteus anguinus;2432042;NA;caudata;Proteidae;chordata;amphibia;NA;NA;amphibians;NA;Austria;NA;NA;NA;NA;NA;freshwater;1955;1955;seebens_2023
+Pseudodactylogyrus anguillae;Pseudodactylogyrus anguillae;4343706;NA;dactylogyridea;Pseudodactylogyridae;platyhelminthes;monogenea;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland, Russia;NA;NA;NA;NA;NA;freshwater-marine;1975, 1988;1975;seebens_2023
+Pseudorasbora parva;Pseudorasbora parva;2362868;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Belgium, Switzerland;NA;NA;NA;NA;NA;freshwater;1989, 1990;1989;seebens_2023
+Pseudosuccinea columella;Pseudosuccinea columella;2291334;NA;NA;Lymnaeidae;mollusca;gastropoda;NA;NA;molluscs;NA;Argentina, Israel, Italy;NA;NA;NA;NA;NA;freshwater-terrestrial;1950, 1978, 2004;1950;seebens_2023
+Pterois volitans;Pterois volitans;2334438;NA;scorpaeniformes;Scorpaenidae;chordata;NA;NA;NA;fishes;NA;Colombia;NA;NA;NA;NA;NA;marine-freshwater;2008;2008;seebens_2023
+Puntius titteya;Puntius titteya;2364223;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1967;1967;seebens_2023
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;NA;passeriformes;Pycnonotidae;chordata;aves;NA;NA;birds;NA;Portugal, Spain;NA;NA;NA;NA;NA;freshwater;2003, 2007;2003;seebens_2023
+Rana japonica;Rana japonica;2426816;NA;anura;Ranidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater;1918;1918;seebens_2023
+Rangia cuneata;Rangia cuneata;5188971;NA;venerida;Mactridae;mollusca;bivalvia;NA;NA;molluscs;NA;Belgium;NA;NA;NA;NA;NA;freshwater-marine;2000;2000;seebens_2023
+Rhinella marina;Rhinella marina;5216933;NA;anura;Bufonidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1939;1939;seebens_2023
+Sagittaria latifolia;Sagittaria latifolia;5328909;NA;alismatales;Alismataceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Russia;NA;NA;NA;NA;NA;freshwater-terrestrial;1898;1898;seebens_2023
+Sagittaria sagittifolia;Sagittaria sagittifolia;5328882;NA;alismatales;Alismataceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Corse;NA;NA;NA;NA;NA;freshwater;1991;1991;seebens_2023
+Salmo salar;Salmo salar;7595433;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Argentina;NA;NA;NA;NA;NA;freshwater-marine;1904;1904;seebens_2023
+Salmo trutta;Salmo trutta;8215487;NA;salmoniformes;Salmonidae;chordata;na, actinopterygii;na, introduced;NA;fishes;NA;Colombia, Crozet Islands Group, Falkland Islands, Kerguelen Islands;NA;NA;NA;NA;NA;freshwater-marine;1892, 1948, 1958, 1969;1892;seebens_2023
+Salvelinus alpinus;Salvelinus alpinus;4284021;NA;salmoniformes;Salmonidae;chordata;actinopterygii;introduced;NA;fishes;NA;Kerguelen Islands;NA;NA;NA;NA;NA;freshwater-marine;1990;1990;seebens_2023
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;NA;salmoniformes;Salmonidae;chordata;na, actinopterygii;na, introduced;NA;fishes;NA;Argentina, Belgium, Colombia, Crozet Islands Group, Japan, Kerguelen Islands, Peru, Switzerland;NA;NA;NA;NA;NA;freshwater-marine;1883, 1884, 1901, 1904, 1955, 1961, 1969;1883;seebens_2023
+Salvelinus namaycush;Salvelinus namaycush;2351327;NA;salmoniformes;Salmonidae;chordata;NA;NA;NA;fishes;NA;Argentina, Peru, Switzerland;NA;NA;NA;NA;NA;freshwater;1888, 1904, 1939;1888;seebens_2023
+Salvinia molesta;Salvinia molesta;5274863;NA;salviniales;Salviniaceae;tracheophyta;polypodiopsida;NA;NA;vascular plants;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1950;1950;seebens_2023
+Sander lucioperca;Sander lucioperca;2382155;NA;perciformes;Percidae;chordata;teleostei;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater;1890;1890;seebens_2023
+Sarcocheilichthys variegatus;Sarcocheilichthys variegatus;4286960;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1912;1912;seebens_2023
+Scylla serrata;Scylla serrata;2225562;NA;decapoda;Portunidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Brazil;NA;NA;NA;NA;NA;freshwater-marine;1983;1983;seebens_2023
+Senna obtusifolia;Senna obtusifolia;2957408;NA;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater;1749;1749;seebens_2023
+Senna occidentalis;Senna occidentalis;2957966;NA;fabales;Fabaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Nigeria;NA;NA;NA;NA;NA;freshwater;1500;1500;seebens_2023
+Silurus glanis;Silurus glanis;2337607;NA;siluriformes;Siluridae;chordata;NA;NA;NA;fishes;NA;Belgium;NA;NA;NA;NA;NA;freshwater;1983;1983;seebens_2023
+Simocephalus heilongjiangensis;Simocephalus heilongjiangensis;7569571;NA;diplostraca;Daphniidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater;1996;1996;seebens_2023
+Siphateles bicolor;Siphateles bicolor;8197854;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Mexico;NA;NA;NA;NA;NA;freshwater;1955;1955;seebens_2023
+Sphaeroma walkeri;Sphaeroma walkeri;5176589;NA;isopoda;Sphaeromatidae;arthropoda;malacostraca;NA;NA;crustaceans;NA;Israel;NA;NA;NA;NA;NA;freshwater-marine;2008;2008;seebens_2023
+Spirodela polyrhiza;Spirodela polyrhiza;4097481;NA;alismatales;NA;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Liechtenstein;NA;NA;NA;NA;NA;freshwater-terrestrial;1993;1993;seebens_2023
+Squalius cephalus;Squalius cephalus;2365685;NA;cypriniformes;Cyprinidae;chordata;NA;NA;NA;fishes;NA;Ireland;NA;NA;NA;NA;NA;freshwater;2004;2004;seebens_2023
+Stenopelmus rufinasus;Stenopelmus rufinasus;1247584;NA;coleoptera;Brachyceridae;arthropoda;insecta;NA;NA;insects;NA;France, Ireland, Netherlands, United Kingdom;NA;NA;NA;NA;NA;freshwater-terrestrial;1900, 1915, 1921;1900;seebens_2023
+Sinanodonta woodiana;Synanodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;NA;molluscs;NA;Croatia;NA;NA;NA;NA;NA;freshwater;2001;2001;seebens_2023
+Terapon jarbua;Terapon jarbua;2374521;NA;perciformes;Terapontidae;chordata;teleostei;NA;NA;fishes;NA;Israel;NA;NA;NA;NA;NA;freshwater-marine;2009;2009;seebens_2023
+Tinca tinca;Tinca tinca;2362524;NA;cypriniformes;Cyprinidae;chordata;teleostei;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1961;1961;seebens_2023
+Trachemys scripta;Trachemys scripta;2443002;NA;testudines;Emydidae;chordata;testudines;NA;NA;reptiles;NA;Austria, Brazil, Bulgaria, Colombia, Martinique, New Caledonia;NA;NA;NA;NA;NA;freshwater-terrestrial;1973, 1984, 1990, 1993, 2004, 2006;1973;seebens_2023
+Trapa natans;Trapa natans;3188757;NA;myrtales;Lythraceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;1998;1998;seebens_2023
+Trichinella spiralis;Trichinella spiralis;12176003;NA;trichinellida;Trichinellidae;nematoda;enoplea;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Denmark;NA;NA;NA;NA;NA;freshwater-terrestrial;1973;1973;seebens_2023
+Triops cancriformis;Triops cancriformis;2235058;NA;notostraca;Triopsidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Japan;NA;NA;NA;NA;NA;freshwater;1948;1948;seebens_2023
+Triops granarius;Triops granarius;9489150;NA;notostraca;Triopsidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Japan;NA;NA;NA;NA;NA;freshwater;1966;1966;seebens_2023
+Triops longicaudatus;Triops longicaudatus;2235060;NA;notostraca;Triopsidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Japan;NA;NA;NA;NA;NA;freshwater;1916;1916;seebens_2023
+Tylodelphys podicipina;Tylodelphys podicipina;2503644;NA;diplostomida;Diplostomidae;platyhelminthes;trematoda;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Ireland;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1990;1990;seebens_2023
+Urnatella gracilis;Urnatella gracilis;2284723;NA;solitaria;Barentsiidae;entoprocta;NA;NA;NA;invertebrates (excl. arthropods, molluscs);NA;Brazil;NA;NA;NA;NA;NA;freshwater;1972;1972;seebens_2023
+Utricularia inflata;Utricularia inflata;3172442;NA;lamiales;Lentibulariaceae;tracheophyta;magnoliopsida;NA;NA;vascular plants;NA;Japan;NA;NA;NA;NA;NA;freshwater;1990;1990;seebens_2023
+Viviparus ater;Viviparus ater;5778077;NA;architaenioglossa;Viviparidae;mollusca;gastropoda;NA;NA;molluscs;NA;Switzerland;NA;NA;NA;NA;NA;freshwater;1900;1900;seebens_2023
+Wlassicsia pannonica;Wlassicsia pannonica;4418596;NA;diplostraca;Macrothricidae;arthropoda;branchiopoda;NA;NA;crustaceans;NA;Italy;NA;NA;NA;NA;NA;freshwater;1995;1995;seebens_2023
+Xenopus laevis;Xenopus laevis;5217334;NA;anura;Pipidae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1954;1954;seebens_2023
+Xiphophorus hellerii;Xiphophorus hellerii;8246728;NA;cyprinodontiformes;Poeciliidae;chordata;NA;NA;NA;fishes;NA;Japan;NA;NA;NA;NA;NA;freshwater;1960;1960;seebens_2023
+Xiphophorus maculatus;Xiphophorus maculatus;2350164;NA;cyprinodontiformes;Poeciliidae;chordata;NA;NA;NA;fishes;NA;Peru;NA;NA;NA;NA;NA;freshwater;1993;1993;seebens_2023
+Zhangixalus arboreus;Zhangixalus arboreus;10771812;NA;anura;Rhacophoridae;chordata;amphibia;NA;NA;amphibians;NA;Japan;NA;NA;NA;NA;NA;freshwater-terrestrial;1978;1978;seebens_2023
+Zizania latifolia;Zizania latifolia;10919373;NA;poales;Poaceae;tracheophyta;liliopsida;NA;NA;vascular plants;NA;Latvia;NA;NA;NA;NA;NA;freshwater-terrestrial;1957;1957;seebens_2023
