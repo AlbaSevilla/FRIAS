@@ -1,0 +1,187 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Acacia dealbata;Acacia dealbata;2979474;NA;NA;NA;NA;NA;NA;NA;NA;australia;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Channa argus;Channa argus;4284921;NA;NA;NA;NA;NA;NA;pred;fish;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Chrysemys picta;Chrysemys picta;2443133;NA;NA;NA;NA;NA;NA;NA;reptiles;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Arctotheca calendula;Arctotheca calendula;3114986;NA;NA;NA;NA;NA;NA;NA;asteraceae;africa;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;pred/det;fish;north america;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Procambarus virginalis;Procambarus virginalis;9442269;NA;NA;NA;NA;NA;NA;omni;decapoda;north america;Cyprus;NA;NA;NA;predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Chelydra serpentina;Chelydra serpentina;2441905;NA;NA;NA;NA;NA;NA;NA;reptilia;NA;Cyprus;NA;NA;NA;grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;angiosperm: haloragaceae;south america;Cyprus;NA;NA;NA;competition, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Micropterus dolomieu;Micropterus dolomieu;5211250;NA;NA;NA;NA;NA;NA;pred;fish;north america;Cyprus;NA;NA;NA;competition, predation, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Heliotropium curassavicum;Heliotropium curassavicum;2925786;NA;NA;NA;NA;NA;NA;NA;asteraceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Heliotropium curassavicum;Heliotropium curassavicum;2925786;NA;NA;NA;NA;NA;NA;NA;asteraceae;south america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Faxonius rusticus;Faxonius rusticus;8979506;NA;NA;NA;NA;NA;NA;omni;crustacean;north america;Cyprus;NA;NA;NA;competition, predation, disease transmission, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Prosopis juliflora;Prosopis juliflora;5358460;NA;NA;NA;NA;NA;NA;NA;fabaceae;north america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Prosopis juliflora;Prosopis juliflora;5358460;NA;NA;NA;NA;NA;NA;NA;fabaceae;south america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Senecio angulatus;Senecio angulatus;4933568;NA;NA;NA;NA;NA;NA;NA;asteraceae;africa;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Fundulus heteroclitus;Fundulus heteroclitus;5712056;NA;NA;NA;NA;NA;NA;omni;fish;north america;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cherax destructor;Cherax destructor;4417558;NA;NA;NA;NA;NA;NA;omni;crustacean;australia;Cyprus;NA;NA;NA;predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;NA;omni;fish;africa;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;omni;fish;africa;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Tilapia zillei;Tilapia zillii;2370703;NA;NA;NA;NA;NA;NA;omni;fish;africa;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Araujia sericifera;Araujia sericifera;3170442;NA;NA;NA;NA;NA;NA;NA;apocynaceae;south america;Cyprus;NA;NA;NA;competition, poisoning toxicity;NA;freshwater;NA;NA;peyton_et_al_2019
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;onagraceae;north america;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;pontederiaceae;south america;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Marisa cornuarietis;Marissa cornuarietis;2292586;NA;NA;NA;NA;NA;NA;omni;gastropod mollusc;south america;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Pomacea canaliculata;Pomacea canaliculata;2292582;NA;NA;NA;NA;NA;NA;NA;gastropod mollusc;NA;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Pomacea maculata;Pomacea maculata;7532642;NA;NA;NA;NA;NA;NA;NA;gastropod mollusc;NA;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Cynops pyrrhogaster;Cynops pyrrhogaster;2431862;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;competition, predation, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Atriplex nummularia;Atriplex nummularia;3083652;NA;NA;NA;NA;NA;NA;NA;chenopodiaceae;australia;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Amaranthus powellii;Amaranthus powellii;5384359;NA;NA;NA;NA;NA;NA;NA;amaranthaceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Amaranthus muricatus;Amaranthus muricatus;5384332;NA;NA;NA;NA;NA;NA;NA;amaranthaceae;africa;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;asteraceae;africa;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Erigeron karvinskianus;Erigeron karvinskianus;3147168;NA;NA;NA;NA;NA;NA;NA;asteraceae;south america;Cyprus;NA;NA;NA;competition, hybridization;NA;freshwater;NA;NA;peyton_et_al_2019
+Lycium barbarum;Lycium barbarum;2928835;NA;NA;NA;NA;NA;NA;NA;solanaceae;europe;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Lycium barbarum;Lycium barbarum;2928835;NA;NA;NA;NA;NA;NA;NA;solanaceae;asia;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Malephora purpureocrocea;Malephora purpureo-crocera;4935877;NA;NA;NA;NA;NA;NA;NA;aizoaceae;africa;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;pred;fish;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Misgurnus mizolepis;Misgurnus mizolepis;2367907;NA;NA;NA;NA;NA;NA;pred;fish;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;NA;NA;NA;NA;NA;NA;angiosperm: haloragaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Amorpha fruticosa;Amorpha fruticosa;5357407;NA;NA;NA;NA;NA;NA;NA;fabaceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Delairea odorata;Delairea odorata;3134183;NA;NA;NA;NA;NA;NA;NA;asteraceae;africa;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;hydrocharitaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Pyracantha angustifolia;Pyracantha angustifolia;2988222;NA;NA;NA;NA;NA;NA;NA;rosaceae;asia;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cotoneaster horizontalis;Cotoneaster horizontalis;3025617;NA;NA;NA;NA;NA;NA;NA;rosaceae;asia;Cyprus;NA;NA;NA;competition, poisoning toxicity;NA;freshwater;NA;NA;peyton_et_al_2019
+Tradescantia fluminensis;Tradescantia fluminensis;2765156;NA;NA;NA;NA;NA;NA;NA;commelinaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cardiospermum grandiflorum;Cardiospermum grandiflorum;3189935;NA;NA;NA;NA;NA;NA;NA;sapindaceae;south america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Neocaridina heteropoda;Neocaridina heteropoda;10984544;NA;NA;NA;NA;NA;NA;omni;decapoda;at;Cyprus;NA;NA;NA;competition, predation;NA;freshwater;NA;NA;peyton_et_al_2019
+Neocaridina heteropoda;Neocaridina heteropoda;10984544;NA;NA;NA;NA;NA;NA;omni;decapoda;asia;Cyprus;NA;NA;NA;competition, predation;NA;freshwater;NA;NA;peyton_et_al_2019
+Ambrosia artemisiifolia;Ambrosia artemiisifolia;8002952;NA;NA;NA;NA;NA;NA;NA;asteraceae;north america;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Ambrosia artemisiifolia;Ambrosia artemiisifolia;8002952;NA;NA;NA;NA;NA;NA;NA;asteraceae;south america;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Austrocylindropuntia subulata;Austrocylindropuntia subulata;7282135;NA;NA;NA;NA;NA;NA;NA;cactaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;NA;NA;NA;NA;NA;NA;omni;crustacean;australia;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;araceae;africa;Cyprus;NA;NA;NA;competition, disease transmission, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;araceae;south america?;Cyprus;NA;NA;NA;competition, disease transmission, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Salvinia molesta;Salvinia molesta;5274863;NA;NA;NA;NA;NA;NA;NA;salviniaceae;south america;Cyprus;NA;NA;NA;competition, disease transmission, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;omni;bivalve mollusc;asia;Cyprus;NA;NA;NA;competition, biofouling, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;omni;bivalve mollusc;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, biofouling, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;omni;insecta;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, predation, disease transmission, parasitism, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Bellamya chinensis;Bellamya chinensis;9738098;NA;NA;NA;NA;NA;NA;herb;gastropod mollusc;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission, parasitism, poisoning toxicity, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Dreissena rostriformis bugensis;Dreissena rostriformis;2287073;NA;NA;NA;NA;NA;NA;omni;mollusca: bivalvia;europe;Cyprus;NA;NA;NA;biofouling;NA;freshwater;NA;NA;peyton_et_al_2019
+Dreissena rostriformis bugensis;Dreissena rostriformis;2287073;NA;NA;NA;NA;NA;NA;omni;mollusca: bivalvia;asia;Cyprus;NA;NA;NA;biofouling;NA;freshwater;NA;NA;peyton_et_al_2019
+Ehrharta calycina;Ehrharta calycina;2702865;NA;NA;NA;NA;NA;NA;NA;poaceae;africa;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Nassella neesiana neesiana;Nassella neesiana;5289831;NA;NA;NA;NA;NA;NA;NA;poaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Nassella trichotoma;Nassella trichotoma;9613389;NA;NA;NA;NA;NA;NA;NA;poaceae;south america;Cyprus;NA;NA;NA;competition, poisoning toxicity;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia stricta;Opuntia stricta;5384075;NA;NA;NA;NA;NA;NA;NA;cactaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia stricta;Opuntia stricta;5384075;NA;NA;NA;NA;NA;NA;NA;cactaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Parthenocissus quinquefolia;Parthenocissus quinquefolia;3039194;NA;NA;NA;NA;NA;NA;NA;vitaceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia amyclaea;Opuntia amyclea;5626003;NA;NA;NA;NA;NA;NA;NA;cactaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia amyclaea;Opuntia amyclea;5626003;NA;NA;NA;NA;NA;NA;NA;cactaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia dillenii;Opuntia dillenii;6378623;NA;NA;NA;NA;NA;NA;NA;cactaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia dillenii;Opuntia dillenii;6378623;NA;NA;NA;NA;NA;NA;NA;cactaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia engelmannii;Opuntia engelmanii;8014872;NA;NA;NA;NA;NA;NA;NA;cactaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia monacantha;Opuntia monacantha;5384142;NA;NA;NA;NA;NA;NA;NA;cactaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Opuntia phaeacantha;Opuntia phaeacantha;5384038;NA;NA;NA;NA;NA;NA;NA;cactaceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Oxalis debilis;Oxalis debilis;2891707;NA;NA;NA;NA;NA;NA;NA;oxalidaceae;south america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Culex quinquefasciatus;Culex quinquefasciatus;1652950;NA;NA;NA;NA;NA;NA;omni;insecta;north america;Cyprus;NA;NA;NA;disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Anodonta woodiana;Anodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;omni;mollusca;asia;Cyprus;NA;NA;NA;competition, predation, parasitism, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Anodonta woodiana;Anodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;omni;mollusca;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, predation, parasitism, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Baccharis halimifolia;Baccharis halimifolia;3129663;NA;NA;NA;NA;NA;NA;NA;asteraceae;north america;Cyprus;NA;NA;NA;competition, poisoning toxicity;NA;freshwater;NA;NA;peyton_et_al_2019
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;NA;NA;NA;NA;NA;herb;mollusca: bivalvia: corbiculidae;asia;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Morone americana;Morone americana;2394604;NA;NA;NA;NA;NA;NA;pred;fish;north america;Cyprus;NA;NA;NA;competition, predation, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;NA;NA;NA;NA;pred;perciformes: gobiidae;europe;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Proterorhinus marmoratus;Proterorhinus marmoratus;2379235;NA;NA;NA;NA;NA;NA;omni;actinopterygii: perciformes;europe;Cyprus;NA;NA;NA;competition, predation, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Hypostomus plecostomus;Hypostomus plecostomus;5202178;NA;NA;NA;NA;NA;NA;herb/det;fish;south america;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;pred;crustacean;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;pred;crustacean;africa;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;pred;crustacean;australia;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Lupinus arboreus;Lupinus arboreus;2963807;NA;NA;NA;NA;NA;NA;NA;fabaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Centranthus macrosiphon;Centranthus macrosiphon;7298966;NA;NA;NA;NA;NA;NA;NA;valerianaceae;africa;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Centranthus macrosiphon;Centranthus macrosiphon;7298966;NA;NA;NA;NA;NA;NA;NA;valerianaceae;europe;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Cenchrus spinifex;Cenchrus spinifex;5289726;NA;NA;NA;NA;NA;NA;NA;poaceae;north america;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Triops cancriformis;Triops cancriformis;2235058;NA;NA;NA;NA;NA;NA;NA;notostraca;NA;Cyprus;NA;NA;NA;competition, disease transmission, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cyprinella lutrensis;Cyprinella lutrensis;5207666;NA;NA;NA;NA;NA;NA;omni;fish;north america;Cyprus;NA;NA;NA;competition, hybridization, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cyprinella lutrensis;Cyprinella lutrensis;5207666;NA;NA;NA;NA;NA;NA;omni;fish;south america;Cyprus;NA;NA;NA;competition, hybridization, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;azollaceae;north america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;azollaceae;south america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Andropogon virginicus;Andropogon virginicus;2706080;NA;NA;NA;NA;NA;NA;NA;angiosperm;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Celastrus orbiculatus;Celastrus orbiculatus;3169169;NA;NA;NA;NA;NA;NA;NA;angiosperm;asia;Cyprus;NA;NA;NA;competition, hybridization, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Azolla mexicana;Azolla mexicana;11073901;NA;NA;NA;NA;NA;NA;NA;azollaceae;north america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cotoneaster lacteus;Cotoneaster lacteus;3026035;NA;NA;NA;NA;NA;NA;NA;rosaceae;asia;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;europe;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;asia;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus trichiatus;Echinogammarus trichiatus;4417132;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;europe;Cyprus;NA;NA;NA;disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus trichiatus;Echinogammarus trichiatus;4417132;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;asia;Cyprus;NA;NA;NA;disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Gammarus fasciatus;Gammarus fasciatus;2219837;NA;NA;NA;NA;NA;NA;omni;crustacean;north america;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Ammannia coccinea;Ammannia coccinea;3188711;NA;NA;NA;NA;NA;NA;NA;lythraceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Dikerogammarus bispinosus;Dikerogammarus bispinosus;4315704;NA;NA;NA;NA;NA;NA;omni;amphipoda;europe;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Dikerogammarus bispinosus;Dikerogammarus bispinosus;4315704;NA;NA;NA;NA;NA;NA;omni;amphipoda;asia;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Gyrodactylus salaris;Gyrodactylus salaris;5233598;NA;NA;NA;NA;NA;NA;parasite;platyhelminthes: trematoda;europe;Cyprus;NA;NA;NA;parasitism, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Channa argus;Channa argus;4284921;NA;NA;NA;NA;NA;NA;pred;fish;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Chrysemys picta;Chrysemys picta;2443133;NA;NA;NA;NA;NA;NA;NA;reptiles;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Penaeus aztecus;Penaeus aztecus;2223840;NA;NA;NA;NA;NA;NA;omni;NA;wa;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;NA;birds;NA;Cyprus;NA;NA;NA;competition, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;pred/det;fish;north america;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Procambarus virginalis;Procambarus virginalis;9442269;NA;NA;NA;NA;NA;NA;omni;decapoda;north america;Cyprus;NA;NA;NA;predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Chelydra serpentina;Chelydra serpentina;2441905;NA;NA;NA;NA;NA;NA;NA;reptilia;NA;Cyprus;NA;NA;NA;grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;angiosperm: haloragaceae;south america;Cyprus;NA;NA;NA;competition, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Micropterus dolomieu;Micropterus dolomieu;5211250;NA;NA;NA;NA;NA;NA;pred;fish;north america;Cyprus;NA;NA;NA;competition, predation, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Faxonius rusticus;Faxonius rusticus;8979506;NA;NA;NA;NA;NA;NA;omni;crustacean;north america;Cyprus;NA;NA;NA;competition, predation, disease transmission, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Fundulus heteroclitus;Fundulus heteroclitus;5712056;NA;NA;NA;NA;NA;NA;omni;fish;north america;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cherax destructor;Cherax destructor;4417558;NA;NA;NA;NA;NA;NA;omni;crustacean;australia;Cyprus;NA;NA;NA;predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Threskiornis aethiopicus;Threskiornis aethiopicus;2480764;NA;NA;NA;NA;NA;NA;NA;aves: pelecaniformes;NA;Cyprus;NA;NA;NA;competition, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Bufo mauritanicus;Bufo mauritanicus;10705538;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;NA;omni;fish;africa;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;omni;fish;africa;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Tilapia zillei;Tilapia zillei;2370703;NA;NA;NA;NA;NA;NA;omni;fish;africa;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;onagraceae;north america;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;pontederiaceae;south america;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Marisa cornuarietis;Marisa cornuarietis;2292586;NA;NA;NA;NA;NA;NA;omni;gastropod mollusc;south america;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Pomacea canaliculata;Pomacea canaliculata;2292582;NA;NA;NA;NA;NA;NA;NA;gastropod mollusc;NA;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Pomacea maculata;Pomacea maculata;7532642;NA;NA;NA;NA;NA;NA;NA;gastropod mollusc;NA;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing;NA;freshwater;NA;NA;peyton_et_al_2019
+Cynops pyrrhogaster;Cynops pyrrhogaster;2431862;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;competition, predation, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;NA;NA;NA;NA;NA;NA;NA;birds;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;asteraceae;africa;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;pred;fish;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Misgurnus mizolepis;Misgurnus mizolepis;2367907;NA;NA;NA;NA;NA;NA;pred;fish;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;NA;NA;NA;NA;NA;NA;angiosperm: haloragaceae;north america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;hydrocharitaceae;south america;Cyprus;NA;NA;NA;competition, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Rhinella marina;Rhinella marina;5216933;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;competition, predation, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Neocaridina heteropoda;Neocaridina heteropoda;10984544;NA;NA;NA;NA;NA;NA;omni;decapoda;at;Cyprus;NA;NA;NA;competition, predation;NA;freshwater;NA;NA;peyton_et_al_2019
+Neocaridina heteropoda;Neocaridina heteropoda;10984544;NA;NA;NA;NA;NA;NA;omni;decapoda;asia;Cyprus;NA;NA;NA;competition, predation;NA;freshwater;NA;NA;peyton_et_al_2019
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;NA;NA;NA;NA;NA;NA;omni;crustacean;australia;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;araceae;africa;Cyprus;NA;NA;NA;competition, disease transmission, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;araceae;south america?;Cyprus;NA;NA;NA;competition, disease transmission, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Salvinia molesta;Salvinia molesta;5274863;NA;NA;NA;NA;NA;NA;NA;salviniaceae;south america;Cyprus;NA;NA;NA;competition, disease transmission, biofouling, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;omni;bivalve mollusc;asia;Cyprus;NA;NA;NA;competition, biofouling, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;omni;bivalve mollusc;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, biofouling, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;omni;insecta;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, predation, disease transmission, parasitism, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Bellamya chinensis;Bellamya chinensis;9738098;NA;NA;NA;NA;NA;NA;herb;gastropod mollusc;asia;Cyprus;NA;NA;NA;competition, predation, disease transmission, parasitism, poisoning toxicity, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Oxyura jamaicensis;Oxyura jamaicensis;2498305;NA;NA;NA;NA;NA;NA;NA;birds;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Anodonta woodiana;Anodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;omni;mollusca;asia;Cyprus;NA;NA;NA;competition, predation, parasitism, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Anodonta woodiana;Anodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;omni;mollusca;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, predation, parasitism, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Grandidierella japonica;Grandidierella japonica;2219149;NA;NA;NA;NA;NA;NA;det;NA;tenwp;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;NA;NA;NA;NA;NA;herb;mollusca: bivalvia: corbiculidae;asia;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Morone americana;Morone americana;2394604;NA;NA;NA;NA;NA;NA;pred;fish;north america;Cyprus;NA;NA;NA;competition, predation, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;NA;NA;NA;NA;pred;perciformes: gobiidae;europe;Cyprus;NA;NA;NA;competition, disease transmission, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Proterorhinus marmoratus;Proterorhinus marmoratus;2379235;NA;NA;NA;NA;NA;NA;omni;actinopterygii: perciformes;europe;Cyprus;NA;NA;NA;competition, predation, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Pterois volitans;Pterois volitans;2334438;NA;NA;NA;NA;NA;NA;pred;NA;ip;Cyprus;NA;NA;NA;competition, predation, poisoning toxicity;NA;freshwater;NA;NA;peyton_et_al_2019
+Hypostomus plecostomus;Hypostomus plecostomus;5202178;NA;NA;NA;NA;NA;NA;herb/det;fish;south america;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;pred;crustacean;south east asia (tropical asia);Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;pred;crustacean;africa;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;pred;crustacean;australia;Cyprus;NA;NA;NA;competition, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Mytilopsis adamsi;Mytilopsis adamsi;6525791;NA;NA;NA;NA;NA;NA;susp;NA;trwa;Cyprus;NA;NA;NA;competition, biofouling;NA;freshwater;NA;NA;peyton_et_al_2019
+Triops cancriformis;Triops cancriformis;2235058;NA;NA;NA;NA;NA;NA;NA;notostraca;NA;Cyprus;NA;NA;NA;competition, disease transmission, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cyprinella lutrensis;Cyprinella lutrensis;5207666;NA;NA;NA;NA;NA;NA;omni;fish;north america;Cyprus;NA;NA;NA;competition, hybridization, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Cyprinella lutrensis;Cyprinella lutrensis;5207666;NA;NA;NA;NA;NA;NA;omni;fish;south america;Cyprus;NA;NA;NA;competition, hybridization, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Salamandra salamandra;Salamandra salamandra;2431776;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Castor canadensis;Castor canadensis;2439838;NA;NA;NA;NA;NA;NA;NA;mammals;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;azollaceae;north america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;azollaceae;south america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Azolla mexicana;Azolla mexicana;11073901;NA;NA;NA;NA;NA;NA;NA;azollaceae;north america;Cyprus;NA;NA;NA;competition, poisoning toxicity, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Python molurus;Python molurus;2465369;NA;NA;NA;NA;NA;NA;NA;reptiles;NA;Cyprus;NA;NA;NA;competition, predation;NA;freshwater;NA;NA;peyton_et_al_2019
+Hemigrapsus sanguineus;Hemigrapsus sanguineus;2225772;NA;NA;NA;NA;NA;NA;omni;NA;tenwp;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Eleutherodactylus planirostris;Eleutherodactylus planirostris;2424089;NA;NA;NA;NA;NA;NA;NA;amphibians;NA;Cyprus;NA;NA;NA;competition, predation, disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;NA;NA;NA;NA;NA;NA;mammals;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;europe;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;asia;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus trichiatus;Echinogammarus trichiatus;4417132;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;europe;Cyprus;NA;NA;NA;disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Echinogammarus trichiatus;Echinogammarus trichiatus;4417132;NA;NA;NA;NA;NA;NA;omni;crustacea: gammaridea;asia;Cyprus;NA;NA;NA;disease transmission;NA;freshwater;NA;NA;peyton_et_al_2019
+Gammarus fasciatus;Gammarus fasciatus;2219837;NA;NA;NA;NA;NA;NA;omni;crustacean;north america;Cyprus;NA;NA;NA;competition, predation, grazing  herbivory  browsing, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019
+Ammannia coccinea;Ammannia coccinea;3188711;NA;NA;NA;NA;NA;NA;NA;lythraceae;north america;Cyprus;NA;NA;NA;competition;NA;freshwater;NA;NA;peyton_et_al_2019
+Aedes japonicus;Aedes japonicus;1652212;NA;NA;NA;NA;NA;NA;NA;insecta: diptera: culicidae;asia;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Aonyx cinereus;Aonyx cinereus;5218899;NA;NA;NA;NA;NA;NA;NA;mammals;NA;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Dikerogammarus bispinosus;Dikerogammarus bispinosus;4315704;NA;NA;NA;NA;NA;NA;omni;amphipoda;europe;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Dikerogammarus bispinosus;Dikerogammarus bispinosus;4315704;NA;NA;NA;NA;NA;NA;omni;amphipoda;asia;Cyprus;NA;NA;NA;NA;NA;freshwater;NA;NA;peyton_et_al_2019
+Gyrodactylus salaris;Gyrodactylus salaris;5233598;NA;NA;NA;NA;NA;NA;parasite;platyhelminthes: trematoda;europe;Cyprus;NA;NA;NA;parasitism, interactions with other ias;NA;freshwater;NA;NA;peyton_et_al_2019

@@ -1,0 +1,485 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Eleutherodactylus planirostris;Eleutherodactylus planirostris;2424089;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;riparian;NA;NA;NATSERV_2025
+Glandirana rugosa;Glandirana rugosa;2427326;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- riparian- shallow water- creek- high gradient- moderate gradient- pool;NA;NA;NATSERV_2025
+Osteopilus septentrionalis;Osteopilus septentrionalis;2428083;NA;NA;NA;NA;NA;NA;carnivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;temporary pool- herbaceous wetland- scrub-shrub wetland- riparian- shallow water- creek- pool;NA;NA;NATSERV_2025
+Pseudotriton ruber;Pseudotriton ruber;2431459;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;forested wetland- riparian- creek- spring/spring brook- pool;NA;NA;NATSERV_2025
+Pseudotriton ruber;Pseudotriton ruber;2431459;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;forested wetland- riparian- creek- spring/spring brook- pool;NA;NA;NATSERV_2025
+Rhinella marina;Rhinella marina;5216933;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;carnivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- creek- moderate gradient- low gradient- pool;NA;NA;NATSERV_2025
+Aix galericulata;Aix galericulata;2498388;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alopochen aegyptiaca;Alopochen aegyptiaca;2498252;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alopochen aegyptiaca;Alopochen aegyptiaca;2498252;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cygnus olor;Cygnus olor;2498343;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- riparian- shallow water- big river- low gradient- bay/sound- river mouth/tidal river- lagoon- tidal flat/shore- herbaceous wetland;NA;NA;NATSERV_2025
+Cygnus olor;Cygnus olor;2498343;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- riparian- shallow water- big river- low gradient- bay/sound- river mouth/tidal river- lagoon- tidal flat/shore- herbaceous wetland;NA;NA;NATSERV_2025
+Porphyrio porphyrio;Porphyrio porphyrio;2474416;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;granivore, frugivore, nectarivore;NA;NA;United States;NA;NA;NA;NA;NA;riparian;NA;NA;NATSERV_2025
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;NA;NA;NA;NA;NA;NA;invertivore, herbivore, granivore, frugivore, nectarivore;NA;NA;United States;NA;NA;NA;NA;NA;riparian;NA;NA;NATSERV_2025
+Caiman crocodilus;Caiman crocodilus;8953936;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- scrub-shrub wetland- forested wetland- riparian- shallow water- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- river mouth/tidal river- herbaceous wetland;NA;NA;NATSERV_2025
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- river mouth/tidal river- herbaceous wetland;NA;NA;NATSERV_2025
+Python molurus;Python molurus;2465369;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Varanus niloticus;Varanus niloticus;2470656;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Palea steindachneri;Palea steindachneri;2442749;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- riparian- shallow water- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Pelodiscus sinensis;Pelodiscus sinensis;5220435;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- riparian- shallow water- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- forested wetland- riparian- shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- forested wetland- riparian- shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Acanthogobius flavimanus;Acanthogobius flavimanus;2375974;NA;NA;NA;NA;NA;NA;piscivore, invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;big river- medium river- creek- low gradient- bay/sound- river mouth/tidal river- lagoon;NA;NA;NATSERV_2025
+Amatitlania nigrofasciata;Amatitlania nigrofasciata;2370027;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;spring/spring brook- pool;NA;NA;NATSERV_2025
+Ameca splendens;Ameca splendens;2347699;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;spring/spring brook;NA;NA;NATSERV_2025
+Amphilophus citrinellus;Amphilophus citrinellus;2370102;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Amphilophus trimaculatus;Amphilophus trimaculatus;2371925;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water;NA;NA;NATSERV_2025
+Anablepsoides hartii;Anablepsoides hartii;7924816;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient- pool;NA;NA;NATSERV_2025
+Astronotus ocellatus;Astronotus ocellatus;2370243;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- creek- low gradient;NA;NA;NATSERV_2025
+Astronotus ocellatus;Astronotus ocellatus;2370243;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- creek- low gradient;NA;NA;NATSERV_2025
+Belonesox belizanus;Belonesox belizanus;2350149;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Carassius gibelio;Carassius gibelio;2366634;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Channa argus;Channa argus;4284921;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Channa maculata;Channa maculata;2391554;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Channa micropeltes;Channa micropeltes;2391455;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Chitala ornata;Chitala ornata;2402260;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cichla ocellaris;Cichla ocellaris;5208153;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Cichlasoma bimaculatum;Cichlasoma bimaculatum;2371933;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;forested wetland- creek- low gradient;NA;NA;NATSERV_2025
+Clarias batrachus;Clarias batrachus;5202683;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;forested wetland- shallow water- medium river- creek- low gradient;NA;NA;NATSERV_2025
+Colossoma macropomum;Colossoma macropomum;2353152;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- low gradient;NA;NA;NATSERV_2025
+Coptodon zillii;Coptodon zillii;2370703;NA;NA;NA;NA;NA;NA;piscivore, invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- medium river- creek- spring/spring brook- bay/sound- river mouth/tidal river- lagoon- near shore;NA;NA;NATSERV_2025
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Cyprinodon pisteri;Cyprinodon pisteri;2347910;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;temporary pool- herbaceous wetland- spring/spring brook- pool;NA;NA;NATSERV_2025
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- scrub-shrub wetland- forested wetland- shallow water- big river- medium river- creek- low gradient- pool- river mouth/tidal river;NA;NA;NATSERV_2025
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- scrub-shrub wetland- forested wetland- shallow water- big river- medium river- creek- low gradient- pool- river mouth/tidal river;NA;NA;NATSERV_2025
+Dallia pectoralis;Dallia pectoralis;5203120;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- scrub-shrub wetland- forested wetland- shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Dallia pectoralis;Dallia pectoralis;5203120;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- scrub-shrub wetland- forested wetland- shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Danio rerio;Danio rerio;9797255;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Devario malabaricus;Devario malabaricus;2361527;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- forested wetland- shallow water- big river- medium river- creek- spring/spring brook- low gradient- pool- bay/sound- river mouth/tidal river- lagoon- tidal flat/shore- herbaceous wetland;NA;NA;NATSERV_2025
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- forested wetland- shallow water- big river- medium river- creek- spring/spring brook- low gradient- pool- bay/sound- river mouth/tidal river- lagoon- tidal flat/shore- herbaceous wetland;NA;NA;NATSERV_2025
+Geophagus surinamensis;Geophagus surinamensis;5208434;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Gymnocephalus cernua;Gymnocephalus cernua;5209574;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- low gradient- pool;NA;NA;NATSERV_2025
+Gymnocephalus cernua;Gymnocephalus cernua;5209574;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- low gradient- pool;NA;NA;NATSERV_2025
+Hemichromis bimaculatus;Hemichromis bimaculatus;2371368;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Hemichromis bimaculatus;Hemichromis bimaculatus;2371368;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Hemichromis letourneuxi;Hemichromis letourneuxi;2371363;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Hemichromis letourneuxi;Hemichromis letourneuxi;2371363;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Heros severus;Heros severus;5208367;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;spring/spring brook;NA;NA;NATSERV_2025
+Hoplosternum littorale;Hoplosternum littorale;2342499;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hypomesus nipponensis;Hypomesus nipponensis;2410890;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek;NA;NA;NATSERV_2025
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- medium river;NA;NA;NATSERV_2025
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- medium river;NA;NA;NATSERV_2025
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- moderate gradient- low gradient;NA;NA;NATSERV_2025
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- moderate gradient- low gradient;NA;NA;NATSERV_2025
+Hypostomus plecostomus;Hypostomus plecostomus;5202178;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;spring/spring brook;NA;NA;NATSERV_2025
+Ictiobus bubalus;Ictiobus bubalus;2359075;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Ictiobus bubalus;Ictiobus bubalus;2359075;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Ictiobus niger;Ictiobus niger;2359079;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Ictiobus niger;Ictiobus niger;2359079;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Lepisosteus platyrhincus;Lepisosteus platyrhincus;2346698;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Lepisosteus platyrhincus;Lepisosteus platyrhincus;2346698;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Lepomis humilis;Lepomis humilis;2394483;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Lepomis humilis;Lepomis humilis;2394483;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Leporinus fasciatus;Leporinus fasciatus;2355387;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;low gradient;NA;NA;NATSERV_2025
+Leuciscus idus;Leuciscus idus;4409643;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Macrognathus siamensis;Macrognathus siamensis;5204055;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Mayaheros urophthalmus;Mayaheros urophthalmus;9539561;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- bay/sound- lagoon;NA;NA;NATSERV_2025
+Melanochromis auratus;Melanochromis auratus;2373186;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;spring/spring brook;NA;NA;NATSERV_2025
+Metynnis lippincottianus;Metynnis lippincottianus;2353419;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;low gradient;NA;NA;NATSERV_2025
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient- pool;NA;NA;NATSERV_2025
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;creek- low gradient- pool;NA;NA;NATSERV_2025
+Mylopharyngodon piceus;Mylopharyngodon piceus;2362110;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Mylopharyngodon piceus;Mylopharyngodon piceus;2362110;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- medium river;NA;NA;NATSERV_2025
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- medium river;NA;NA;NATSERV_2025
+Oncorhynchus chrysogaster;Oncorhynchus chrysogaster;5204009;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- high gradient- moderate gradient- riffle- pool;NA;NA;NATSERV_2025
+Oncorhynchus virginalis;Oncorhynchus virginalis;11158936;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- medium river- creek- spring/spring brook- high gradient- riffle- pool;NA;NA;NATSERV_2025
+Oncorhynchus virginalis;Oncorhynchus virginalis;11158936;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- medium river- creek- spring/spring brook- high gradient- riffle- pool;NA;NA;NATSERV_2025
+Oreochromis aureus;Oreochromis aureus;2372367;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- river mouth/tidal river;NA;NA;NATSERV_2025
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;NA;piscivore, invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- spring/spring brook- low gradient- pool- bay/sound- river mouth/tidal river;NA;NA;NATSERV_2025
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Oreochromis urolepis;Oreochromis urolepis;4285689;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Osteoglossum bicirrhosum;Osteoglossum bicirrhosum;5212838;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- low gradient;NA;NA;NATSERV_2025
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;NA;NA;NA;NA;carnivore, piscivore, invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Pelmatolapia mariae;Pelmatolapia mariae;9552432;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Pethia conchonius;Pethia conchonius;7572096;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pethia gelius;Pethia gelius;7554524;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Piaractus brachypomus;Piaractus brachypomus;2353225;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- low gradient;NA;NA;NATSERV_2025
+Piaractus brachypomus;Piaractus brachypomus;2353225;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- low gradient;NA;NA;NATSERV_2025
+Piaractus mesopotamicus;Piaractus mesopotamicus;2353219;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Poecilia latipinna;Poecilia latipinna;5203752;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;forested wetland- shallow water- big river- medium river- creek- spring/spring brook- low gradient- pool- bay/sound- river mouth/tidal river- lagoon- tidal flat/shore- herbaceous wetland;NA;NA;NATSERV_2025
+Poecilia latipinna;Poecilia latipinna;5203752;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;forested wetland- shallow water- big river- medium river- creek- spring/spring brook- low gradient- pool- bay/sound- river mouth/tidal river- lagoon- tidal flat/shore- herbaceous wetland;NA;NA;NATSERV_2025
+Poecilia mexicana;Poecilia mexicana;8400492;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- creek- spring/spring brook- low gradient- pool;NA;NA;NATSERV_2025
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;creek- spring/spring brook- low gradient- pool;NA;NA;NATSERV_2025
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;creek- spring/spring brook- low gradient- pool;NA;NA;NATSERV_2025
+Poecilia sphenops;Poecilia sphenops;5203748;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Poeciliopsis gracilis;Poeciliopsis gracilis;2350503;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Proterorhinus semilunaris;Proterorhinus semilunaris;2379245;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;medium river- river mouth/tidal river;NA;NA;NATSERV_2025
+Proterorhinus semilunaris;Proterorhinus semilunaris;2379245;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;medium river- river mouth/tidal river;NA;NA;NATSERV_2025
+Pseudotropheus johannii;Pseudotropheus johannii;2373191;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- spring/spring brook;NA;NA;NATSERV_2025
+Pseudotropheus zebra;Pseudotropheus zebra;2373039;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;spring/spring brook;NA;NA;NATSERV_2025
+Pterodoras granulosus;Pterodoras granulosus;2343967;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;medium river- creek- low gradient;NA;NA;NATSERV_2025
+Pterygoplichthys ambrosettii;Pterygoplichthys ambrosettii;5851833;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pterygoplichthys disjunctivus;Pterygoplichthys disjunctivus;2340003;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pterygoplichthys multiradiatus;Pterygoplichthys multiradiatus;2339962;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Pterygoplichthys pardalis;Pterygoplichthys pardalis;2339971;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pterygoplichthys pardalis;Pterygoplichthys pardalis;2339971;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Puntigrus tetrazona;Puntigrus tetrazona;8214163;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pylodictis olivaris;Pylodictis olivaris;2341077;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- moderate gradient- low gradient- riffle- pool;NA;NA;NATSERV_2025
+Pylodictis olivaris;Pylodictis olivaris;2341077;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- moderate gradient- low gradient- riffle- pool;NA;NA;NATSERV_2025
+Rhinogobius brunneus;Rhinogobius brunneus;2377583;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Rhodeus sericeus;Rhodeus sericeus;2360803;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Rocio octofasciata;Rocio octofasciata;2369703;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Salmo letnica;Salmo letnica;2351552;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Salmo trutta;Salmo trutta;8215487;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek- spring/spring brook- high gradient- moderate gradient- low gradient- riffle- pool- bay/sound- river mouth/tidal river- pelagic- near shore;NA;NA;NATSERV_2025
+Salmo trutta;Salmo trutta;8215487;NA;NA;NA;NA;NA;NA;piscivore, invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek- spring/spring brook- high gradient- moderate gradient- low gradient- riffle- pool- bay/sound- river mouth/tidal river- pelagic- near shore;NA;NA;NATSERV_2025
+Sander lucioperca;Sander lucioperca;2382155;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Sarotherodon melanotheron;Sarotherodon melanotheron;4285710;NA;NA;NA;NA;NA;NA;herbivore;NA;NA;United States;NA;NA;NA;NA;NA;low gradient- bay/sound- river mouth/tidal river- lagoon;NA;NA;NATSERV_2025
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;NA;NA;NA;NA;NA;NA;invertivore, herbivore;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Serrasalmus rhombeus;Serrasalmus rhombeus;2354124;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water;NA;NA;NATSERV_2025
+Thorichthys meeki;Thorichthys meeki;2370898;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- creek- low gradient;NA;NA;NATSERV_2025
+Tinca tinca;Tinca tinca;2362524;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Tinca tinca;Tinca tinca;2362524;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- low gradient- pool;NA;NA;NATSERV_2025
+Trichromis salvini;Trichromis salvini;9321404;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Tridentiger bifasciatus;Tridentiger bifasciatus;2376461;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- bay/sound- river mouth/tidal river- herbaceous wetland;NA;NA;NATSERV_2025
+Xiphophorus hellerii;Xiphophorus hellerii;8246728;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- creek- spring/spring brook- low gradient- pool;NA;NA;NATSERV_2025
+Xiphophorus maculatus;Xiphophorus maculatus;2350164;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Xiphophorus variatus;Xiphophorus variatus;2350220;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek- spring/spring brook- low gradient;NA;NA;NATSERV_2025
+Gymnocorymbus ternetzi;Gymnocorymbus ternetzi;2353920;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Platichthys flesus;Platichthys flesus;2409330;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Platichthys flesus;Platichthys flesus;2409330;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pterois volitans;Pterois volitans;2334438;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;near shore;NA;NA;NATSERV_2025
+Trichopsis vittata;Trichopsis vittata;5211201;NA;NA;NA;NA;NA;NA;invertivore;NA;NA;United States;NA;NA;NA;NA;NA;creek- low gradient;NA;NA;NATSERV_2025
+Sinanodonta woodiana;Sinanodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ampullaceana balthica;Ampullaceana balthica;9991201;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Antillorbis aeruginosus;Antillorbis aeruginosus;8328934;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;temporary pool- shallow water;NA;NA;NATSERV_2025
+Bithynia tentaculata;Bithynia tentaculata;2299854;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Bithynia tentaculata;Bithynia tentaculata;2299854;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Callinina georgiana;Callinina georgiana;10960437;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;medium river- creek- low gradient;NA;NA;NATSERV_2025
+Callinina georgiana;Callinina georgiana;10960437;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;medium river- creek- low gradient;NA;NA;NATSERV_2025
+Cipangopaludina chinensis;Cipangopaludina chinensis;9738098;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Cipangopaludina chinensis;Cipangopaludina chinensis;9738098;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- low gradient- pool;NA;NA;NATSERV_2025
+Drepanotrema cimex;Drepanotrema cimex;2290950;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;temporary pool- shallow water;NA;NA;NATSERV_2025
+Drepanotrema kermatoides;Drepanotrema kermatoides;2290952;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Gillia altilis;Gillia altilis;5192436;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Gillia altilis;Gillia altilis;5192436;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Gyraulus albus;Gyraulus albus;4562206;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Heterogen japonica;Heterogen japonica;2292566;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Marisa cornuarietis;Marisa cornuarietis;2292586;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Melanoides tuberculatus;Melanoides tuberculatus;4362965;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- creek- spring/spring brook;NA;NA;NATSERV_2025
+Orientogalba viridis;Orientogalba viridis;9548515;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pila scutata;Pila scutata;7830566;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Planorbarius corneus;Planorbarius corneus;2290946;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Planorbarius corneus;Planorbarius corneus;2290946;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pomacea bridgesii;Pomacea bridgesii;2292581;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pomacea canaliculata;Pomacea canaliculata;2292582;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pomacea maculata;Pomacea maculata;7532642;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- medium river- bay/sound- river mouth/tidal river- lagoon;NA;NA;NATSERV_2025
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- medium river- bay/sound- river mouth/tidal river- lagoon;NA;NA;NATSERV_2025
+Pyrgophorus coronatus;Pyrgophorus coronatus;4361884;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Radix auricularia;Radix auricularia;5189888;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Radix auricularia;Radix auricularia;5189888;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Stenophysa marmorata;Stenophysa marmorata;8361961;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Tarebia granifera;Tarebia granifera;2300928;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- pool;NA;NA;NATSERV_2025
+Thiara indefinita;Thiara indefinita;5192659;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Thiara kauaiensis;Thiara kauaiensis;5192660;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Thiara verreauiana;Thiara verreauiana;10273307;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Valvata piscinalis;Valvata piscinalis;2298076;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek- low gradient;NA;NA;NATSERV_2025
+Valvata piscinalis;Valvata piscinalis;2298076;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek- low gradient;NA;NA;NATSERV_2025
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- high gradient- moderate gradient- low gradient- bay/sound- river mouth/tidal river;NA;NA;NATSERV_2025
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- big river- medium river- creek- high gradient- moderate gradient- low gradient- bay/sound- river mouth/tidal river;NA;NA;NATSERV_2025
+Dreissena bugensis;Dreissena bugensis;2287073;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Dreissena bugensis;Dreissena bugensis;2287073;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek- high gradient- moderate gradient- low gradient- riffle- pool- river mouth/tidal river;NA;NA;NATSERV_2025
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek- high gradient- moderate gradient- low gradient- riffle- pool- river mouth/tidal river;NA;NA;NATSERV_2025
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Magallana gigas;Magallana gigas;7820753;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pisidium amnicum;Pisidium amnicum;2286691;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pisidium amnicum;Pisidium amnicum;2286691;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pisidium henslowanum;Pisidium henslowanum;7857878;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek;NA;NA;NATSERV_2025
+Pisidium henslowanum;Pisidium henslowanum;7857878;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;deep water- shallow water- big river- medium river- creek;NA;NA;NATSERV_2025
+Pisidium moitessierianum;Pisidium moitessierianum;7983644;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pisidium moitessierianum;Pisidium moitessierianum;7983644;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pisidium supinum;Pisidium supinum;7403632;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pisidium supinum;Pisidium supinum;7403632;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Sphaerium corneum;Sphaerium corneum;2286709;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Sphaerium corneum;Sphaerium corneum;2286709;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Grandidierella japonica;Grandidierella japonica;2219149;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Faxonius obscurus;Faxonius obscurus;8819510;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;creek;NA;NA;NATSERV_2025
+Faxonius obscurus;Faxonius obscurus;8819510;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;creek;NA;NA;NATSERV_2025
+Faxonius rusticus;Faxonius rusticus;8979506;NA;NA;NA;NA;NA;NA;detritivore;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- medium river- creek- low gradient- riffle- pool;NA;NA;NATSERV_2025
+Faxonius rusticus;Faxonius rusticus;8979506;NA;NA;NA;NA;NA;NA;detritivore;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- medium river- creek- low gradient- riffle- pool;NA;NA;NATSERV_2025
+Faxonius transfuga;Faxonius transfuga;8901373;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Procambarus acutus;Procambarus acutus;2227289;NA;NA;NA;NA;NA;NA;detritivore;NA;NA;Canada;NA;NA;NA;NA;NA;temporary pool- riparian- shallow water- spring/spring brook- low gradient- pool;NA;NA;NATSERV_2025
+Procambarus acutus;Procambarus acutus;2227289;NA;NA;NA;NA;NA;NA;detritivore;NA;NA;United States;NA;NA;NA;NA;NA;temporary pool- riparian- shallow water- spring/spring brook- low gradient- pool;NA;NA;NATSERV_2025
+Procambarus zonangulus;Procambarus zonangulus;2227231;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;shallow water- medium river- creek;NA;NA;NATSERV_2025
+Procambarus zonangulus;Procambarus zonangulus;2227231;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;shallow water- medium river- creek;NA;NA;NATSERV_2025
+Cyclestheria hislopi;Cyclestheria hislopi;2234686;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;temporary pool- herbaceous wetland- bog/fen;NA;NA;NATSERV_2025
+Synidotea laevidorsalis;Synidotea laevidorsalis;2204780;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;near shore;NA;NA;NATSERV_2025
+Bythotrephes longimanus;Bythotrephes longimanus;2234644;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Bythotrephes longimanus;Bythotrephes longimanus;2234644;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cercopagis pengoi;Cercopagis pengoi;2234642;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eriocheir japonicus;Eriocheir japonicus;5863367;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;near shore;NA;NA;NATSERV_2025
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;near shore;NA;NA;NATSERV_2025
+Exopalaemon modestus;Exopalaemon modestus;9526094;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hemimysis anomala;Hemimysis anomala;2220312;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Limnoithona tetraspina;Limnoithona tetraspina;2116687;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Palaemon elegans;Palaemon elegans;2224979;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;near shore;NA;NA;NATSERV_2025
+Palaemon macrodactylus;Palaemon macrodactylus;2224970;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Potimirim potimirim;Potimirim potimirim;2223068;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pseudodiaptomus forbesi;Pseudodiaptomus forbesi;2114770;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Tachidius triangularis;Tachidius triangularis;2110940;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cercyon laminatus;Cercyon laminatus;1034447;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cryptopleurum subtile;Cryptopleurum subtile;1034244;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Helophorus grandis;Helophorus grandis;1033951;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Tanysphyrus ater;Tanysphyrus ater;4469707;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Parapoynx diminutalis;Parapoynx diminutalis;1884479;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ischnura senegalensis;Ischnura senegalensis;1423286;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aedes japonicus;Aedes japonicus;1652212;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aedes japonicus;Aedes japonicus;1652212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Bolbophorus confusus;Bolbophorus confusus;2503619;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aporrectodea bowcrowensis;Aporrectodea bowcrowensis;2307760;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aporrectodea caliginosa;Aporrectodea caliginosa;2307759;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aporrectodea limicola;Aporrectodea limicola;4410778;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aporrectodea limicola;Aporrectodea limicola;4410778;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Branchiura sowerbyi;Branchiura sowerbyi;2308574;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cambarincola vitreus;Cambarincola vitreus;7684117;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cambarincola vitreus;Cambarincola vitreus;7684117;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Chaetogaster diaphanus;Chaetogaster diaphanus;5194017;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Chaetogaster diaphanus;Chaetogaster diaphanus;5194017;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Dendrobaena octaedra;Dendrobaena octaedra;7772922;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Dendrobaena octaedra;Dendrobaena octaedra;7772922;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eisenia foetida;Eisenia foetida;5815560;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eisenia foetida;Eisenia foetida;5815560;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eukerria saltensis;Eukerria saltensis;4410232;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hirudo medicinalis;Hirudo medicinalis;2308887;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pristina jenkinae;Pristina jenkinae;5739724;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Rhyacodrilus falciformis;Rhyacodrilus falciformis;2308497;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Spirosperma ferox;Spirosperma ferox;2308512;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aphelenchoides besseyi;Aphelenchoides besseyi;4559429;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aphelenchoides fragariae;Aphelenchoides fragariae;4559460;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aphelenchoides parietinus;Aphelenchoides parietinus;4559471;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Criconema sphagni;Criconema sphagni;4556599;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Crossonema menzeli;Crossonema menzeli;4556722;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ditylenchus destructor;Ditylenchus destructor;4555875;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ditylenchus dipsaci;Ditylenchus dipsaci;2283953;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Helicotylenchus crenacauda;Helicotylenchus crenacauda;4556488;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Helicotylenchus erythrinae;Helicotylenchus erythrinae;4556505;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Helicotylenchus multicinctus;Helicotylenchus multicinctus;2284095;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hemicycliophora gracilis;Hemicycliophora gracilis;7023081;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hemicycliophora similis;Hemicycliophora similis;7023142;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hemicycliophora vidua;Hemicycliophora vidua;7023170;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Heterodera schachtii;Heterodera schachtii;5188669;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hirschmanniella gracilis;Hirschmanniella gracilis;4556334;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hoplolaimus galeatus;Hoplolaimus galeatus;2284107;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Longidorus elongatus;Longidorus elongatus;4554410;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lophopodella carteri;Lophopodella carteri;1003647;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lophopodella carteri;Lophopodella carteri;1003647;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Mesocriconema curvatum;Mesocriconema curvatum;4556709;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Mesocriconema xenoplax;Mesocriconema xenoplax;2284059;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ogma octangulare;Ogma octangulare;4556625;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pratylenchus pratensis;Pratylenchus pratensis;2284124;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Rotylenchus robustus;Rotylenchus robustus;2284117;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Scutellonema brachyurum;Scutellonema brachyurum;4556480;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Trichodorus primitivus;Trichodorus primitivus;2279608;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Tylenchorhynchus annulatus;Tylenchorhynchus annulatus;7023759;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Tylenchorhynchus dubius;Tylenchorhynchus dubius;2283945;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Xiphinema diversicaudatum;Xiphinema diversicaudatum;4554435;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Craspedacusta sowerbyi;Craspedacusta sowerbyi;4408321;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Craspedacusta sowerbyi;Craspedacusta sowerbyi;4408321;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Myxobolus cerebralis;Myxobolus cerebralis;4579979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Myxobolus cerebralis;Myxobolus cerebralis;4579979;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Azolla pinnata;Azolla pinnata;2650106;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ceratopteris thalictroides;Ceratopteris thalictroides;2651586;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Marsilea minuta;Marsilea minuta;5274876;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Marsilea mutica;Marsilea mutica;5613347;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Marsilea quadrifolia;Marsilea quadrifolia;5274875;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Marsilea quadrifolia;Marsilea quadrifolia;5274875;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Salvinia auriculata;Salvinia auriculata;5274861;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Salvinia molesta;Salvinia molesta;5274863;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Salvinia natans;Salvinia natans;5274858;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Acorus calamus;Acorus calamus;2873769;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Acorus calamus;Acorus calamus;2873769;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alisma lanceolatum;Alisma lanceolatum;2865125;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alisma lanceolatum;Alisma lanceolatum;2865125;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alisma plantago-aquatica;Alisma plantago-aquatica;2865100;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alisma plantago-aquatica;Alisma plantago-aquatica;2865100;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aponogeton distachyos;Aponogeton distachyos;5328593;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Arum italicum;Arum italicum;5330661;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Arum italicum;Arum italicum;5330661;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Baldellia ranunculoides;Baldellia ranunculoides;2864546;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Blyxa aubertii;Blyxa aubertii;2865952;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Butomus umbellatus;Butomus umbellatus;2864467;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Butomus umbellatus;Butomus umbellatus;2864467;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Canna indica;Canna indica;8034409;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cocos nucifera;Cocos nucifera;2735117;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cynodon dactylon;Cynodon dactylon;6109637;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cynodon dactylon;Cynodon dactylon;6109637;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus aggregatus;Cyperus aggregatus;2713662;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus involucratus;Cyperus involucratus;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus iria;Cyperus iria;2715729;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus iria;Cyperus iria;2715729;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus papyrus;Cyperus papyrus;2716311;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus prolifer;Cyperus prolifer;2715505;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cyperus rotundus;Cyperus rotundus;2714818;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Echinochloa colona;Echinochloa colona;6431411;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eichhornia azurea;Eichhornia azurea;7494501;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eleocharis dulcis;Eleocharis dulcis;2717712;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eleusine indica;Eleusine indica;2705953;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eleusine indica;Eleusine indica;2705953;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eragrostis bahiensis;Eragrostis bahiensis;2705452;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Eriocaulon cinereum;Eriocaulon cinereum;2691022;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Fuirena umbellata;Fuirena umbellata;2718992;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Glyceria maxima;Glyceria maxima;2705484;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Glyceria maxima;Glyceria maxima;2705484;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Gynerium sagittatum;Gynerium sagittatum;5289743;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hedychium coronarium;Hedychium coronarium;7883492;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Heliconia latispatha;Heliconia latispatha;2760940;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Holcus lanatus;Holcus lanatus;2706164;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;scrub-shrub wetland- bog/fen;NA;NA;NATSERV_2025
+Holcus lanatus;Holcus lanatus;2706164;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;scrub-shrub wetland- bog/fen;NA;NA;NATSERV_2025
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hydrocharis morsus-ranae;Hydrocharis morsus-ranae;5329266;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hydrocharis morsus-ranae;Hydrocharis morsus-ranae;5329266;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hydrocleys nymphoides;Hydrocleys nymphoides;2864584;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hymenachne amplexicaulis;Hymenachne amplexicaulis;2705781;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Iris pseudacorus;Iris pseudacorus;5298231;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Iris pseudacorus;Iris pseudacorus;5298231;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Luziola peruviana;Luziola peruviana;2706177;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Monochoria vaginalis;Monochoria vaginalis;8238520;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Murdannia keisak;Murdannia keisak;2764809;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Najas graminea;Najas graminea;5329404;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Najas minor;Najas minor;5329434;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Najas minor;Najas minor;5329434;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Oplismenus burmannii;Oplismenus burmannii;2705738;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Oryza sativa;Oryza sativa;2703459;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ottelia alismoides;Ottelia alismoides;5329515;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Pinellia ternata;Pinellia ternata;8678824;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Potamogeton crispus;Potamogeton crispus;5301162;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Potamogeton crispus;Potamogeton crispus;5301162;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Potamogeton diversifolius;Potamogeton diversifolius;5301163;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- medium river- creek- spring/spring brook;NA;NA;NATSERV_2025
+Potamogeton diversifolius;Potamogeton diversifolius;5301163;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- medium river- creek- spring/spring brook;NA;NA;NATSERV_2025
+Sansevieria trifasciata;Sansevieria trifasciata;11041822;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Schoenoplectus lacustris;Schoenoplectus lacustris;2710941;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Scleria microcarpa;Scleria microcarpa;2712277;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Spartina densiflora;Spartina densiflora;9258547;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Spartina densiflora;Spartina densiflora;9258547;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Stratiotes aloides;Stratiotes aloides;5329192;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Typha laxmannii;Typha laxmannii;5289503;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Uncinia hamata;Uncinia hamata;2718069;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Urochloa mutica;Urochloa mutica;2705848;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Vallisneria spiralis;Vallisneria spiralis;2865526;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Wolffia arrhiza;Wolffia arrhiza;5330092;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Zantedeschia aethiopica;Zantedeschia aethiopica;2868827;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Zostera japonica;Zostera japonica;2863943;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Zostera japonica;Zostera japonica;2863943;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aeschynomene sensitiva;Aeschynomene sensitiva;2949316;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ageratum conyzoides;Ageratum conyzoides;5401673;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alysicarpus vaginalis;Alysicarpus vaginalis;2948605;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Asystasia gangetica;Asystasia gangetica;3173254;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Brassica rapa;Brassica rapa;7903057;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Brassica rapa;Brassica rapa;7903057;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Caesalpinia pulcherrima;Caesalpinia pulcherrima;2958715;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Callitriche brutia;Callitriche brutia;8402883;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Callitriche brutia;Callitriche brutia;8402883;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Caperonia palustris;Caperonia palustris;3055012;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cardamine hirsuta;Cardamine hirsuta;3046258;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cardamine hirsuta;Cardamine hirsuta;3046258;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Centella asiatica;Centella asiatica;3034128;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Clematis viorna;Clematis viorna;3033562;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Clematis viorna;Clematis viorna;3033562;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Crotalaria incana;Crotalaria incana;2942375;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Crotalaria pallida;Crotalaria pallida;8260433;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Crotalaria retusa;Crotalaria retusa;2942610;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Croton argenteus;Croton argenteus;3054483;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Croton trinitatis;Croton trinitatis;3058861;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cucumis melo;Cucumis melo;2874570;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cucumis melo;Cucumis melo;2874570;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cucurbita maxima;Cucurbita maxima;2874515;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Cuphea carthagenensis;Cuphea carthagenensis;3188685;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Dalechampia scandens;Dalechampia scandens;3055569;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Desmodium incanum;Desmodium incanum;2967060;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Gliricidia sepium;Gliricidia sepium;8082978;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Heliotropium indicum;Heliotropium indicum;2925788;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hottonia palustris;Hottonia palustris;4006551;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Hygrophila polysperma;Hygrophila polysperma;5415355;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ipomoea aquatica;Ipomoea aquatica;2928525;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lagerstroemia indica;Lagerstroemia indica;3188725;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lamium amplexicaule;Lamium amplexicaule;2926679;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lamium amplexicaule;Lamium amplexicaule;2926679;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Leonurus sibiricus;Leonurus sibiricus;5341392;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Leonurus sibiricus;Leonurus sibiricus;5341392;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Limnophila sessiliflora;Limnophila sessiliflora;5415001;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lindernia crustacea;Lindernia crustacea;3171892;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lonchocarpus punctatus;Lonchocarpus punctatus;2969116;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ludwigia peruviana;Ludwigia peruviana;5421024;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lythrum salicaria;Lythrum salicaria;3188736;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lythrum salicaria;Lythrum salicaria;3188736;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Macroptilium lathyroides;Macroptilium lathyroides;2945063;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Mimosa pigra;Mimosa pigra;2969431;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Mimosa pudica;Mimosa pudica;2969284;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Momordica charantia;Momordica charantia;2874581;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Muntingia calabura;Muntingia calabura;3152036;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Myriophyllum spicatum;Myriophyllum spicatum;5361760;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Myriophyllum spicatum;Myriophyllum spicatum;5361760;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nasturtium microphyllum;Nasturtium microphyllum;9184619;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nasturtium microphyllum;Nasturtium microphyllum;9184619;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nasturtium officinale;Nasturtium officinale;7701037;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nasturtium officinale;Nasturtium officinale;7701037;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nelumbo nucifera;Nelumbo nucifera;2882449;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphaea alba;Nymphaea alba;2882437;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphaea alba;Nymphaea alba;2882437;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphaea capensis;Nymphaea capensis;8074971;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphaea lotus;Nymphaea lotus;2882429;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphaea mexicana;Nymphaea mexicana;2882420;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- creek;NA;NA;NATSERV_2025
+Nymphaea mexicana;Nymphaea mexicana;2882420;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;herbaceous wetland- shallow water- creek;NA;NA;NATSERV_2025
+Nymphoides indica;Nymphoides indica;5341503;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Parkinsonia aculeata;Parkinsonia aculeata;5357217;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ricinus communis;Ricinus communis;5380041;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Ricinus communis;Ricinus communis;5380041;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Sauvagesia erecta;Sauvagesia erecta;5421109;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Senna occidentalis;Senna occidentalis;2957966;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Sesbania punicea;Sesbania punicea;2970728;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Spartium junceum;Spartium junceum;5355395;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Sphenoclea zeylanica;Sphenoclea zeylanica;3158672;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Trapa bispinosa;Trapa bispinosa;3188757;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Trapa natans;Trapa natans;3188757;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Trapa natans;Trapa natans;3188757;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lunularia cruciata;Lunularia cruciata;5286308;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Lunularia cruciata;Lunularia cruciata;5286308;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Alternaria alternata;Alternaria alternata;2616163;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Aspergillus flavus;Aspergillus flavus;5259820;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Blumeria graminis;Blumeria graminis;2578272;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Claviceps purpurea;Claviceps purpurea;9378152;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Claviceps purpurea;Claviceps purpurea;9378152;NA;NA;NA;NA;NA;NA;NA;NA;NA;Canada;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025
+Fusarium oxysporum;Fusarium oxysporum;5251961;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States;NA;NA;NA;NA;NA;NA;NA;NA;NATSERV_2025

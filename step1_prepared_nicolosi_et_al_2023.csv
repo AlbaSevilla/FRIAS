@@ -1,0 +1,33 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Ameiurus melas;Ameiurus melas;2340977;NA;NA;NA;NA;NA;unknown;omnivore;vertebrate;NA;Italy;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Amynthas corticis;Amynthas corticis;2307610;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;USA;NA;NA;NA;unknown;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Aporrectodea caliginosa;Aporrectodea caliginosa;2307759;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;Canada;NA;NA;NA;unknown;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Astyanax fasciatus;Astyanax fasciatus;5204200;NA;NA;NA;NA;NA;escape;omnivore;vertebrate;NA;Mexico;NA;NA;NA;hybridisation;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Caecidotea communis;Caecidotea communis;2205843;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;United Kingdom;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Cambarus tenebrosus;Cambarus tenebrosus;2227387;NA;NA;NA;NA;NA;unknown;omnivore;invertebrate;NA;USA;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Carassius carassius;Carassius carassius;2366645;NA;NA;NA;NA;NA;unknown;omnivore;vertebrate;NA;Italy;NA;NA;NA;unknown;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Clarias gariepinus;Clarias gariepinus;5202793;NA;NA;NA;NA;NA;release, escape;omnivore;vertebrate;NA;Namibia;NA;NA;NA;competition;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Cocos nucifera;Cocos nucifera;2735117;NA;NA;NA;NA;NA;unknown;primary producer;plant;NA;Seychelles;NA;NA;NA;competition;NA;freshwater-marine-terrestrial;NA;NA;nicolosi_et_al_2023
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;unknown;omnivore;invertebrate;NA;France;NA;NA;NA;unknown;NA;freshwater-marine;NA;NA;nicolosi_et_al_2023
+Crangonyx pseudogracilis;Crangonyx pseudogracilis;2217982;NA;NA;NA;NA;NA;unknown;omnivore;invertebrate;NA;United Kingdom;NA;NA;NA;unknown;NA;freshwater-marine;NA;NA;nicolosi_et_al_2023
+Cyclops fimbriatus;Cyclops fimbriatus;5166680;NA;NA;NA;NA;NA;transport - contaminant;omnivore;invertebrate;NA;New Zeland;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Cyclops prasinus;Cyclops prasinus;2116884;NA;NA;NA;NA;NA;unknown;omnivore;invertebrate;NA;Australia;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Cyclops serrulatus;Cyclops serrulatus;2116800;NA;NA;NA;NA;NA;transport - contaminant;omnivore;invertebrate;NA;New Zeland;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Diacyclops bisetosus;Diacyclops bisetosus;2116989;NA;NA;NA;NA;NA;transport - contaminant;omnivore;invertebrate;NA;New Zeland;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Faxonius neglectus;Faxonius neglectus;8848320;NA;NA;NA;NA;NA;unknown;omnivore;invertebrate;NA;USA;NA;NA;NA;predation;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Ferrissia californica;Ferrissia californica;9520065;NA;NA;NA;NA;NA;escape;herbivore;invertebrate;NA;Georgia;NA;NA;NA;competition;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;unknown;predator;vertebrate;NA;Christmas Island;NA;NA;NA;competition;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;unknown;omnivore;vertebrate;NA;Italy;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Macrocyclops albidus;Macrocyclops albidus;2117023;NA;NA;NA;NA;NA;unknown;predator;invertebrate;NA;Australia;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Melanoides tuberculata;Melanoides tuberculata;4362965;NA;NA;NA;NA;NA;unknown;herbivore;invertebrate;NA;Brazil;NA;NA;NA;competition;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Octolasion lacteum;Octolasion lacteum;4410647;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;Mexico;NA;NA;NA;unknown;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;unknown;predator;vertebrate;NA;Christmas Island;NA;NA;NA;competition, parasitism, predation;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Porcellio laevis;Porcellio laevis;6284535;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;USA, Easter Island, Chile;NA;NA;NA;parasitism, unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Porcellionides pruinosus;Porcellionides pruinosus;2211355;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;Easter Island, Hawaii, Chile;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;unknown;herbivore;invertebrate;NA;Italy;NA;NA;NA;unknown;NA;freshwater-marine-terrestrial;NA;NA;nicolosi_et_al_2023
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;unknown, release, escape;omnivore;invertebrate;NA;Italy, Portugal;NA;NA;NA;predation, unknown, competition, disease transmission, grazing/herbivory/browsing, other, poisoning/toxicity, rooting/digging;NA;freshwater-terrestrial-marine;NA;NA;nicolosi_et_al_2023
+Proteus anguinus;Proteus anguinus;2432042;NA;NA;NA;NA;NA;release;predator;vertebrate;NA;United Kingdom, Slovenia;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Scleropages formosus;Scleropages formosus;2402231;NA;NA;NA;NA;NA;unknown;predator;vertebrate;NA;Christmas Island;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Speleomantes ambrosii;Speleomantes ambrosii;2431455;NA;NA;NA;NA;NA;release;predator;vertebrate;NA;Italy;NA;NA;NA;unknown;NA;freshwater-terrestrial;NA;NA;nicolosi_et_al_2023
+Trichorhina tomentosa;Trichorhina tomentosa;2204981;NA;NA;NA;NA;NA;unknown;detritivore;invertebrate;NA;Easter Island, Hawaii;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023
+Xiphophorus maculatus;Xiphophorus maculatus;2350164;NA;NA;NA;NA;NA;unknown;omnivore;vertebrate;NA;Christmas Island;NA;NA;NA;unknown;NA;freshwater;NA;NA;nicolosi_et_al_2023

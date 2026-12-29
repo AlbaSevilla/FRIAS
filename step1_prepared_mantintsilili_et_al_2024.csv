@@ -1,0 +1,2 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Alligator mississippiensis;Alligator mississippiensis;2441370;Animalia;NA;Alligatoridae;chordata;crocodylia;NA;NA;NA;NA;South Africa;NA;NA;2, 1;predation, disease transmission;minor-predation, minimal concern-disease transmission;freshwater-terrestrial;NA;NA;mantintsilili_et_al_2024

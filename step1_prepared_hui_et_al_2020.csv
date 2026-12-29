@@ -1,0 +1,33 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Notopterus notopterus;Notopterus notopterus;5212862;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Scleropages formosus;Scleropages formosus;2402231;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Barbodes rhombeus;Barbodes rhombeus;9308968;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Barbonymus schwanefeldii;Barbonymus schwanefeldii;10374537;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Danio albolineatus;Danio albolineatus;2362695;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Hampala macrolepidota;Hampala macrolepidota;2367430;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Osteochilus vittatus;Osteochilus vittatus;2364327;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Puntigrus partipentazona;Puntigrus partipentazona;8015152;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Puntigrus tetrazona;Puntigrus tetrazona;8214163;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Rasbora trilineata;Rasbora trilineata;2359627;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Pterygoplichthys joselimaianus;Pterygoplichthys joselimaianus;2339955;NA;NA;NA;NA;NA;NA;NA;NA;south america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Pterygoplichthys pardalis;Pterygoplichthys pardalis;2339971;NA;NA;NA;NA;NA;NA;NA;NA;south america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;NA;NA;NA;central america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Poecilia sphenops;Poecilia sphenops;5203748;NA;NA;NA;NA;NA;NA;NA;NA;central america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Macrognathus zebrinus;Macrognathus zebrinus;5204054;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Amphilophus citrinellus;Amphilophus citrinellus;2370102;NA;NA;NA;NA;NA;NA;NA;NA;central america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Apistogramma borellii;Apistogramma borelli;2371268;NA;NA;NA;NA;NA;NA;NA;NA;south america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Cichla orinocensis;Cichla orinocensis;5208159;NA;NA;NA;NA;NA;NA;NA;NA;south america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Cichla temensis;Cichla temensis;5208147;NA;NA;NA;NA;NA;NA;NA;NA;south america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Etroplus suratensis;Etroplus suratensis;2372834;NA;NA;NA;NA;NA;NA;NA;NA;south asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Geophagus altifrons;Geophagus altifrons;5208430;NA;NA;NA;NA;NA;NA;NA;NA;south america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Heterotilapia buttikoferi;Heterotilapia buttikoferi;9466990;NA;NA;NA;NA;NA;NA;NA;NA;africa;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Mayaheros urophthalmus;Mayaheros urophthalmus;9539561;NA;NA;NA;NA;NA;NA;NA;NA;central america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;NA;NA;NA;africa;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;NA;NA;africa;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+NA;Oreochromis mossambicus;NA;NA;NA;NA;NA;NA;NA;NA;NA;-;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;NA;NA;NA;NA;NA;NA;central america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Vieja melanura;Vieja melanura;2372015;NA;NA;NA;NA;NA;NA;NA;NA;central america;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Rhinogobius similis;Rhinogobius similis;2377652;NA;NA;NA;NA;NA;NA;NA;NA;east asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Osphronemus goramy;Osphronemus goramy;2394154;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Trichopodus pectoralis;Trichopodus pectoralis;5211177;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020
+Trichopsis schalleri;Trichopsis schalleri;5211203;NA;NA;NA;NA;NA;NA;NA;NA;southeast asia;Singapore;NA;NA;NA;NA;NA;freshwater;NA;NA;hui_et_al_2020

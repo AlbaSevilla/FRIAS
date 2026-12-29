@@ -1,0 +1,33 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;NA;NA;southeast, asia;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Amphibalanus improvisus;Amphibalanus improvisus;6467647;NA;NA;NA;NA;NA;NA;NA;NA;atlantic, north, south, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Aphanomyces astaci;Aphanomyces astaci;3202936;NA;NA;NA;NA;NA;NA;NA;NA;probably, north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;NA;probably, east, asia;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Branta canadensis;Branta canadensis;5232437;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;east, asia, russian, far;Northern Eurasia;NA;NA;NA;NA;NA;freshwater;NA;NA;petrosyan_et_al_2023
+Castor canadensis;Castor canadensis;2439838;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Cercopagis pengoi;Cercopagis pengoi;2234642;NA;NA;NA;NA;NA;NA;NA;NA;caspian, sea;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;petrosyan_et_al_2023
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;east, asia, russian, far;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Cylindrospermopsis raciborskii;Cylindrospermopsis raciborskii;3219362;NA;NA;NA;NA;NA;NA;NA;NA;probably, africa, australia;Northern Eurasia;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;petrosyan_et_al_2023
+Dikerogammarus villosus;Dikerogammarus villosus;4315705;NA;NA;NA;NA;NA;NA;NA;NA;ponto, caspian, basin;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Dreissena bugensis;Dreissena bugensis;2287073;NA;NA;NA;NA;NA;NA;NA;NA;black, sea, basin;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;NA;ponto, caspian, basin;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Echinocystis lobata;Echinocystis lobata;5331404;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;petrosyan_et_al_2023
+Elodea canadensis;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;NA;southeast, asia, china;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater;NA;NA;petrosyan_et_al_2023
+Gammarus tigrinus;Gammarus tigrinus;2219863;NA;NA;NA;NA;NA;NA;NA;NA;atlantic, north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater;NA;NA;petrosyan_et_al_2023
+Lithoglyphus naticoides;Lithoglyphus naticoides;5777912;NA;NA;NA;NA;NA;NA;NA;NA;black, sea, basin;Northern Eurasia;NA;NA;NA;NA;NA;freshwater;NA;NA;petrosyan_et_al_2023
+Magallana gigas;Magallana gigas;7820753;NA;NA;NA;NA;NA;NA;NA;NA;pacific, ocean, asia;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Mytilopsis leucophaeata;Mytilopsis leucophaeata;2287076;NA;NA;NA;NA;NA;NA;NA;NA;atlantic, ocean, gulf, mexico;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Neovison vison;Neovison vison;5218823;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Oithona davisae;Oithona davisae;5166638;NA;NA;NA;NA;NA;NA;NA;NA;east, asia;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;NA;NA;NA;NA;NA;NA;NA;north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Pelophylax ridibundus;Pelophylax ridibundus;2426661;NA;NA;NA;NA;NA;NA;NA;NA;europe, european, russia;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;petrosyan_et_al_2023
+Perccottus glenii;Perccottus glenii;2390064;NA;NA;NA;NA;NA;NA;NA;NA;east, asia, russian, far;Northern Eurasia;NA;NA;NA;NA;NA;freshwater;NA;NA;petrosyan_et_al_2023
+Pontogammarus robustoides;Pontogammarus robustoides;4315140;NA;NA;NA;NA;NA;NA;NA;NA;ponto, caspian, basin;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;NA;new, zealand;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;petrosyan_et_al_2023
+Pseudorasbora parva;Pseudorasbora parva;2362868;NA;NA;NA;NA;NA;NA;NA;NA;east, asia, russian, far;Northern Eurasia;NA;NA;NA;NA;NA;freshwater;NA;NA;petrosyan_et_al_2023
+Rangia cuneata;Rangia cuneata;5188971;NA;NA;NA;NA;NA;NA;NA;NA;atlantic, ocean, gulf, mexico;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023
+Rhithropanopeus harrisii;Rhithropanopeus harrisii;2227663;NA;NA;NA;NA;NA;NA;NA;NA;atlantic, ocean, north, america;Northern Eurasia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;petrosyan_et_al_2023

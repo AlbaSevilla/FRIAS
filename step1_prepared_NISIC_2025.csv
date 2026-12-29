@@ -1,0 +1,45 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;NA;NA;africa;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1968;1968;NISIC_2025
+Alosa pseudoharengus;Alosa pseudoharengus;2412740;NA;NA;NA;NA;NA;NA;NA;NA;atlantic ocean;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1873, 1931, 1933, 1949, 1954;1873;NISIC_2025
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;NA;south america;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1897;1897;NISIC_2025
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;NA;NA;NA;NA;NA;NA;NA;NA;central and eastern us;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1900;1900;NISIC_2025
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;asia, africa, and australia;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1938;1938;NISIC_2025
+Hemigrapsus sanguineus;Hemigrapsus sanguineus;2225772;NA;NA;NA;NA;NA;NA;NA;NA;east coast of asia;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;NISIC_2025
+Monopterus albus;Monopterus albus;5204081;NA;NA;NA;NA;NA;NA;NA;NA;asia;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1900, 1990;1900;NISIC_2025
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;NA;NA;asia;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1800, 1985;1800;NISIC_2025
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;NA;china;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1973;1973;NISIC_2025
+Mylopharyngodon piceus;Mylopharyngodon piceus;2362110;NA;NA;NA;NA;NA;NA;NA;NA;asia;United States of America;NA;NA;NA;NA;NA;freshwater;1970;1970;NISIC_2025
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;south america;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1893;1893;NISIC_2025
+Rhinella marina;Rhinella marina;5216933;NA;NA;NA;NA;NA;NA;NA;NA;south america, central america, mexico, and extreme southern texas;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1936;1936;NISIC_2025
+Pomacea canaliculata;Pomacea canaliculata;2292582;NA;NA;NA;NA;NA;NA;NA;NA;south america;United States of America;NA;NA;NA;NA;NA;freshwater;1989, 1997;1989;NISIC_2025
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;NA;pacific coast of china and korea;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1991, 2005;1991;NISIC_2025
+Phragmites australis;Phragmites australis;5290149;NA;NA;NA;NA;NA;NA;NA;NA;the us, but the more invasive strains originated in europe;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1800;1800;NISIC_2025
+Potamogeton crispus;Potamogeton crispus;5301162;NA;NA;NA;NA;NA;NA;NA;NA;eurasia, africa, australia;United States of America;NA;NA;NA;NA;NA;freshwater;1800;1800;NISIC_2025
+Didymosphenia geminatum;Didymosphenia geminata;8030069;NA;NA;NA;NA;NA;NA;NA;NA;northern europe and northern north america;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1800, 1990, 2005;1800;NISIC_2025
+Gymnocephalus cernuus;Gymnocephalus cernuus;5209574;NA;NA;NA;NA;NA;NA;NA;NA;northern europe and asia;United States of America;NA;NA;NA;NA;NA;freshwater;1986;1986;NISIC_2025
+Myriophyllum spicatum;Myriophyllum spicatum;5361760;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia, and north africa;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1880, 1940;1880;NISIC_2025
+Pylodictis olivaris;Pylodictis olivaris;2341077;NA;NA;NA;NA;NA;NA;NA;NA;mississippi and gulf drainages;United States of America;NA;NA;NA;NA;NA;freshwater;1950;1950;NISIC_2025
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;NA;thought to be eastern asia;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1800;1800;NISIC_2025
+Salvinia molesta;Salvinia molesta;5274863;NA;NA;NA;NA;NA;NA;NA;NA;brazil;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1990;1990;NISIC_2025
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;NA;NA;china and southeastern asia;United States of America;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;NISIC_2025
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia;United States of America;NA;NA;NA;NA;NA;freshwater;1963;1963;NISIC_2025
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;NA;NA;NA;NA;NA;NA;eastern hemisphere, us strains possibly originated in asia;United States of America;NA;NA;NA;NA;NA;freshwater;1950;1950;NISIC_2025
+Dikerogammarus villosus;Dikerogammarus villosus;4315705;NA;NA;NA;NA;NA;NA;NA;NA;eastern europe;United States of America;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;NISIC_2025
+Pterois volitans;Pterois volitans;2334438;NA;NA;NA;NA;NA;NA;NA;NA;western pacific ocean;United States of America;NA;NA;NA;NA;NA;marine-freshwater;1980;1980;NISIC_2025
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;NA;new zealand;United States of America;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1987;1987;NISIC_2025
+Lates nilotus;Lates niloticus;2393184;NA;NA;NA;NA;NA;NA;NA;NA;africa;United States of America;NA;NA;NA;NA;NA;freshwater;1975;1975;NISIC_2025
+Channa argus;Channa argus;4284921;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia;United States of America;NA;NA;NA;NA;NA;freshwater;2002;2002;NISIC_2025
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;NA;NA;south america;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1930;1930;NISIC_2025
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;southern africa;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;NISIC_2025
+Lythrum salicaria;Lythrum salicaria;3188736;NA;NA;NA;NA;NA;NA;NA;NA;eurasia;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1830;1830;NISIC_2025
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;NA;NA;NA;NA;NA;NA;eurasia;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1990;1990;NISIC_2025
+Orconectes rusticus;Orconectes rusticus;8979506;NA;NA;NA;NA;NA;NA;NA;NA;ohio river drainage;United States of America;NA;NA;NA;NA;NA;freshwater;1960;1960;NISIC_2025
+Petromyzon marinus;Petromyzon marinus;8236498;NA;NA;NA;NA;NA;NA;NA;NA;atlantic ocean;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1835, 1921;1835;NISIC_2025
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia;United States of America;NA;NA;NA;NA;NA;freshwater;1973;1973;NISIC_2025
+Bythotrephes longimanus;Bythotrephes longimanus;2234644;NA;NA;NA;NA;NA;NA;NA;NA;eurasia;United States of America;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;1984, 1987;1984;NISIC_2025
+Trapa natans;Trapa natans;3188757;NA;NA;NA;NA;NA;NA;NA;NA;eurasia and africa;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1870;1870;NISIC_2025
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;south america;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1884;1884;NISIC_2025
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;NA;NA;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1765;1765;NISIC_2025
+Ipomoea aquatica;Ipomoea aquatica;2928525;NA;NA;NA;NA;NA;NA;NA;NA;asia;United States of America;NA;NA;NA;NA;NA;freshwater-terrestrial;1950;1950;NISIC_2025
+Myxobolus cerebralis;Myxobolus cerebralis;4579979;NA;NA;NA;NA;NA;NA;NA;NA;eurasia;United States of America;NA;NA;NA;NA;NA;freshwater;1958;1958;NISIC_2025
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;NA;eurasia;United States of America;NA;NA;NA;NA;NA;freshwater-marine;1988;1988;NISIC_2025

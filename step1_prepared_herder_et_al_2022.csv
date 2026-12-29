@@ -1,0 +1,18 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Anabas testudineus;Anabas testudineus;2391579;NA;NA;NA;NA;NA;NA;NA;NA;india, taiwan, asia;Indonesia;NA;NA;NA;NA;NA;freshwater;1913;1913;herder_et_al_2022
+Aplocheilus armatus;Aplocheilus armatus;2347811;NA;NA;NA;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;herder_et_al_2022
+Channa striata;Channa striata;2391463;NA;NA;NA;NA;NA;NA;NA;NA;india, china, asia;Indonesia;NA;NA;NA;NA;NA;freshwater;1913;1913;herder_et_al_2022
+Oreochromis mossambicus;Oreochromis cf;2372396;NA;NA;NA;NA;NA;NA;NA;NA;southeastern, africa;Indonesia;NA;NA;NA;NA;NA;freshwater;1987;1987;herder_et_al_2022
+Maylandia estherae;Maylandia estherae;2372994;NA;NA;NA;NA;NA;NA;NA;NA;east, africa, malawi;Indonesia;NA;NA;NA;NA;NA;freshwater;2013;2013;herder_et_al_2022
+Melanochromis auratus;Melanochromis auratus;2373186;NA;NA;NA;NA;NA;NA;NA;NA;east, africa, malawi;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Clarias batrachus;Clarias cf;5202683;NA;NA;NA;NA;NA;NA;NA;NA;india, indochina, sunderland, philippines;Indonesia;NA;NA;NA;NA;NA;freshwater;1990;1990;herder_et_al_2022
+Barbodes binotatus;Barbodes binotatus;2363847;NA;NA;NA;NA;NA;NA;NA;NA;asia, sundaland;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Barbonymus gonionotus;Barbonymus gonionotus;2366114;NA;NA;NA;NA;NA;NA;NA;NA;asia, sundaland;Indonesia;NA;NA;NA;NA;NA;freshwater;1987;1987;herder_et_al_2022
+Cyprinus rubrofuscus;Cyprinus cf;2367196;NA;NA;NA;NA;NA;NA;NA;NA;laos, viet, nam, china;Indonesia;NA;NA;NA;NA;NA;freshwater;1987;1987;herder_et_al_2022
+Osteochilus vittatus;Osteochilus vittatus;2364327;NA;NA;NA;NA;NA;NA;NA;NA;asia, sundaland;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Trichopodus microlepis;Trichopodus microlepis;5211179;NA;NA;NA;NA;NA;NA;NA;NA;cambodia, vietnam, mekong, chao;Indonesia;NA;NA;NA;NA;NA;freshwater;2019;2019;herder_et_al_2022
+Trichopodus trichopterus;Trichopodus trichopterus;5211169;NA;NA;NA;NA;NA;NA;NA;NA;sundaland, indochina;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;NA;NA;north, central, america;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;NA;NA;NA;northern, south, america;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Monopterus albus;Monopterus albus;5204081;NA;NA;NA;NA;NA;NA;NA;NA;india, china, japan, asia, sundaland;Indonesia;NA;NA;NA;NA;NA;freshwater;2012;2012;herder_et_al_2022
+Colossoma macropomum;Colossoma macropomum;2353152;NA;NA;NA;NA;NA;NA;NA;NA;south, america;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;herder_et_al_2022

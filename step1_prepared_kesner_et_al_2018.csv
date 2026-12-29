@@ -1,0 +1,15 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Aplexa marmorata;Aplexa marmorata;8361961;Animalia;NA;Physidae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;2;competition;mn-competition;freshwater;NA;NA;kesner_et_al_2018
+Gyraulus chinensis;Gyraulus chinensis;4562197;Animalia;NA;Planorbidae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;dd;NA;NA;freshwater-terrestrial;NA;NA;kesner_et_al_2018
+Helisoma duryi;Helisoma duryi;5189745;Animalia;NA;Planorbidae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;4;competition;mr-competition;freshwater;NA;NA;kesner_et_al_2018
+Lymnaea columella;Lymnaea columella;2291334;Animalia;NA;Lymnaeidae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;2;competition;mn-competition;freshwater-terrestrial;NA;NA;kesner_et_al_2018
+Physa acuta;Physa acuta;5189806;Animalia;NA;Physidae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;2;transmission of diseases to native species, competition;mn-transmission of diseases to native species, competition;freshwater;NA;NA;kesner_et_al_2018
+Radix rubiginosa;Radix rubiginosa;7384449;Animalia;NA;Lymnaeidae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;2;transmission of diseases to native species;mn-transmission of diseases to native species;freshwater-terrestrial;NA;NA;kesner_et_al_2018
+Tarebia granifera;Tarebia granifera;2300928;Animalia;NA;Thiaridae;mollusca;gastropoda;NA;NA;NA;NA;South Africa;NA;NA;4;competition;mr-competition;freshwater;NA;NA;kesner_et_al_2018
+Aplexa marmorata;Aplexa marmorata;8361961;Animalia;NA;Physidae;mollusca;gastropoda;NA;NA;NA;south america;South Africa;NA;NA;NA;NA;NA;freshwater;NA;NA;kesner_et_al_2018
+Gyraulus chinensis;Gyraulus chinensis;4562197;Animalia;NA;Planorbidae;mollusca;gastropoda;NA;NA;NA;south east asia;South Africa;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;kesner_et_al_2018
+Helisoma duryi;Helisoma duryi;5189745;Animalia;NA;Planorbidae;mollusca;gastropoda;NA;NA;NA;north america;South Africa;NA;NA;NA;NA;NA;freshwater;NA;NA;kesner_et_al_2018
+Lymnaea columella;Lymnaea columella;2291334;Animalia;NA;Lymnaeidae;mollusca;gastropoda;NA;NA;NA;north america;South Africa;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;kesner_et_al_2018
+Physa acuta;Physa acuta;5189806;Animalia;NA;Physidae;mollusca;gastropoda;NA;NA;NA;north america;South Africa;NA;NA;NA;NA;NA;freshwater;NA;NA;kesner_et_al_2018
+Radix rubiginosa;Radix rubiginosa;7384449;Animalia;NA;Lymnaeidae;mollusca;gastropoda;NA;NA;NA;indo-china and indonesia;South Africa;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;kesner_et_al_2018
+Tarebia granifera;Tarebia granifera;2300928;Animalia;NA;Thiaridae;mollusca;gastropoda;NA;NA;NA;india, southeast asia, the philippines, japan. hawaii;South Africa;NA;NA;NA;NA;NA;freshwater;NA;NA;kesner_et_al_2018

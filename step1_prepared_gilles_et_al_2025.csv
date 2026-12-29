@@ -1,0 +1,13 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Carassius carassius;Carassius carassius;2366645;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;gilles_et_al_2025
+Clarias batrachus;Clarias batrachus;5202683;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;gilles_et_al_2025
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Pterygoplichthys disjunctivus;Pterygoplichthys disjunctivus;2340003;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Sarotherodon melanotheron;Sarotherodon melanotheron;4285710;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;gilles_et_al_2025
+Amphilophus citrinellus;Amphilophus citrinellus;2370102;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Channa micropeltes;Channa micropeltes;2391455;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025
+Cichlasoma bimaculatum;Cichlasoma bimaculatum;2371933;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;gilles_et_al_2025

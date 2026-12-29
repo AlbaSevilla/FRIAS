@@ -1,0 +1,135 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Alosa aestivalis;Alosa aestivalis;2412708;NA;NA;Clupeidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Alosa pseudoharengus;Alosa pseudoharengus;2412740;NA;NA;Clupeidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Anguilla rostrata;Anguilla rostrata;5212956;NA;NA;Anguillidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Anguillicola crassus;Anguillicola crassus;4346612;NA;NA;Anguillicolidae;NA;NA;NA;NA;nematodes;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Apeltes quadracus;Apeltes quadracus;5204681;NA;NA;Gasterosteidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Aplodinotus grunniens;Aplodinotus grunniens;2400265;NA;NA;Sciaenidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Argulus japonicus;Argulus japonicus;2114151;NA;NA;Argulidae;NA;NA;NA;NA;crustaceans-copepods;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Bithynia tentaculata;Bithynia tentaculata;2299854;NA;NA;Bithyniidae;NA;NA;NA;NA;mollusks-gastropods;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Brachionus leydigii;Brachionus leydigii;4984176;NA;NA;Brachionidae;NA;NA;NA;NA;rotifers;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Branchiura sowerbyi;Branchiura sowerbyi;2308574;NA;NA;Tubificidae;NA;NA;NA;NA;annelids-oligochaetes;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GLANSIS_2012
+Butomus umbellatus;Butomus umbellatus;2864467;NA;NA;Butomaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Bythotrephes longimanus;Bythotrephes longimanus;2234644;NA;NA;Cercopagidae;NA;NA;NA;NA;crustaceans-cladocerans;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GLANSIS_2012
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;Cabombaceae;NA;NA;NA;NA;plants;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Callinina georgiana;Callinina georgiana;10960437;NA;NA;Viviparidae;NA;NA;NA;NA;mollusks-gastropods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Carassius auratus;Carassius auratus;4286942;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Cercopagis pengoi;Cercopagis pengoi;2234642;NA;NA;Cercopagidae;NA;NA;NA;NA;crustaceans-cladocerans;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GLANSIS_2012
+Cipangopaludina chinensis;Cipangopaludina chinensis;9738098;NA;NA;Viviparidae;NA;NA;NA;NA;mollusks-gastropods;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Cipangopaludina japonica;Cipangopaludina japonica;2292566;NA;NA;Viviparidae;NA;NA;NA;NA;mollusks-gastropods;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Conticribra guillardii;Conticribra (Thalassiosira);3193499;NA;NA;Thalassiosiraceae;NA;NA;NA;NA;algae;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;Cyrenidae;NA;NA;NA;NA;mollusks-bivalves;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Cordylophora caspia;Cordylophora caspia;2266009;NA;NA;Oceanidae;NA;NA;NA;NA;coelenterates-hydrozoans;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GLANSIS_2012
+Craspedacusta sowerbii;Craspedacusta sowerbii;4408321;NA;NA;Olindiidae;NA;NA;NA;NA;coelenterates-hydrozoans;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Cyclops strenuus;Cyclops strenuus;2116860;NA;NA;Cyclopidae;NA;NA;NA;NA;crustaceans-copepods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Cyclotella atomus;Cyclotella atomus;3193108;NA;NA;Stephanodiscaceae;NA;NA;NA;NA;algae;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Cylindrospermopsis raciborskii;Cylindrospermopsis raciborskii;3219362;NA;NA;Nostocaceae;NA;NA;NA;NA;algae;indo-pacific;United States of America, Canada;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GLANSIS_2012
+Cyprinella analostana;Cyprinella analostana;5207658;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;Daphniidae;NA;NA;NA;NA;crustaceans-cladocerans;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Diaphanosoma fluviatile;Diaphanosoma fluviatile;5180005;NA;NA;Sididae;NA;NA;NA;NA;crustaceans-cladocerans;south and central america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Diatoma ehrenbergii;Diatoma ehrenbergii;8174856;NA;NA;Fragilariaceae;NA;NA;NA;NA;algae;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Didymosphenia geminatum;Didymosphenia geminata;8030069;NA;NA;Gomphonemataceae;NA;NA;NA;NA;algae;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Dorosoma cepedianum;Dorosoma cepedianum;2413541;NA;NA;Clupeidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;Dreissenidae;NA;NA;NA;NA;mollusks-bivalves;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;Gammaridae;NA;NA;NA;NA;crustaceans-amphipods;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Elimia livescens;Elimia livescens;2302070;NA;NA;Pleuroceridae;NA;NA;NA;NA;mollusks-gastropods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Elimia virginica;Elimia virginica;2302013;NA;NA;Pleuroceridae;NA;NA;NA;NA;mollusks-gastropods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Enneacanthus gloriosus;Enneacanthus gloriosus;2394551;NA;NA;Centrarchidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Esox masquinongy;Esox masquinongy;2346634;NA;NA;Esocidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Esox niger;Esox niger;2346629;NA;NA;Esocidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Eubosmina coregoni;Eubosmina coregoni;2234705;NA;NA;Bosminidae;NA;NA;NA;NA;crustaceans-cladocerans;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Faxonius immunis;Faxonius immunis;8930656;NA;NA;Cambaridae;NA;NA;NA;NA;crustaceans-crayfish;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Faxonius rusticus;Faxonius rusticus;8979506;NA;NA;Cambaridae;NA;NA;NA;NA;crustaceans-crayfish;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;Poeciliidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Gammarus fasciatus;Gammarus fasciatus;2219837;NA;NA;Gammaridae;NA;NA;NA;NA;crustaceans-amphipods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Gammarus tigrinus;Gammarus tigrinus;2219863;NA;NA;Gammaridae;NA;NA;NA;NA;crustaceans-amphipods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Gasterosteus aculeatus;Gasterosteus aculeatus;4286327;NA;NA;Gasterosteidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Gianius aquaedulcis;Gianius aquaedulcis;4410174;NA;NA;Tubificidae;NA;NA;NA;NA;annelids-oligochaetes;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Gillia altilis;Gillia altilis;5192436;NA;NA;Hydrobiidae;NA;NA;NA;NA;mollusks-gastropods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Glyceria maxima;Glyceria maxima;2705484;NA;NA;Poaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Gymnocephalus cernua;Gymnocephalus cernua;5209574;NA;NA;Percidae;NA;NA;NA;NA;fishes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Hemimysis anomala;Hemimysis anomala;2220312;NA;NA;Mysidae;NA;NA;NA;NA;crustaceans-mysids;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;plants;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Hydrocharis morsus-ranae;Hydrocharis morsus-ranae;5329266;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;plants;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Ichthyocotylurus pileatus;Ichthyocotylurus pileatus;4345512;NA;NA;Strigeidae;NA;NA;NA;NA;platyhelminthes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GLANSIS_2012
+Ictiobus bubalus;Ictiobus bubalus;2359075;NA;NA;Catostomidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Ictiobus cyprinellus;Ictiobus cyprinellus;2359081;NA;NA;Catostomidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Ictiobus niger;Ictiobus niger;2359079;NA;NA;Catostomidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Iris pseudacorus;Iris pseudacorus;5298231;NA;NA;Iridaceae;NA;NA;NA;NA;plants;europe and africa;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Labidesthes sicculus;Labidesthes sicculus;2412271;NA;NA;Atherinopsidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Lasmigona subviridis;Lasmigona subviridis;2288268;NA;NA;Unionidae;NA;NA;NA;NA;mollusks-bivalves;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Lepisosteus platostomus;Lepisosteus platostomus;2346740;NA;NA;Lepisosteidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Lepomis humilis;Lepomis humilis;2394483;NA;NA;Centrarchidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Lepomis microlophus;Lepomis microlophus;2394501;NA;NA;Centrarchidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;NA;NA;Ranidae;NA;NA;NA;NA;amphibians-frogs;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Lophopodella carteri;Lophopodella carteri;1003647;NA;NA;Vesiculariidae;NA;NA;NA;NA;bryozoans;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Lythrum salicaria;Lythrum salicaria;3188736;NA;NA;Lythraceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Marsilea quadrifolia;Marsilea quadrifolia;5274875;NA;NA;Marsileaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Megacyclops viridis;Megacyclops viridis;2116908;NA;NA;Cyclopidae;NA;NA;NA;NA;crustaceans-copepods;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Mesocyclops pehpeiensis;Mesocyclops pehpeiensis;2116960;NA;NA;Cyclopidae;NA;NA;NA;NA;crustaceans-copepods;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;Cobitidae;NA;NA;NA;NA;fishes;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Morone americana;Morone americana;2394604;NA;NA;Moronidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Myriophyllum spicatum;Myriophyllum spicatum;5361760;NA;NA;Haloragaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Myxobolus cerebralis;Myxobolus cerebralis;4579979;NA;NA;Myxobolidae;NA;NA;NA;NA;coelenterates-anthozoan;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Najas marina;Najas marina;5329324;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;plants;north and central america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Najas minor;Najas minor;5329434;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Nasturtium officinale;Nasturtium officinale;7701037;NA;NA;Brassicaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Neoergasilus japonicus;Neoergasilus japonicus;2110451;NA;NA;Ergasilidae;NA;NA;NA;NA;crustaceans-copepods;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;Gobiidae;NA;NA;NA;NA;fishes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Nitokra hibernica;Nitokra hibernica;2111832;NA;NA;Ameiridae;NA;NA;NA;NA;crustaceans-copepods;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Nitokra incerta;Nitokra incerta;2111832;NA;NA;Ameiridae;NA;NA;NA;NA;crustaceans-copepods;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Notropis buchanani;Notropis buchanani;2362297;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Noturus insignis;Noturus insignis;2341009;NA;NA;Ictaluridae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;Menyanthaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Oncorhynchus gorbuscha;Oncorhynchus gorbuscha;5204037;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Oncorhynchus kisutch;Oncorhynchus kisutch;5204034;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GLANSIS_2012
+Oncorhynchus nerka;Oncorhynchus nerka;5204039;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Oncorhynchus tshawytscha;Oncorhynchus tshawytscha;5204024;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Osmerus mordax;Osmerus mordax;4283983;NA;NA;Osmeridae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Percina shumardi;Percina shumardi;2382101;NA;NA;Percidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Petromyzon marinus;Petromyzon marinus;8236498;NA;NA;Petromyzontidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Phenacobius mirabilis;Phenacobius mirabilis;2363799;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Pimephales vigilax;Pimephales vigilax;2367733;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Pisidium amnicum;Pisidium amnicum;2286691;NA;NA;Sphaeriidae;NA;NA;NA;NA;mollusks-bivalves;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Pisidium henslowanum;Pisidium henslowanum;7857878;NA;NA;Sphaeriidae;NA;NA;NA;NA;mollusks-bivalves;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Pisidium moitessierianum;Pisidium moitessierianum;7983644;NA;NA;Sphaeriidae;NA;NA;NA;NA;mollusks-bivalves;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Pisidium supinum;Pisidium supinum;7403632;NA;NA;Sphaeriidae;NA;NA;NA;NA;mollusks-bivalves;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Pomoxis annularis;Pomoxis annularis;2394534;NA;NA;Centrarchidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Potamogeton crispus;Potamogeton crispus;5301162;NA;NA;Potamogetonaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;Hydrobiidae;NA;NA;NA;NA;mollusks-gastropods;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GLANSIS_2012
+Potamothrix bedoti;Potamothrix bedoti;2308604;NA;NA;Tubificidae;NA;NA;NA;NA;annelids-oligochaetes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Potamothrix moldaviensis;Potamothrix moldaviensis;2308609;NA;NA;Tubificidae;NA;NA;NA;NA;annelids-oligochaetes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Potamothrix vejdovskyi;Potamothrix vejdovskyi;2308605;NA;NA;Tubificidae;NA;NA;NA;NA;annelids-oligochaetes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Procambarus acutus;Procambarus acutus;2227289;NA;NA;Cambaridae;NA;NA;NA;NA;crustaceans-crayfish;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;Cambaridae;NA;NA;NA;NA;crustaceans-crayfish;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GLANSIS_2012
+Procambarus virginalis;Procambarus virginalis;9442269;NA;NA;Cambaridae;NA;NA;NA;NA;crustaceans-crayfish;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Proterorhinus semilunaris;Proterorhinus semilunaris;2379245;NA;NA;Gobiidae;NA;NA;NA;NA;fishes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Pylodictis olivaris;Pylodictis olivaris;2341077;NA;NA;Ictaluridae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Radix auricularia;Radix auricularia;5189888;NA;NA;Lymnaeidae;NA;NA;NA;NA;mollusks-gastropods;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Ripistes parasita;Ripistes parasita;2308186;NA;NA;Naididae;NA;NA;NA;NA;annelids-oligochaetes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Salmincola californiensis;Salmincola californiensis;5166544;NA;NA;Lernaeopodidae;NA;NA;NA;NA;crustaceans-copepods;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Salmincola edwardsii;Salmincola edwardsii;4418468;NA;NA;Lernaeopodidae;NA;NA;NA;NA;crustaceans-copepods;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Salmincola lotae;Salmincola lotae;4329769;NA;NA;Lernaeopodidae;NA;NA;NA;NA;crustaceans-copepods;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Salmo salar;Salmo salar;7595433;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Salmo trutta;Salmo trutta;8215487;NA;NA;Salmonidae;NA;NA;NA;NA;fishes;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;NA;NA;Cyprinidae;NA;NA;NA;NA;fishes;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Schizopera borutzkyi;Schizopera borutzkyi;2113475;NA;NA;Diosaccidae;NA;NA;NA;NA;crustaceans-copepods;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Schmidtea polychroa;Schmidtea polychroa;5892124;NA;NA;Dugesiidae;NA;NA;NA;NA;platyhelminthes;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Schyzocotyle acheilognathi;Schyzocotyle acheilognathi;7758879;NA;NA;Bothriocephalidae;NA;NA;NA;NA;platyhelminthes;asia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Skeletonema potamos;Skeletonema potamos;3193599;NA;NA;Skeletonemataceae;NA;NA;NA;NA;algae;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Skeletonema subsalsum;Skeletonema subsalsum;9138018;NA;NA;Skeletonemaceae;NA;NA;NA;NA;algae;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Skistodiaptomus pallidus;Skistodiaptomus pallidus;2114456;NA;NA;Diaptomidae;NA;NA;NA;NA;crustaceans-copepods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Sphaerium corneum;Sphaerium corneum;2286709;NA;NA;Pisidiidae;NA;NA;NA;NA;mollusks-bivalves;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Stagnicola palustris;Stagnicola palustris;5778354;NA;NA;Lymnaeidae;NA;NA;NA;NA;mollusks-gastropods;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Stephanodiscus subtilis;Stephanodiscus subtilis;9366472;NA;NA;Stephanodiscaceae;NA;NA;NA;NA;algae;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Stratiotes aloides;Stratiotes aloides;5329192;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GLANSIS_2012
+Thalassiosira pseudonana;Thalassiosira pseudonana;3193414;NA;NA;Thalassiosiraceae;NA;NA;NA;NA;algae;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Thalassiosira weissflogii;Thalassiosira weissflogii;7612967;NA;NA;Thalassiosiraceae;NA;NA;NA;NA;algae;unknown;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GLANSIS_2012
+Thermocyclops crassus;Thermocyclops crassus;2117025;NA;NA;Cyclopidae;NA;NA;NA;NA;crustaceans-copepods;europe and africa;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Trapa natans;Trapa natans;3188757;NA;NA;Lythraceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Typha angustifolia;Typha angustifolia;5289461;NA;NA;Typhaceae;NA;NA;NA;NA;plants;eurasia;United States of America, Canada;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GLANSIS_2012
+Urnatella gracilis;Urnatella gracilis;2284723;NA;NA;Barentsiidae;NA;NA;NA;NA;entoprocts;north america;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012
+Valvata piscinalis;Valvata piscinalis;2298076;NA;NA;Valvatidae;NA;NA;NA;NA;mollusks-gastropods;europe;United States of America, Canada;NA;NA;NA;NA;NA;freshwater;NA;NA;GLANSIS_2012

@@ -1,0 +1,23 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Acipenser baerii;Acipenser baeri;4287131;NA;NA;NA;NA;NA;NA;NA;NA;russia;Chile;NA;NA;NA;NA;NA;freshwater;NA;1997;iriarte_et_al_2005
+Acipenser transmontanus;Acipenser transmontanus;2402122;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1993;iriarte_et_al_2005
+Ameiurus nebulosus;Ameiurus nebulosus;2340989;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1908;iriarte_et_al_2005
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;central asia,;Chile;NA;NA;NA;NA;NA;freshwater;NA;1856;iriarte_et_al_2005
+Cheirodon interruptus;Cheirodon interruptus;2353776;NA;NA;NA;NA;NA;NA;NA;NA;argentina, brazil,;Chile;NA;NA;NA;NA;NA;freshwater;NA;1960;iriarte_et_al_2005
+Australoheros facetus;Cichlasoma fecetum;2370771;NA;NA;NA;NA;NA;NA;NA;NA;argentina, brazil,;Chile;NA;NA;NA;NA;NA;freshwater;NA;1940;iriarte_et_al_2005
+Coregonus clupeaformis;Coregonus clupeaformis;2351119;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1949;iriarte_et_al_2005
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;NA;china, siberia;Chile;NA;NA;NA;NA;NA;freshwater;NA;1995;iriarte_et_al_2005
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;NA;central asia,;Chile;NA;NA;NA;NA;NA;freshwater;NA;1874;iriarte_et_al_2005
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1930;iriarte_et_al_2005
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1995;iriarte_et_al_2005
+Odontesthes bonariensis;Odonthestes bonariensis;2412370;NA;NA;NA;NA;NA;NA;NA;NA;1960;Chile;NA;NA;NA;NA;NA;freshwater;NA;NA;iriarte_et_al_2005
+Oncorhynchus gorbuscha;Oncorhynchus gorbuscha;5204037;NA;NA;NA;NA;NA;NA;NA;NA;arctic and;Chile;NA;NA;NA;NA;NA;freshwater;NA;1981;iriarte_et_al_2005
+Oncorhynchus keta;Oncorhynchus keta;5204014;NA;NA;NA;NA;NA;NA;NA;NA;japan, korea,;Chile;NA;NA;NA;NA;NA;freshwater;NA;1972;iriarte_et_al_2005
+Oncorhynchus kisutch;Oncorhynchus kisutch;5204034;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1930;iriarte_et_al_2005
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1905;iriarte_et_al_2005
+Oncorhynchus nerka;Oncorhynchus nerka;5204039;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1930;iriarte_et_al_2005
+Salmo salar;Salmo salar;7595433;NA;NA;NA;NA;NA;NA;NA;NA;canada, finland,;Chile;NA;NA;NA;NA;NA;freshwater;NA;1905;iriarte_et_al_2005
+Salmo trutta;Salmo trutta;8215487;NA;NA;NA;NA;NA;NA;NA;NA;europe;Chile;NA;NA;NA;NA;NA;freshwater;NA;1905;iriarte_et_al_2005
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1905;iriarte_et_al_2005
+Salvelinus namaycush;Salvelinus namaycush;2351327;NA;NA;NA;NA;NA;NA;NA;NA;north america;Chile;NA;NA;NA;NA;NA;freshwater;NA;1949;iriarte_et_al_2005
+Tinca tinca;Tinca tinca;2362524;NA;NA;NA;NA;NA;NA;NA;NA;europe;Chile;NA;NA;NA;NA;NA;freshwater;NA;1927;iriarte_et_al_2005

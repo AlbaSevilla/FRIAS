@@ -1,0 +1,220 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Acipenser baerii;Acipenser baerii;4287131;NA;acipenseriformes;Acipenseridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Acorus calamus;Acorus calamus;2873769;NA;acorales;Acoraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Aedes albopictus;Aedes albopictus;1651430;NA;diptera;Culicidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Aedes japonicus;Aedes japonicus;1652212;NA;diptera;Culicidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Aedes koreicus;Aedes koreicus;1652150;NA;diptera;Culicidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Ambystoma tigrinum;Ambystoma tigrinum;2431993;NA;caudata;Ambystomatidae;NA;NA;NA;NA;verts;northern america;Western Europe;NA;NA;4;competition/ predation/ transmission of disease/ poisoning/toxicity;mr-competition/ predation/ transmission of disease/ poisoning/toxicity;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Ammannia coccinea;Ammannia coccinea;3188711;NA;myrtales;Lythraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Amphibalanus improvisus;Amphibalanus improvisus;6467647;NA;sessilia;Balanidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Anas capensis;Anas capensis;2498094;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Anas poecilorhyncha;Anas poecilorhyncha;9450106;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Anser cygnoides;Anser cygnoides;2498034;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Anser indicus;Anser indicus;2498035;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Apalone ferox;Apalone ferox;2442665;NA;testudines;Trionychidae;NA;NA;NA;NA;verts;northern america;Western Europe;NA;NA;4;competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;mr-competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Apalone spinifera;Apalone spinifera;2442680;NA;testudines, na;Trionychidae;NA;NA;NA;NA;verts;northern america;Western Europe, NA;NA;NA;4;competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;mr-competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;freshwater;NA;NA;nunes_et_al_2025
+Aponogeton distachyos;Aponogeton distachyos;5328593;NA;alismatales;Aponogetonaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Arum italicum;Arum italicum;5330661;NA;alismatales;Araceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;NA;nunes_et_al_2025
+Australoheros facetus;Australoheros facetus;2370771;NA;perciformes;Cichlidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Austrominius modestus;Austrominius modestus;2115769;NA;NA;Elminiidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Azolla caroliniana;Azolla caroliniana;2650105;NA;salviniales;Salviniaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Babka gymnotrachelus;Babka gymnotrachelus;5788062;NA;perciformes;Gobiidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Boccardiella ligerica;Boccardiella ligerica;2321001;NA;NA;Spionidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Bombina bombina;Bombina bombina;2423443;NA;anura;Bombinatoridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Bombina orientalis;Bombina orientalis;2423441;NA;anura;Bombinatoridae;NA;NA;NA;NA;verts;eastern asia;Western Europe, Northern America;NA;NA;4;competition/ predation/ hybridisation/ transmission of disease;mr-competition/ predation/ hybridisation/ transmission of disease;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Bosmina coregoni;Bosmina coregoni;2234705;NA;diplostraca;Bosminidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Branta hutchinsii;Branta hutchinsii;5232452;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Bubalus bubalis;Bubalus bubalis;7422937;NA;artiodactyla;Bovidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Bufo japonicus;Bufo japonicus;5217143;NA;anura;Bufonidae;NA;NA;NA;NA;verts;eastern asia;Eastern Asia, Japanese Islands;NA;NA;4;competition/ predation/ poisoning/toxicity;mr-competition/ predation/ poisoning/toxicity;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Bufotes viridis;Bufotes viridis;9529916;NA;anura;Bufonidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cairina moschata;Cairina moschata;9751099;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Callinectes danae;Callinectes danae;2225650;NA;decapoda;Portunidae;NA;NA;NA;NA;marine;western atlantic: usa to argentina;Uncertain;NA;NA;4;competition/ predation/ transmission of disease/ poisoning/toxicity/ grazing/herbivory/browsing/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;mr-competition/ predation/ transmission of disease/ poisoning/toxicity/ grazing/herbivory/browsing/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;freshwater- marine;NA;NA;nunes_et_al_2025
+Callonetta leucophrys;Callonetta leucophrys;2498384;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Canna indica;Canna indica;8034409;NA;zingiberales;Cannaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Carassius auratus;Carassius auratus;4286942;NA;cypriniformes;Cyprinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Caspiobdella fadejewi;Caspiobdella fadejewi;2307856;NA;rhynchobdellida;Piscicolidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Cenchrus clandestinus;Cenchrus clandestinus;5828201;NA;poales;Poaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cenchrus purpureus;Cenchrus purpureus;5828220;NA;poales;Poaceae;NA;NA;NA;NA;plants;whole of africa;Uncertain;NA;NA;5;competition/ chemical/ physical/ structural impact on ecosystem;mv-competition/ chemical/ physical/ structural impact on ecosystem;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cercyon laminatus;Cercyon laminatus;1034447;NA;coleoptera;Hydrophilidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Chaetogammarus ischnus;Chaetogammarus ischnus;4315713;NA;amphipoda;Gammaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Chaetogammarus trichiatus;Chaetogammarus trichiatus;4417132;NA;amphipoda;Gammaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Chara braunii;Chara braunii;5270720;NA;charales;Characeae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Chelicorophium robustum;Chelicorophium robustum;6460946;NA;amphipoda;Corophiidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Chelydra serpentina;Chelydra serpentina;2441905;NA;NA;Chelydridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Chloephaga picta;Chloephaga picta;5232428;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Chrysemys picta;Chrysemys picta;2443133;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cichlasoma bimaculatum;Cichlasoma bimaculatum;2371933;NA;perciformes;Cichlidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Cipangopaludina chinensis;Cipangopaludina chinensis;9738098;NA;architaenioglossa;Viviparidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Cipangopaludina japonica;Cipangopaludina japonica;2292566;NA;architaenioglossa;Viviparidae;NA;NA;NA;NA;fw inverts;eastern asia (japan, korea and taiwan);Northern America;NA;NA;3;competition/ transmission of disease/ grazing/herbivory/browsing;mo-competition/ transmission of disease/ grazing/herbivory/browsing;freshwater;NA;NA;nunes_et_al_2025
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;venerida;Cyrenidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Corbicula fluminea;Corbicula fluminea;8190231;NA;venerida;Cyrenidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Corbicula largillierti;Corbicula largillierti;8140432;NA;venerida;Cyrenidae;NA;NA;NA;NA;fw inverts;south-eastern asia, central asia;Northern America, Central America, South America, Northern Europe, Southern Europe, Western Europe;NA;NA;4;competition;mr-competition;freshwater;NA;NA;nunes_et_al_2025
+Cordylophora caspia;Cordylophora caspia;2266009;NA;anthoathecata;Cordylophoridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;asterales;Asteraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Crangonyx floridanus;Crangonyx floridanus;2217983;NA;amphipoda;Crangonyctidae;NA;NA;NA;NA;fw inverts;northern america;Eastern Asia, Northern Europe;NA;NA;3;competition/ grazing/herbivory/browsing;mo-competition/ grazing/herbivory/browsing;freshwater;NA;NA;nunes_et_al_2025
+Crangonyx pseudogracilis;Crangonyx pseudogracilis;2217982;NA;amphipoda;Crangonyctidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Crassula helmsii;Crassula helmsii;5362054;NA;saxifragales;Crassulaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cryptopleurum subtile;Cryptopleurum subtile;1034244;NA;coleoptera;Hydrophilidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;NA;nunes_et_al_2025
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;cypriniformes;Cyprinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Cygnus atratus;Cygnus atratus;2498344;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Cynops pyrrhogaster;Cynops pyrrhogaster;2431862;NA;caudata;Salamandridae;NA;NA;NA;NA;verts;eastern asia;Northern, Southern Asia;NA;NA;4;competition/ predation/ transmission of disease/ poisoning/toxicity;mr-competition/ predation/ transmission of disease/ poisoning/toxicity;freshwater;NA;NA;nunes_et_al_2025
+Cyperus alternifolius;Cyperus alternifolius;2714156;NA;poales;Cyperaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cyperus papyrus;Cyperus papyrus;2716311;NA;poales;Cyperaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Cyprinus carpio;Cyprinus carpio;4286975;NA;cypriniformes;Cyprinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Dactylosternum abdominale;Dactylosternum abdominale;1034043;NA;coleoptera;Hydrophilidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;NA;nunes_et_al_2025
+Daphnia galeata;Daphnia galeata;2234812;NA;diplostraca;Daphniidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;diplostraca;Daphniidae;NA;NA;NA;NA;fw inverts;western asia, eastern asia, northern africa, australia;Northern America, Central America, South America;NA;NA;3;competition/ grazing/herbivory/browsing/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;mo-competition/ grazing/herbivory/browsing/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;freshwater;NA;NA;nunes_et_al_2025
+Digitaria ciliaris;Digitaria ciliaris;5289998;NA;poales;Poaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Dikerogammarus haemobaphes;Dikerogammarus haemobaphes;4315703;NA;amphipoda;Gammaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Dikerogammarus villosus;Dikerogammarus villosus;4315705;NA;amphipoda;Gammaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Discoglossus pictus;Discoglossus pictus;2426617;NA;anura;Alytidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Dreissena bugensis;Dreissena bugensis;2287073;NA;myida;Dreissenidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Duttaphrynus melanostictus;Duttaphrynus melanostictus;2422538;NA;anura;Bufonidae;NA;NA;NA;NA;verts;south asia;Eastern Africa, Eastern Asia;NA;NA;4;competition/ predation/ transmission of disease/ poisoning/toxicity;mr-competition/ predation/ transmission of disease/ poisoning/toxicity;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Echinocystis lobata;Echinocystis lobata;5331404;NA;cucurbitales;Cucurbitaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;NA;nunes_et_al_2025
+Elaphe schrenckii;Elaphe schrenckii;2458438;NA;squamata;Colubridae;NA;NA;NA;NA;verts;eastern asia;Western Europe;NA;NA;4;competition/ predation/ transmission of disease;mr-competition/ predation/ transmission of disease;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Eleocharis flavescens;Eleocharis flavescens;2717421;NA;poales;Cyperaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Elodea canadensis;Elodea canadensis;NA;NA;alismatales;Hydrocharitaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Elodea densa;Elodea densa;5329263;NA;alismatales;Hydrocharitaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Equisetum praealtum;Equisetum praealtum;6387003;NA;equisetales;Equisetaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Eriocheir hepuensis;Eriocheir hepuensis;5863366;NA;decapoda;Varunidae;NA;NA;NA;NA;marine;northwest pacific (southern china, northern vietnam);Persian Gulf, Iraq, Kuwait;NA;NA;4;competition/ predation/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;mr-competition/ predation/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;freshwater- marine;NA;NA;nunes_et_al_2025
+Eriocheir japonica;Eriocheir japonica;5863367;NA;decapoda;Varunidae;NA;NA;NA;NA;marine;northwest pacific (southern china);In The Netherlands, Poland, Germany;NA;NA;3;competition/ predation/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;mo-competition/ predation/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem/ indirect impacts through interactions with other species;freshwater- marine;NA;NA;nunes_et_al_2025
+Euglesa compressa;Euglesa compressa;9940792;NA;sphaeriida;Sphaeriidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Euglesa henslowana;Euglesa henslowana;7857878;NA;sphaeriida;Sphaeriidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Euglesa supina;Euglesa supina;7403632;NA;sphaeriida;Sphaeriidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Faxonius immunis;Faxonius immunis;8930656;NA;decapoda;Cambaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Faxonius limosus;Faxonius limosus;8909595;NA;decapoda;Cambaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Ferrissia californica;Ferrissia californica;9520065;NA;NA;Planorbidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;sabellida;Serpulidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Gammarus tigrinus;Gammarus tigrinus;2219863;NA;amphipoda;Gammaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Geukensia demissa;Geukensia demissa;2285800;NA;mytilida;Mytilidae;NA;NA;NA;NA;marine;temperate northwest atlantic and tropical atlantic (gulf of st lawrence down to florida, replaced in gulf of mexico by g. granosissima and the two species can hybridise);North America, Canada, Venezuela;NA;NA;4;competition/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem;mr-competition/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem;marine- freshwater;NA;NA;nunes_et_al_2025
+Grandidierella japonica;Grandidierella japonica;2219149;NA;amphipoda;Aoridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Graptemys geographica;Graptemys geographica;2443074;NA;testudines;Emydidae;NA;NA;NA;NA;verts;northern america;Western Europe;NA;NA;4;competition/ predation/ transmission of disease;mr-competition/ predation/ transmission of disease;freshwater;NA;NA;nunes_et_al_2025
+Graptemys ouachitensis;Graptemys ouachitensis;2443079;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Graptemys pseudogeographica;Graptemys pseudogeographica;9228211;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Gyraulus parvus;Gyraulus parvus;2290996;NA;NA;Planorbidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Gyrodactylus salaris;Gyrodactylus salaris;5233598;NA;gyrodactylidea;Gyrodactylidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Hedychium coronarium;Hedychium coronarium;7883492;NA;zingiberales;Zingiberaceae;NA;NA;NA;NA;plants;eastern asia;Southern, Eastern Asia, Southeastern Asia, Caribbean, Central America, Southern America;NA;NA;5;competition/ biofouling or other direct physical disturbance;mv-competition/ biofouling or other direct physical disturbance;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Heleobia charruana;Heleobia charruana;8059430;NA;littorinimorpha;Cochliopidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Hemigrapsus takanoi;Hemigrapsus takanoi;4382841;NA;decapoda;Varunidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Heteranthera reniformis;Heteranthera reniformis;2766151;NA;commelinales;Pontederiaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Hibiscus moscheutos;Hibiscus moscheutos;3152596;NA;malvales;Malvaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Himantopus mexicanus;Himantopus mexicanus;5229128;NA;charadriiformes;Recurvirostridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial- marine;NA;NA;nunes_et_al_2025
+Hirudo verbana;Hirudo verbana;8845441;NA;arhynchobdellida;Hirudinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Hydra vulgaris;Hydra vulgaris;5185782;NA;anthoathecata;Hydridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Hydrocotyle verticillata;Hydrocotyle verticillata;3034602;NA;apiales;Araliaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;cypriniformes;Cyprinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;cypriniformes;Cyprinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;siluriformes;Ictaluridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Jaera istri;Jaera istri;5177089;NA;isopoda;Janiridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Juncus tenuis;Juncus tenuis;2702084;NA;poales;Juncaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;terrestrial- freshwater;NA;NA;nunes_et_al_2025
+Lagerstroemia indica;Lagerstroemia indica;3188725;NA;myrtales;Lythraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Lemna minuta;Lemna minuta;2867614;NA;alismatales;Araceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Lissorhoptrus oryzophilus;Lissorhoptrus oryzophilus;4290694;NA;coleoptera;Brachyceridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Ludwigia hexapetala;Ludwigia hexapetala;5421040;NA;myrtales;Onagraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Ludwigia peploides;Ludwigia peploides;5420991;NA;myrtales;Onagraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Ludwigia peruviana;Ludwigia peruviana;5421024;NA;myrtales;Onagraceae;NA;NA;NA;NA;plants;central and south america;Northern America, Southern Africa;NA;NA;5;competition/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem;mv-competition/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Lysichiton camtschatcensis;Lysichiton camtschatcensis;2869301;NA;alismatales;Araceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Macrobrachium nipponense;Macrobrachium nipponense;2224515;NA;decapoda;Palaemonidae;NA;NA;NA;NA;fw inverts;eastern asia (china, vietnam, japan and taiwan);South, Eastern Europe, Northern America;NA;NA;4;competition/ transmission of disease/ grazing/herbivory/browsing;mr-competition/ transmission of disease/ grazing/herbivory/browsing;freshwater;NA;NA;nunes_et_al_2025
+Magallana gigas;Magallana gigas;7820753;NA;ostreida;Ostreidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Mareca sibilatrix;Mareca sibilatrix;9508460;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Marenzelleria neglecta;Marenzelleria neglecta;2321010;NA;NA;Spionidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Marenzelleria viridis;Marenzelleria viridis;2321012;NA;NA;Spionidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Mauremys reevesii;Mauremys reevesii;2443597;NA;NA;Geoemydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Mauremys sinensis;Mauremys sinensis;2443244;NA;NA;Geoemydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Megacyclops viridis;Megacyclops viridis;2116908;NA;cyclopoida;Cyclopidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Melanoides tuberculata;Melanoides tuberculata;4362965;NA;NA;Thiaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Melita nitida;Melita nitida;2215949;NA;amphipoda;Melitidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Menetus dilatatus;Menetus dilatatus;5189713;NA;NA;Planorbidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Murdannia keisak;Murdannia keisak;2764809;NA;commelinales;Commelinaceae;NA;NA;NA;NA;plants;eastern asia;Northern America, Southern Europe;NA;NA;3;competition;mo-competition;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Musculium transversum;Musculium transversum;2286719;NA;sphaeriida;Sphaeriidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Mustela vison;Mustela vison;5218823;NA;carnivora;Mustelidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Myocastor coypus;Myocastor coypus;4264680;NA;rodentia;Myocastoridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;saxifragales;Haloragaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;saxifragales;Haloragaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Mysis relicta;Mysis relicta;2221144;NA;mysida;Mysidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Mytilopsis leucophaeata;Mytilopsis leucophaeata;2287076;NA;myida;Dreissenidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Mytilopsis sallei;Mytilopsis sallei;5189109;NA;myida;Dreissenidae;NA;NA;NA;NA;marine;tropical atlantic;Eastern Pacific, Hong Kong, India, Indonesia, Japan, Taiwan, Philippines, Thailand, Singapore, Malaysia, West Africa;NA;NA;4;competition/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem;mr-competition/ biofouling or other direct physical disturbance/ chemical/ physical/ structural impact on ecosystem;marine- freshwater;NA;NA;nunes_et_al_2025
+Nelumbo nucifera;Nelumbo nucifera;2882449;NA;proteales;Nelumbonaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Neocaridina davidi;Neocaridina davidi;11689892;NA;decapoda;Atyidae;NA;NA;NA;NA;fw inverts;central asia, eastern asia;Northern America, Southern Africa, Northern Europe, Western Europe;NA;NA;3;competition/ transmission of disease;mo-competition/ transmission of disease;freshwater;NA;NA;nunes_et_al_2025
+Neocaridina denticulata;Neocaridina denticulata;2223025;NA;decapoda;Atyidae;NA;NA;NA;NA;fw inverts;eastern asia, southern asia;Northern America, Northern Europe, Western Asia, Eastern Asia;NA;NA;3;competition/ grazing/herbivory/browsing;mo-competition/ grazing/herbivory/browsing;freshwater;NA;NA;nunes_et_al_2025
+Nitokra hibernica;Nitokra hibernica;2111832;NA;harpacticoida;Ameiridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Nuphar advena;Nuphar advena;6434985;NA;nymphaeales;Nymphaeaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Nymphaea mexicana;Nymphaea mexicana;2882420;NA;nymphaeales;Nymphaeaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Nymphaea odorata;Nymphaea odorata;2882412;NA;nymphaeales;Nymphaeaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Obesogammarus crassus;Obesogammarus crassus;4315742;NA;amphipoda;Pontogammaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Odhneripisidium moitessierianum;Odhneripisidium moitessierianum;7983644;NA;sphaeriida;Sphaeriidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Oncorhynchus gorbuscha;Oncorhynchus gorbuscha;5204037;NA;salmoniformes;Salmonidae;NA;NA;NA;NA;verts;eastern asia and north america (pacific);Greenland, Northern Europe, Eastern North America, Western Russia, NA;NA;NA;4;competition/ predation/ transmission of disease/ indirect impacts through interactions with other species;mr-competition/ predation/ transmission of disease/ indirect impacts through interactions with other species;freshwater- marine;NA;NA;nunes_et_al_2025
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;salmoniformes;Salmonidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial- marine;NA;NA;nunes_et_al_2025
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;perciformes;Cichlidae;NA;NA;NA;NA;verts;southern africa;Northern America, Central America, Southern America, Northern Africa, Eastern Asia, Southern Asia, Western Asia, Australia;NA;NA;5;competition/ predation/ transmission of disease/ grazing/herbivory/browsing/ chemical/ physical/ structural impact on ecosystem;mv-competition/ predation/ transmission of disease/ grazing/herbivory/browsing/ chemical/ physical/ structural impact on ecosystem;freshwater;NA;NA;nunes_et_al_2025
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;perciformes;Cichlidae;NA;NA;NA;NA;verts;northern africa, eastern africa, middle africa, southern africa (?), western africa;Globally;NA;NA;5;competition/ predation;mv-competition/ predation;freshwater;NA;NA;nunes_et_al_2025
+Oryza sativa;Oryza sativa;2703459;NA;poales;Poaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Osteopilus septentrionalis;Osteopilus septentrionalis;2428083;NA;anura;Hylidae;NA;NA;NA;NA;verts;caribbean;Central America, Southern America, Northern America;NA;NA;4;competition/ predation/ transmission of disease;mr-competition/ predation/ transmission of disease;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Oxyura maccoa;Oxyura maccoa;5232470;NA;anseriformes;Anatidae;NA;NA;NA;NA;verts;southern africa, eastern africa;None;NA;NA;5;hybridisation;mv-hybridisation;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Oxyura vittata;Oxyura vittata;5232469;NA;anseriformes;Anatidae;NA;NA;NA;NA;verts;south america;None;NA;NA;5;hybridisation;mv-hybridisation;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Pachygrapsus marmoratus;Pachygrapsus marmoratus;2225815;NA;decapoda;Grapsidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Pacifastacus leniusculus;Pacifastacus leniusculus;2226990;NA;decapoda;Astacidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Palaemon antennarius;Palaemon antennarius;8720967;NA;decapoda;Palaemonidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Palaemon macrodactylus;Palaemon macrodactylus;2224970;NA;decapoda;Palaemonidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Paramysis lacustris;Paramysis lacustris;2220142;NA;mysida;Mysidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Paspalum distichum;Paspalum distichum;2705622;NA;poales;Poaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Paspalum vaginatum;Paspalum vaginatum;8100050;NA;poales;Poaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Pelophylax ridibundus;Pelophylax ridibundus;2426661;NA;anura;Ranidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Perccottus glenii;Perccottus glenii;2390064;NA;perciformes;Odontobutidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Peregriana peregra;Peregriana peregra;9842003;NA;NA;Lymnaeidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Petricolaria pholadiformis;Petricolaria pholadiformis;2287615;NA;venerida;Veneridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Phoenicopterus chilensis;Phoenicopterus chilensis;2481110;NA;phoenicopteriformes;Phoenicopteridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Phyla nodiflora;Phyla nodiflora;5341112;NA;lamiales;Verbenaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Physella acuta;Physella acuta;5189806;NA;NA;Physidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial- marine;NA;NA;nunes_et_al_2025
+Pimephales promelas;Pimephales promelas;2367742;NA;cypriniformes;Cyprinidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Planorbella duryi;Planorbella duryi;5189745;NA;NA;Planorbidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Podon leuckarti;Podon leuckarti;7796495;NA;diplostraca;Podonidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Poecilia latipinna;Poecilia latipinna;5203752;NA;cyprinodontiformes;Poeciliidae;NA;NA;NA;NA;verts;northern america;South America, Central America, Western Asia, Middle Africa, Australia;NA;NA;4;competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;mr-competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;freshwater- marine;NA;NA;nunes_et_al_2025
+Poecilia reticulata;Poecilia reticulata;2350050;NA;cyprinodontiformes;Poeciliidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Polysiphonia senticulosa;Polysiphonia senticulosa;5277987;NA;ceramiales;Rhodomelaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Pontastacus leptodactylus;Pontastacus leptodactylus;8946295;NA;decapoda;Astacidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Pontederia cordata;Pontederia cordata;2766030;NA;commelinales;Pontederiaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Potamocorbula amurensis;Potamocorbula amurensis;2288926;NA;myida;Corbulidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;littorinimorpha;Tateidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Procambarus acutus;Procambarus acutus;2227289;NA;decapoda;Cambaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Procambarus alleni;Procambarus alleni;2227203;NA;decapoda;Cambaridae;NA;NA;NA;NA;fw inverts;northern america;Eastern Europe;NA;NA;4;transmission of disease/ grazing/herbivory/browsing;mr-transmission of disease/ grazing/herbivory/browsing;freshwater;NA;NA;nunes_et_al_2025
+Procambarus virginalis;Procambarus virginalis;9442269;NA;decapoda;Cambaridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Pseudemys concinna;Pseudemys concinna;8898408;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Pseudemys nelsoni;Pseudemys nelsoni;2442843;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Pseudemys rubriventris;Pseudemys rubriventris;9601519;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Pseudopolydora paucibranchiata;Pseudopolydora paucibranchiata;2320993;NA;NA;Spionidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Psittacula krameri;Psittacula krameri;2479226;NA;psittaciformes;Psittacidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Pterois volitans;Pterois volitans;2334438;NA;scorpaeniformes;Scorpaenidae;NA;NA;NA;NA;marine;indo-pacific;North;NA;NA;4;competition/ predation/ poisoning/toxicity;mr-competition/ predation/ poisoning/toxicity;marine- freshwater;NA;NA;nunes_et_al_2025
+Rana aurora;Rana aurora;2426808;NA;anura;Ranidae;NA;NA;NA;NA;verts;northern america;North America;NA;NA;4;competition/ predation/ transmission of disease;mr-competition/ predation/ transmission of disease;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Rangia cuneata;Rangia cuneata;5188971;NA;venerida;Mactridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Rhithropanopeus harrisii;Rhithropanopeus harrisii;2227663;NA;decapoda;Panopeidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Ricinus communis;Ricinus communis;5380041;NA;malpighiales;Euphorbiaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Sagittaria graminea;Sagittaria graminea;5329038;NA;alismatales;Alismataceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Sagittaria latifolia;Sagittaria latifolia;5328909;NA;alismatales;Alismataceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Sagittaria platyphylla;Sagittaria platyphylla;5329007;NA;alismatales;Alismataceae;NA;NA;NA;NA;plants;central america, northern america;Southern Europe, Western Asia;NA;NA;4;competition/ chemical/ physical/ structural impact on ecosystem;mr-competition/ chemical/ physical/ structural impact on ecosystem;freshwater;NA;NA;nunes_et_al_2025
+Salvinia minima;Salvinia minima;5274860;NA;salviniales;Salviniaceae;NA;NA;NA;NA;plants;central america, south america;Northern America, Western Europe, Southern Africa;NA;NA;4;competition;mr-competition;freshwater;NA;NA;nunes_et_al_2025
+Saururus cernuus;Saururus cernuus;5384932;NA;piperales;Saururaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Sclerophrys mauritanica;Sclerophrys mauritanica;10705538;NA;anura;Bufonidae;NA;NA;NA;NA;verts;northern africa;Western Europe;NA;NA;3;competition/ predation/ transmission of disease/ poisoning/toxicity;mo-competition/ predation/ transmission of disease/ poisoning/toxicity;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Senecio inaequidens;Senecio inaequidens;3109086;NA;asterales;Asteraceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Sesbania punicea;Sesbania punicea;2970728;NA;fabales;Fabaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Setaria parviflora;Setaria parviflora;5289679;NA;poales;Poaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Silurus asotus;Silurus asotus;2337594;NA;siluriformes;Siluridae;NA;NA;NA;NA;verts;eastern continental china, korean peninsula, taiwan, japan;South;NA;NA;4;competition/ predation;mr-competition/ predation;freshwater;NA;NA;nunes_et_al_2025
+Sinanodonta woodiana;Sinanodonta woodiana;4559541;NA;unionida;Unionidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Skeletonema subsalsum;Skeletonema subsalsum;9138018;NA;thalassiosirales;Skeletonemaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Spirodela punctata;Spirodela punctata;2871376;NA;alismatales;Araceae;NA;NA;NA;NA;plants;central america, caribbean, south america;Northern America, Western Europe, Southern Europe, Southern Asia;NA;NA;3;competition/ chemical/ physical/ structural impact on ecosystem;mo-competition/ chemical/ physical/ structural impact on ecosystem;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Stenopelmus rufinasus;Stenopelmus rufinasus;1247584;NA;coleoptera;Brachyceridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Tadorna cana;Tadorna cana;2498010;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Tadorna tadornoides;Tadorna tadornoides;2498007;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Tadorna variegata;Tadorna variegata;2498011;NA;anseriformes;Anatidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial- marine;NA;NA;nunes_et_al_2025
+Tarebia granifera;Tarebia granifera;2300928;NA;neotaenioglossa;Thiaridae;NA;NA;NA;NA;fw inverts;south-eastern asia;Central America, South America, Northern America, Southern Africa, Central Africa;NA;NA;4;competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;mr-competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;freshwater;NA;NA;nunes_et_al_2025
+Taxodium distichum;Taxodium distichum;2684191;NA;pinales;Cupressaceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Telmatogeton japonicus;Telmatogeton japonicus;1450317;NA;diptera;Chironomidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine- terrestrial;NA;NA;nunes_et_al_2025
+Thermocyclops crassus;Thermocyclops crassus;2117025;NA;cyclopoida;Cyclopidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Threskiornis spinicollis;Threskiornis spinicollis;2480766;NA;pelecaniformes;Threskiornithidae;NA;NA;NA;NA;verts;australia and new zealand;None;NA;NA;4;competition/ predation/ transmission of disease/ grazing/herbivory/browsing;mr-competition/ predation/ transmission of disease/ grazing/herbivory/browsing;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Trachemys ornata;Trachemys ornata;8572726;NA;testudines;Emydidae;NA;NA;NA;NA;verts;central america;None;NA;NA;4;competition/ predation/ transmission of disease;mr-competition/ predation/ transmission of disease;freshwater;NA;NA;nunes_et_al_2025
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;Emydidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- terrestrial;NA;NA;nunes_et_al_2025
+Tridentiger bifasciatus;Tridentiger bifasciatus;2376461;NA;perciformes;Gobiidae;NA;NA;NA;NA;verts;japan, china and south korea;Northern America, Western Europe, The Netherlands;NA;NA;4;competition/ indirect impacts through interactions with other species;mr-competition/ indirect impacts through interactions with other species;freshwater- marine;NA;NA;nunes_et_al_2025
+Tridentiger trigonocephalus;Tridentiger trigonocephalus;2376462;NA;gobiiformes;Oxudercidae;NA;NA;NA;NA;marine;western pacific;NA, Australia, Europe;NA;NA;3;competition/ predation;mo-competition/ predation;freshwater- marine;NA;NA;nunes_et_al_2025
+Umbra pygmaea;Umbra pygmaea;5203111;NA;esociformes;Umbridae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
+Urosalpinx cinerea;Urosalpinx cinerea;2304415;NA;neogastropoda;Muricidae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater- marine;NA;NA;nunes_et_al_2025
+Xiphophorus hellerii;Xiphophorus hellerii;8246728;NA;cyprinodontiformes;Poeciliidae;NA;NA;NA;NA;verts;central america;Western Europe, South America, Central America, Western Asia, Southern Africa, Australia;NA;NA;4;competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;mr-competition/ predation/ transmission of disease/ chemical/ physical/ structural impact on ecosystem;freshwater;NA;NA;nunes_et_al_2025
+Zantedeschia aethiopica;Zantedeschia aethiopica;2868827;NA;alismatales;Araceae;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;nunes_et_al_2025
