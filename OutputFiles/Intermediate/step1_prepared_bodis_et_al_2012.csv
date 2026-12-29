@@ -1,0 +1,43 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Corbicula fluminea;NA;8190231;NA;NA;Corbiculidae;NA;NA;ships;NA;NA;asia;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1999;bodis_et_al_2012
+Corbicula fluminalis;NA;5189032;NA;NA;Corbiculidae;NA;NA;ships;NA;NA;middle east, africa;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1999;bodis_et_al_2012
+Dreissena polymorpha;NA;2287072;NA;NA;Dreissenidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;ca. 1867;bodis_et_al_2012
+Anodonta woodiana;NA;4559541;NA;NA;Unionidae;NA;NA;aquaculture (fish carrying its parasitic larva);NA;NA;asia;Hungary;NA;NA;NA;NA;NA;freshwater;NA;1984;bodis_et_al_2012
+Potamopyrgus antipodarum;NA;5192470;NA;NA;Hydrobiidae;NA;NA;ships;NA;NA;new zealand;Hungary;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;ca. 1987;bodis_et_al_2012
+Theodoxus fluviatilis;NA;2291444;NA;NA;Neritidae;NA;NA;ships / active expansion;NA;NA;lower danube, rhine;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1987;bodis_et_al_2012
+Haitia acuta;NA;5189806;NA;NA;Physidae;NA;NA;ships / release from aquaria;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1967;bodis_et_al_2012
+Ferrissia fragilis;NA;9520065;NA;NA;Planorbidae;NA;NA;ships;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;ca. 1967;bodis_et_al_2012
+Melanoides tuberculata;NA;4362965;NA;NA;Melanopsidae;NA;NA;release from aquaria;NA;NA;north africa, s asia;Hungary;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;ca. 1960;bodis_et_al_2012
+Lithoglyphus naticoides;NA;5777912;NA;NA;Lithoglyphidae;NA;NA;ships / active expansion;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1950;bodis_et_al_2012
+Orconectes limosus;NA;8909595;NA;NA;Cambaridae;NA;NA;aquaculture;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1985;bodis_et_al_2012
+Eriocheir sinensis;NA;2225776;NA;NA;Varunidae;NA;NA;ships;NA;NA;asia;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;2003;bodis_et_al_2012
+Pacifastacus leniusculus;NA;2226990;NA;NA;Astacidae;NA;NA;aquaculture;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1998 (tributary);bodis_et_al_2012
+Chelicorophium sowinskyi;NA;8439213;NA;NA;Corophidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;1917;bodis_et_al_2012
+Chelicorophium curvispinum;NA;4314683;NA;NA;Corophidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1933;bodis_et_al_2012
+Chelicorophium robustum;NA;6460946;NA;NA;Corophidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;2007;bodis_et_al_2012
+Dikerogammarus bispinosus;NA;4315704;NA;NA;Pontogammaridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;1926;bodis_et_al_2012
+Dikerogammarus haemobaphes;NA;4315703;NA;NA;Pontogammaridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;1926;bodis_et_al_2012
+Dikerogammarus villosus;NA;4315705;NA;NA;Pontogammaridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1975;bodis_et_al_2012
+Echinogammarus ischnus;NA;4315713;NA;NA;Gammaridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1926;bodis_et_al_2012
+Echinogammarus trichiatus;NA;4417132;NA;NA;Gammaridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;2009;bodis_et_al_2012
+Obesogammarus obesus;NA;4417156;NA;NA;Pontogammaridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1991;bodis_et_al_2012
+Limnomysis benedeni;NA;2220347;NA;NA;Mysidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1946;bodis_et_al_2012
+Hemimysis anomala;NA;2220312;NA;NA;Mysidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1997;bodis_et_al_2012
+Katamysis warpachowskyi;NA;2221273;NA;NA;Mysidae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;2001;bodis_et_al_2012
+Jaera sarsi;NA;5177112;NA;NA;Janiridae;NA;NA;ships;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1930;bodis_et_al_2012
+Ctenopharingodon idellus;NA;2362030;NA;NA;Cyprinidae;NA;NA;aquaculture / commercial, recreational reasons;NA;NA;far east;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1965;bodis_et_al_2012
+Pseudorasbora parva;NA;2362868;NA;NA;Cyprinidae;NA;NA;aquaculture;NA;NA;far east;Hungary;NA;NA;NA;NA;NA;freshwater;NA;1971;bodis_et_al_2012
+Carassius gibelio;NA;2366634;NA;NA;Cyprinidae;NA;NA;aquaculture / active expansion;NA;NA;asia;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;ca. 1965;bodis_et_al_2012
+Hypophthalmichthys molitrix;NA;2362473;NA;NA;Cyprinidae;NA;NA;aquaculture / commercial reasons;NA;NA;far east;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1965;bodis_et_al_2012
+Ameiurus nebulosus;NA;2340989;NA;NA;Ictaluridae;NA;NA;aquaculture / recreational reasons;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1920;bodis_et_al_2012
+Ameiurus melas;NA;2340977;NA;NA;Ictaluridae;NA;NA;aquaculture / recreational reasons;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater;NA;ca. 1985;bodis_et_al_2012
+Oncorhynchus mykiss;NA;5204019;NA;NA;Salmonidae;NA;NA;recreational reasons;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;1963;bodis_et_al_2012
+Gasterosteus aculeatus;NA;4286327;NA;NA;Gasterosteidae;NA;NA;release from aquaria / active expansion;NA;NA;northeastern europe;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1956;bodis_et_al_2012
+Gasterosteus gymnurus;NA;9723114;NA;NA;Gasterosteidae;NA;NA;release from aquaria / active expansion;NA;NA;southwestern europe;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;2010;bodis_et_al_2012
+Lepomis gibbosus;NA;2394486;NA;NA;Centrarchidae;NA;NA;aquaculture / active expansion;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater;NA;1913;bodis_et_al_2012
+Neogobius fluviatilis;NA;2379105;NA;NA;Gobiidae;NA;NA;ships / active expansion;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1984;bodis_et_al_2012
+Neogobius gymnotrachelus;NA;5788062;NA;NA;Gobiidae;NA;NA;ships / active expansion;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater;NA;2004;bodis_et_al_2012
+Neogobius kessleri;NA;4285968;NA;NA;Gobiidae;NA;NA;ships / active expansion;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1996;bodis_et_al_2012
+Neogobius melanostomus;NA;2379089;NA;NA;Gobiidae;NA;NA;ships / active expansion;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;2001;bodis_et_al_2012
+Proterorhinus semilunaris;NA;2379245;NA;NA;Gobiidae;NA;NA;ships / active expansion;NA;NA;ponto-caspian region;Hungary;NA;NA;NA;NA;NA;freshwater-marine;NA;1872;bodis_et_al_2012
+Trachemys scripta;NA;2443002;NA;NA;Emydidae;NA;NA;pet trade;NA;NA;north america;Hungary;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;1970s;bodis_et_al_2012

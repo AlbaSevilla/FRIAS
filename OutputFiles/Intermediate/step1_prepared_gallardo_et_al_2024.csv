@@ -1,0 +1,8 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Ameiurus melas;Ameiurus melas;2340977;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;4;NA;NA;freshwater;NA;NA;gallardo_et_al_2024
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;5;NA;NA;freshwater-terrestrial;NA;NA;gallardo_et_al_2024
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;4;NA;NA;freshwater;NA;NA;gallardo_et_al_2024
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;5;NA;NA;freshwater-terrestrial;NA;NA;gallardo_et_al_2024
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;3;NA;NA;freshwater;NA;NA;gallardo_et_al_2024
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;4;NA;NA;freshwater-marine;NA;NA;gallardo_et_al_2024
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;NA;NA;NA;Spain;NA;NA;4;NA;NA;freshwater-terrestrial;NA;NA;gallardo_et_al_2024

@@ -1,0 +1,71 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;Amaranthaceae;NA;NA;NA;NA;herb;NA;Honduras;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Alysicarpus vaginalis;Alysicarpus vaginalis;2948605;NA;NA;Fabaceae;NA;NA;NA;NA;herb;NA;Costa Rica, Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Arundo donax;Arundo donax;2703041;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Guatemala, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Asystasia gangetica;Asystasia gangetica;3173254;NA;NA;Acanthaceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Axonopus scoparius;Axonopus scoparius;2705923;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Honduras, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Boerhavia diffusa;Boerhavia diffusa;3086282;NA;NA;Nyctaginaceae;NA;NA;NA;NA;herb;NA;Nicaragua;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;FINCA_2025
+Brassica rapa;Brassica rapa;7903057;NA;NA;Brassicaceae;NA;NA;NA;NA;herb;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Cardamine hirsuta;Cardamine hirsuta;3046258;NA;NA;Brassicaceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Cenchrus clandestinus;Cenchrus clandestinus;5828201;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Guatemala, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Centella asiatica;Centella asiatica;3034128;NA;NA;Apiaceae;NA;NA;NA;NA;herb;NA;Belize, El Salvador;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Cocos nucifera;Cocos nucifera;2735117;NA;NA;Arecaceae;NA;NA;NA;NA;tree;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;FINCA_2025
+Crotalaria pallida;Crotalaria pallida;8260433;NA;NA;Fabaceae;NA;NA;NA;NA;herb;NA;Costa Rica, Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Crotalaria retusa;Crotalaria retusa;2942610;NA;NA;Fabaceae;NA;NA;NA;NA;herb;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Cucumis melo;Cucumis melo;2874570;NA;NA;Cucurbitaceae;NA;NA;NA;NA;vine;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Cucurbita maxima;Cucurbita maxima;2874515;NA;NA;Cucurbitaceae;NA;NA;NA;NA;vine;NA;Costa Rica, Honduras;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Cynodon dactylon;Cynodon dactylon;6109637;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Cyperus alternifolius;Cyperus alternifolius;2714156;NA;NA;Cyperaceae;NA;NA;NA;NA;grass;NA;Guatemala;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Cyperus iria;Cyperus iria;2715729;NA;NA;Cyperaceae;NA;NA;NA;NA;grass;NA;Costa Rica, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Cyperus papyrus;Cyperus papyrus;2716311;NA;NA;Cyperaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Guatemala, Honduras;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Cyperus rotundus;Cyperus rotundus;2714818;NA;NA;Cyperaceae;NA;NA;NA;NA;grass;NA;Guatemala, Honduras;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Digitaria ciliaris;Digitaria ciliaris;5289998;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Belize;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Echinochloa crus-pavonis;Echinochloa crus-pavonis;2702804;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Belize, El Salvador;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Echinodorus cordifolius;Echinodorus cordifolius;11062899;NA;NA;Alismataceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Egeria densa;Egeria densa;5329263;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;Pontederiaceae;NA;NA;NA;NA;aquatic herb;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Eleusine indica;Eleusine indica;2705953;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Festuca rubra;Festuca rubra;2704922;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Hedychium coronarium;Hedychium coronarium;7883492;NA;NA;Zingiberaceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Heliconia psittacorum;Heliconia psittacorum;2760669;NA;NA;Heliconiaceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Holcus lanatus;Holcus lanatus;2706164;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica, Guatemala, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;aquatic herb;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Hygrophila polysperma;Hygrophila polysperma;5415355;NA;NA;Acanthaceae;NA;NA;NA;NA;aquatic herb;NA;Honduras;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Ipomoea aquatica;Ipomoea aquatica;2928525;NA;NA;Convolvulaceae;NA;NA;NA;NA;vine;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Juncus bufonius;Juncus bufonius;6413649;NA;NA;Juncaceae;NA;NA;NA;NA;grass;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Juncus effusus;Juncus effusus;2701311;NA;NA;Juncaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Guatemala, Honduras;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Juncus tenuis;Juncus tenuis;2702084;NA;NA;Juncaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Guatemala;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;FINCA_2025
+Justicia carnea;Justicia carnea;3770188;NA;NA;Acanthaceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Lagerstroemia indica;Lagerstroemia indica;3188725;NA;NA;Lythraceae;NA;NA;NA;NA;tree;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Leonurus sibiricus;Leonurus sibiricus;5341392;NA;NA;Lamiaceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador, Honduras;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;FINCA_2025
+Lindernia crustacea;Lindernia crustacea;3171892;NA;NA;Linderniaceae;NA;NA;NA;NA;herb;NA;Belize;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;Onagraceae;NA;NA;NA;NA;aquatic herb;NA;Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Melinis repens;Melinis repens;2702504;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;FINCA_2025
+Mimosa pigra;Mimosa pigra;2969431;NA;NA;Fabaceae;NA;NA;NA;NA;shrub;NA;Honduras, Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Momordica charantia;Momordica charantia;2874581;NA;NA;Cucurbitaceae;NA;NA;NA;NA;vine;NA;Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;Haloragaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica, Honduras, Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Nasturtium officinale;Nasturtium officinale;7701037;NA;NA;Brassicaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Nymphaea nouchali;Nymphaea nouchali;7326947;NA;NA;Nymphaeaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Nymphaea lotus;Nymphaea lotus;2882429;NA;NA;Nymphaeaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Nymphaea mexicana;Nymphaea mexicana;2882420;NA;NA;Nymphaeaceae;NA;NA;NA;NA;aquatic herb;NA;Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Oplismenus burmanni;Oplismenus burmanni;2705738;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Nicaragua;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Oryza sativa;Oryza sativa;2703459;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Pachystachys lutea;Pachystachys lutea;3778625;NA;NA;Acanthaceae;NA;NA;NA;NA;shrub;NA;Costa Rica, El Salvador, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Parkinsonia aculeata;Parkinsonia aculeata;5357217;NA;NA;Fabaceae;NA;NA;NA;NA;tree;NA;Belize, El Salvador;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Phragmites australis;Phragmites australis;5290149;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;El Salvador, Guatemala;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;Araceae;NA;NA;NA;NA;aquatic herb;NA;Honduras;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Portulaca oleracea;Portulaca oleracea;3084719;NA;NA;Portulacaceae;NA;NA;NA;NA;herb;NA;Belize, Costa Rica, Guatemala, Honduras;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Potamogeton crispus;Potamogeton crispus;5301162;NA;NA;Potamogetonaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica, Honduras;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Ricinus communis;Ricinus communis;5380041;NA;NA;Euphorbiaceae;NA;NA;NA;NA;shrub;NA;Belize, Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Rorippa palustris;Rorippa palustris;3053168;NA;NA;Brassicaceae;NA;NA;NA;NA;herb;NA;Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Sansevieria trifasciata;Sansevieria trifasciata;11041822;NA;NA;Asparagaceae;NA;NA;NA;NA;succulent;NA;Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;FINCA_2025
+Spartium junceum;Spartium junceum;5355395;NA;NA;Fabaceae;NA;NA;NA;NA;shrub;NA;Guatemala;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Sphenoclea zeylanica;Sphenoclea zeylanica;3158672;NA;NA;Sphenocleaceae;NA;NA;NA;NA;herb;NA;Belize, Costa Rica, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Spirodela polyrhiza;Spirodela polyrhiza;4097481;NA;NA;Araceae;NA;NA;NA;NA;aquatic herb;NA;Guatemala;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Thalia geniculata;Thalia geniculata;5303044;NA;NA;Marantaceae;NA;NA;NA;NA;herb;NA;El Salvador;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Typha domingensis;Typha domingensis;5289534;NA;NA;Typhaceae;NA;NA;NA;NA;herb;NA;Honduras;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Typha latifolia;Typha latifolia;5289423;NA;NA;Typhaceae;NA;NA;NA;NA;herb;NA;Guatemala;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Urochloa mutica;Urochloa mutica;2705848;NA;NA;Poaceae;NA;NA;NA;NA;grass;NA;Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Panama*;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025
+Vallisneria spiralis;Vallisneria spiralis;2865526;NA;NA;Hydrocharitaceae;NA;NA;NA;NA;aquatic herb;NA;Costa Rica;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;FINCA_2025
+Zantedeschia aethiopica;Zantedeschia aethiopica;2868827;NA;NA;Araceae;NA;NA;NA;NA;herb;NA;Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua;NA;NA;NA;NA;NA;freshwater;NA;NA;FINCA_2025

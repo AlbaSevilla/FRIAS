@@ -1,0 +1,434 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Abramis brama;Abramis brama;9809222;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Acanthocephalus anguillae;Acanthocephalus anguillae;2500461;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Acanthocephalus lucii;Acanthocephalus lucii;9801951;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Acipenser baerii;Acipenser baeri;4287131;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, siberia;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Acipenser ruthenus;Acipenser ruthenus;2402168;NA;NA;NA;NA;NA;NA;NA;NA;europe, middle europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Acorus calamus;Acorus calamus;2873769;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, southwestern europe, western asia, northwestern u.s.a., asia-temperate, eastern asia, asia-tropical, southeastern europe, china, japan, siberia, northeastern u.s.a., india, indo-china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Acorus gramineus;Acorus gramineus;2873807;NA;NA;NA;NA;NA;NA;NA;NA;southwestern europe, asia-temperate, eastern asia;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Aedes aegypti;Aedes aegypti;1651891;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Aedes vexans;Aedes vexans;1652274;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ageratum conyzoides;Ageratum conyzoides;5401673;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-tropical;Belgium, Sweden, UK, NA;NA;NA;NA;NA;NA;terrestrial-freshwater;1714, 1748;1714;GIATAR_2024
+Aix galericulata;Aix galericulata;2498388;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china, russian far east;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Aix sponsa;Aix sponsa;2498387;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Alisma lanceolatum;Alisma lanceolatum;2865125;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Alopochen aegyptiaca;Alopochen aegyptiacus;2498252;NA;NA;NA;NA;NA;NA;NA;NA;africa, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Alosa sapidissima;Alosa sapidissima;2412661;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ambloplites rupestris;Ambloplites rupestris;2394514;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern u.s.a., southeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ameiurus melas;Ameiurus melas;2340977;NA;NA;NA;NA;NA;NA;NA;NA;northern america, mexico, southwestern u.s.a., southeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ameiurus nebulosus;Ameiurus nebulosus;2340989;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ametropus fragilis;Ametropus fragilis;4481193;NA;NA;NA;NA;NA;NA;NA;NA;eastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ammannia coccinea;Ammannia coccinea;3188711;NA;NA;NA;NA;NA;NA;NA;NA;northern america, africa, asia-tropical, central america, northern south america, western south america, brazil, caribbean;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Anas acuta;Anas acuta;2498112;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anas bahamensis;Anas bahamensis;2498090;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anas discors;Anas discors;9422220;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anas falcata;Anas falcata;9480191;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anas flavirostris;Anas flavirostris;2498065;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Anas strepera;Anas strepera;9362027;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Anguillicola crassus;Anguillicola crassus;4346612;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, eastern asia, asia-tropical, malesia, papuasia;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Anser albifrons;Anser albifrons;2498017;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-temperate, siberia, western canada;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Anser anser;Anser anser;2498036;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, northern europe, middle europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Anser brachyrhynchus;Anser brachyrhynchus;2498024;NA;NA;NA;NA;NA;NA;NA;NA;siberia, russian far east;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anser caerulescens;Anser caerulescens;2498167;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-temperate, siberia;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anser canagicus;Anser canagica;2498163;NA;NA;NA;NA;NA;NA;NA;NA;northwestern u.s.a., eastern asia, southwestern u.s.a., western canada;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Anser cygnoides;Anser cygnoides;2498034;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, eastern asia, asia-tropical, middle asia, china, siberia, caucasus, russian far east, indo-china, mongolia;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Anser fabalis;Anser fabalis;2498027;NA;NA;NA;NA;NA;NA;NA;NA;europe, southwestern europe, asia-temperate, northern europe, middle asia, china, siberia, russian far east, mongolia;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Anser indicus;Anser indicus;2498035;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, middle asia, china, caucasus, indian subcontinent;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Anser rossii;Anser rossii;2498161;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Aphanomyces astaci;Aphanomyces astaci;3202936;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., southwestern u.s.a., southeastern u.s.a., northeastern u.s.a., south-central u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Aponogeton distachyos;Aponogeton distachyos;5328593;NA;NA;NA;NA;NA;NA;NA;NA;africa, southern africa, western indian ocean;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Argulus japonicus;Argulus japonicus;2114151;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, japan;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Aristichthys nobilis;Aristichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Armeria maritima;Armeria maritima;8930531;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, northern europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Arum italicum;Arum italicum;5330661;NA;NA;NA;NA;NA;NA;NA;NA;europe, southwestern europe, mediterranean region, asia-temperate, asia-tropical, southeastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Arum maculatum;Arum maculatum;5330580;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern europe, asia-temperate, southeastern europe;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, asia-tropical, arabian peninsula, middle asia, china, eastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Astacus astacus;Astacus astacus;2226998;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Asystasia gangetica;Asystasia gangetica;3173254;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Atractolytocestus huronensis;Atractolytocestus huronensis;4413919;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Atyaephyra desmarestii;Atyaephyra desmaresti;4309705;NA;NA;NA;NA;NA;NA;NA;NA;france, sicilia (sicily);NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Austropotamobius pallipes;Austropotamobius pallipes;4312658;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Aythya ferina;Aythya ferina;2498255;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, northern europe, middle europe, middle asia, eastern europe, mongolia;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Azolla caroliniana;Azolla caroliniana;2650105;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, northwestern u.s.a., asia-temperate, asia-tropical, central america, pacific, mexico, southwestern u.s.a., southeastern u.s.a., western canada, colombia, costa rica, honduras, nicaragua, peru, eastern canada, northeastern u.s.a., northern south america, western south america, brazil;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Azolla mexicana;Azolla mexicana;11073901;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, southeastern u.s.a., northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Bacopa monnieri;Bacopa monnieri;3171169;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Baldellia ranunculoides;Baldellia ranunculoides;2864546;NA;NA;NA;NA;NA;NA;NA;NA;europe, western asia, northern africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Barbatula barbatula;Barbatula barbatula;5204862;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Barbronia weberi;Barbronia weberi;2307447;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Bdellocephala punctata;Bdellocephala punctata;2502946;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Bidens connata;Bidens connata;5392083;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, southeastern u.s.a., eastern canada, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Bidens frondosa;Bidens frondosa;5392174;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, northwestern u.s.a., mexico, southwestern u.s.a., western canada, eastern canada;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Biomphalaria glabrata;Biomphalaria glabrata;2291021;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Blackfordia virginica;Blackfordia virginica;2268682;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Blyxa japonica;Blyxa japonica;2865980;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Bosmina coregoni;Bosmina coregoni;2234705;NA;NA;NA;NA;NA;NA;NA;NA;northern europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Bosmina crassicornis;Bosmina crassicornis;2234705;NA;NA;NA;NA;NA;NA;NA;NA;northern europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Bosmina kessleri;Bosmina kessleri;2234705;NA;NA;NA;NA;NA;NA;NA;NA;northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Branchiura sowerbyi;Branchiura sowerbyi;2308574;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Branta canadensis;Branta canadensis;5232437;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., western canada, eastern canada, north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Branta leucopsis;Branta leucopsis;5232464;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, northern europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Brassica rapa;Brassica rapa;7903057;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, southwestern europe, western asia, africa, asia-temperate, southeastern europe, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Bucephala albeola;Bucephala albeola;2498329;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., western canada, eastern canada, northeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Butomus umbellatus;Butomus umbellatus;2864467;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern europe;NA, Serbia, France;NA;NA;NA;NA;NA;freshwater-terrestrial;2007, 2013;2007;GIATAR_2024
+Cairina moschata;Cairina moschata;9751099;NA;NA;NA;NA;NA;NA;NA;NA;southern america, central america, northern south america, western south america, brazil;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Calla palustris;Calla palustris;2869101;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Callinectes sapidus;Callinectes sapidus;2225646;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., eastern canada;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Callitriche brutia;Callitriche brutia;8402883;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, northern africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Callitriche deflexa;Callitriche deflexa;5372479;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Callonetta leucophrys;Callonetta leucophrys;2498384;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Canna indica;Canna indica;8034409;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, central america, mexico, northern south america, caribbean;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Carassius gibelio;Carassius gibelio;2366634;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Cardamine hirsuta;Cardamine hirsuta;3046258;NA;NA;NA;NA;NA;NA;NA;NA;europe, southwestern europe, africa, asia-tropical, southeastern europe, middle europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Caryophyllaeus fennicus;Caryophyllaeus fennica;4413915;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Caryophyllaeus laticeps;Caryophyllaeus laticeps;4413913;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Catostomus commersonii;Catostomus commersoni;2359014;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ceratophyllum demersum;Ceratophyllum demersum;2882398;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ceratophyllum submersum;Ceratophyllum submersum;2882404;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate, northern africa, united kingdom;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ceratopteris thalictroides;Ceratopteris thalictroides;2651586;NA;NA;NA;NA;NA;NA;NA;NA;southwestern europe, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Channa argus;Channa argus;4284921;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Chelon labrosus;Chelon labrosus;2400863;NA;NA;NA;NA;NA;NA;NA;NA;mediterranean region;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Cherax destructor;Cherax destructor;4417558;NA;NA;NA;NA;NA;NA;NA;NA;australia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Chloephaga picta;Chloephaga picta;5232428;NA;NA;NA;NA;NA;NA;NA;NA;southern america, southern south america, subantarctic islands;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Clarias batrachus;Clarias batrachus;5202683;NA;NA;NA;NA;NA;NA;NA;NA;southeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Commelina diffusa;Commelina diffusa;2764202;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-tropical;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Commelina obliqua;Commelina obliqua;2764337;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, china, siberia, korea;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Cordioniscus stebbingi;Cordioniscus stebbingi;2203165;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Coregonus albula;Coregonus albula;2351027;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Coregonus autumnalis;Coregonus autumnalis;2351006;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Coregonus clupeaformis;Coregonus clupeaformis;2351119;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., western canada, eastern canada, northeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Coregonus lavaretus;Coregonus lavaretus;2351211;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Coregonus nasus;Coregonus nasus;2351064;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Coregonus peled;Coregonus peled;2351136;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Corophium curvispinum;Corophium curvispinum;4314683;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southwestern europe, africa, australasia, asia-temperate, eastern asia, asia-tropical, northern europe, southern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Crangonyx pseudogracilis;Crangonyx pseudogracilis;2217982;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Craspedacusta sowerbii;Craspedacusta sowerbyi;4408321;NA;NA;NA;NA;NA;NA;NA;NA;southern america, asia-temperate, asia-tropical, china;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Crassostrea gigas;Crassostrea gigas;7820753;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, northwestern pacific;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Crassula aquatica;Crassula aquatica;7565449;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;australasia, australia;UK, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1911;1911;GIATAR_2024
+Crocus tommasinianus;Crocus tommasinianus;2747564;NA;NA;NA;NA;NA;NA;NA;NA;europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Cucumis melo;Cucumis melo;2874570;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cucurbita maxima;Cucurbita maxima;2874515;NA;NA;NA;NA;NA;NA;NA;NA;southern america, central america;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Culex pipiens;Culex pipiens;1652991;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cygnus atratus;Cygnus atratus;2498344;NA;NA;NA;NA;NA;NA;NA;NA;australasia, australia, tasmania;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Cygnus cygnus;Cygnus cygnus;2498347;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cygnus olor;Cygnus olor;2498343;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, northern europe, middle asia, mongolia;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Cynodon dactylon;Cynodon dactylon;6109637;NA;NA;NA;NA;NA;NA;NA;NA;europe, southern america, southwestern europe, africa, asia-temperate, asia-tropical, southeastern europe, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cyperus aggregatus;Cyperus aggregatus;2713662;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Cyperus alternifolius;Cyperus alternifolius;2714156;NA;NA;NA;NA;NA;NA;NA;NA;africa, northern africa, western indian ocean, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cyperus esculentus;Cyperus esculentus;2716226;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, africa, asia-temperate, eastern asia, asia-tropical, arabian peninsula, northern europe, southeastern u.s.a., northeastern u.s.a., indian subcontinent, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Cyperus imbricatus;Cyperus imbricatus;2714233;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cyperus odoratus;Cyperus odoratus;2715219;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, africa, asia-temperate, australia, asia-tropical, pacific;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cyperus papyrus;Cyperus papyrus;2716311;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Cyperus rotundus;Cyperus rotundus;2714818;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, africa, asia-temperate, australia, asia-tropical, pacific;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, asia-tropical, middle europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Dactylogyrus anchoratus;Dactylogyrus anchoratus;4412372;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Dactylogyrus vastator;Dactylogyrus vastator;2505275;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Daphnia ambigua;Daphnia ambigua;2234836;NA;NA;NA;NA;NA;NA;NA;NA;france, italy, slovenia;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Daphnia atkinsoni;Daphnia atkinsoni;4418629;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Daphnia cucullata;Daphnia cucullata;2234834;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Dendrocygna autumnalis;Dendrocygna autumnalis;2498393;NA;NA;NA;NA;NA;NA;NA;NA;southern america, central america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Dendrocygna bicolor;Dendrocygna bicolor;2498402;NA;NA;NA;NA;NA;NA;NA;NA;southern america, asia-tropical, central america, indian subcontinent, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Dendrocygna viduata;Dendrocygna viduata;2498396;NA;NA;NA;NA;NA;NA;NA;NA;southern america, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Deroceras sturanyi;Deroceras sturanyi;5781282;NA;NA;NA;NA;NA;NA;NA;NA;europe, southeastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Desdemona ornata;Desdemona ornata;5200151;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, australia, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Digitaria ciliaris;Digitaria ciliaris;5289998;NA;NA;NA;NA;NA;NA;NA;NA;southern america, western asia, africa, asia-temperate, asia-tropical, northern europe, southern africa, caucasus;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Diphyllobothrium latum;Diphyllobothrium latum;10442992;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Diplostomum helveticum;Diplostomum helveticum;5722000;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Diplostomum nordmanni;Diplostomum nordmanni;5741016;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Diplostomum paraspathaceum;Diplostomum paraspathaceum;5722007;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Diplostomum volvens;Diplostomum volvens;5722009;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Diplozoon paradoxum;Diplozoon paradoxum;2503926;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Dugesia tigrina;Dugesia tigrina;5892120;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Echinocystis lobata;Echinocystis lobata;5331404;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, southeastern u.s.a., eastern canada, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, central america, southern south america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Egretta gularis;Egretta gularis;2480898;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, mexico, northern south america, western south america, brazil;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Eisenia andrei;Eisenia andrei;5815559;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Eleocharis bonariensis;Eleocharis bonariensis;2717329;NA;NA;NA;NA;NA;NA;NA;NA;africa, asia-tropical;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Eleocharis flavescens;Eleocharis flavescens;2717421;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Eleusine indica;Eleusine indica;2705953;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, africa, asia-temperate, asia-tropical, northern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Eleutheranthera ruderalis;Eleutheranthera ruderalis;3119915;NA;NA;NA;NA;NA;NA;NA;NA;central america, northern south america, western south america, brazil;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Elodea callitrichoides;Elodea callitrichoides;5329198;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, southern south america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, asia-temperate, asia-tropical, south-central u.s.a.;NA, Lithuania, Turkiye;NA;NA;NA;NA;NA;freshwater-terrestrial;2023, 2024;2023;GIATAR_2024
+Eocyzicus orientalis;Eocyzicus orientalis;4418659;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Equisetum arvense;Equisetum arvense;7924597;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe);NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Equisetum palustre;Equisetum palustre;2687932;NA;NA;NA;NA;NA;NA;NA;NA;southwestern europe, middle europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Eragrostis bahiensis;Eragrostis bahiensis;2705452;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Eragrostis japonica;Eragrostis japonica;2705394;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ergasilus briani;Ergasilus briani;2110467;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ergasilus gibbus;Ergasilus gibbus;2110481;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern africa;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Ergasilus sieboldi;Ergasilus sieboldi;2110464;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china, japan, northwestern pacific, korea;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Erpobdella testacea;Erpobdella testacea;4411080;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Esox lucius;Esox lucius;2346633;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Eudiaptomus gracilis;Eudiaptomus gracilis;5166383;NA;NA;NA;NA;NA;NA;NA;NA;northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Eudiaptomus graciloides;Eudiaptomus graciloides;5719901;NA;NA;NA;NA;NA;NA;NA;NA;northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Fagotia danubialis;Fagotia danubialis;7484032;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ferrissia fragilis;Ferrissia fragilis;9520065;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Ferrissia wautieri;Ferrissia wautieri;9520065;NA;NA;NA;NA;NA;NA;NA;NA;northern africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Festuca rubra;Festuca rubra;2704922;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;NA;NA;NA;NA;NA;NA;NA;australia, asia-tropical, united kingdom, indo-pacific region;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Fimbristylis dichotoma;Fimbristylis dichotoma;2708808;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Fimbristylis ferruginea;Fimbristylis ferruginea;2708137;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Gammarus pulex;Gammarus pulex;2219853;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Gammarus tigrinus;Gammarus tigrinus;2219863;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Garveia franciscana;Garveia franciscana;2266546;NA;NA;NA;NA;NA;NA;NA;NA;indo-pacific region;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Glyceria maxima;Glyceria maxima;2705484;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Gobio gobio;Gobio gobio;4409628;NA;NA;NA;NA;NA;NA;NA;NA;iran, europe, china, albania, france, switzerland, korea, belarus, austria, hungary, slovenia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Grandidierella japonica;Grandidierella japonica;2219149;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Groenlandia densa;Groenlandia densa;4009380;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Gyraulus parvus;Gyraulus parvus;2290996;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Heteranthera limosa;Heteranthera limosa;2766129;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Heteranthera reniformis;Heteranthera reniformis;2766151;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA, Bulgaria;NA;NA;NA;NA;NA;freshwater-terrestrial;2021;2021;GIATAR_2024
+Heteranthera rotundifolia;Heteranthera rotundifolia;2766169;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Heteranthera zosterifolia;Heteranthera zosterifolia;2766146;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Heterocope appendiculata;Heterocope appendiculata;2114332;NA;NA;NA;NA;NA;NA;NA;NA;northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Hippuris vulgaris;Hippuris vulgaris;5372503;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Hirudo medicinalis;Hirudo medicinalis;2308887;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Holcus lanatus;Holcus lanatus;2706164;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Hottonia palustris;Hottonia palustris;4006551;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Hucho hucho;Hucho hucho;2351413;NA;NA;NA;NA;NA;NA;NA;NA;europe, switzerland, italy, austria, hungary;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, asia-temperate, asia-tropical, southern africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Hydrocharis morsus-ranae;Hydrocharis morsus-ranae;5329266;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Hydrocotyle bonariensis;Hydrocotyle bonariensis;3034611;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-tropical, west tropical africa, west-central tropical africa, northeast tropical africa;NA, France;NA;NA;NA;NA;NA;freshwater-terrestrial;2013;2013;GIATAR_2024
+Hydrocotyle verticillata;Hydrocotyle verticillata;3034602;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, china, siberia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ictalurus catus;Ictalurus catus;2340972;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ictalurus nebulosus;Ictalurus nebulosus;2340989;NA;NA;NA;NA;NA;NA;NA;NA;northern america, eastern canada, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern u.s.a., southeastern u.s.a., northeastern u.s.a., south-central u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ictiobus bubalus;Ictiobus bubalus;2359075;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ictiobus cyprinellus;Ictiobus cyprinellus;2359081;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ictiobus niger;Ictiobus niger;2359079;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ipomoea aquatica;Ipomoea aquatica;2928525;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ipomoea triloba;Ipomoea triloba;2928547;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Iris pseudacorus;Iris pseudacorus;5298231;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Juncus articulatus;Juncus articulatus;2701261;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Juncus bufonius;Juncus bufonius;6413649;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Juncus tenuis;Juncus tenuis;2702084;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, australasia, eastern asia, southern africa, eastern canada, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, australasia, southern africa, western indian ocean;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lamium amplexicaule;Lamium amplexicaule;2926679;NA;NA;NA;NA;NA;NA;NA;NA;europe, western asia, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Lateolabrax japonicus;Lateolabrax japonicus;2392025;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, pacific;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Lemna aequinoctialis;Lemna aequinoctialis;2867616;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, southwestern europe, africa, australasia, asia-temperate, asia-tropical, middle europe, pacific;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lemna minor;Lemna minor;2867589;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lemna minuscula;Lemna minuscola;2867614;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lemna perpusilla;Lemna perpusilla;2867627;NA;NA;NA;NA;NA;NA;NA;NA;northern america;France, Hawaii, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lemna turionifera;Lemna turionifera;2867631;NA;NA;NA;NA;NA;NA;NA;NA;northern america, western asia, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., southwestern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Leptodora kindti;Leptodora kindtii;5179972;NA;NA;NA;NA;NA;NA;NA;NA;arctic ocean, holarctic zone;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Leucaspius delineatus;Leucaspius delineatus;2362881;NA;NA;NA;NA;NA;NA;NA;NA;iran, europe, southeastern europe, northern europe, eastern europe, france, switzerland, belarus, austria, hungary, slovenia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Leuciscus cephalus;Leuciscus cephalus;2365685;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Leuciscus idus;Leuciscus idus;4409643;NA;NA;NA;NA;NA;NA;NA;NA;europe, middle europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Leuciscus leuciscus;Leuciscus leuciscus;4409641;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ligophorus kaohsianghsieni;Ligophorus kaohsianghsieni;4343694;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Ligula intestinalis;Ligula intestinalis;2505904;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Lilaea scilloides;Lilaea scilloides;8010297;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lindernia dubia;Lindernia dubia;3171888;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, southeastern u.s.a., eastern canada, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lithoglyphus naticoides;Lithoglyphus naticoides;5777912;NA;NA;NA;NA;NA;NA;NA;NA;europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Littorella uniflora;Littorella uniflora;5421111;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Liza haematocheilus;Liza haematocheilus;9377860;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, china, japan, korea, taiwan;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Lophopus crystallinus;Lophopus crystallinus;1003642;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ludwigia grandiflora;Ludwigia grandiflora;5421039;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Luronium natans;Luronium natans;2864775;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate, northern africa, united kingdom;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern europe, western asia, northwestern u.s.a., asia-temperate, southeastern europe, northern africa, middle asia, southwestern u.s.a., western canada, northeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Lysichiton camtschatcensis;Lysichiton camtschatcensis;2869301;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern europe, asia-temperate, eastern asia, asia-tropical, southeastern europe, eastern europe;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;NA;NA;NA;NA;NA;NA;NA;NA;indo-pacific region;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Marenzelleria neglecta;Marenzelleria neglecta;2321010;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Marstoniopsis scholtzi;Marstoniopsis scholtzi;4560882;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Melanoides tuberculata;Melanoides tuberculatus;4362965;NA;NA;NA;NA;NA;NA;NA;NA;africa, china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Menetus dilatatus;Menetus dilatatus;5189713;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Micropterus dolomieu;Micropterus dolomieu;5211250;NA;NA;NA;NA;NA;NA;NA;NA;eastern canada, north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;NA;northern america, mexico, southwestern u.s.a., southeastern u.s.a., eastern canada, northeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Mimosa pudica;Mimosa pudica;2969284;NA;NA;NA;NA;NA;NA;NA;NA;southern america, mexico;Bangladesh, Comoros, Ghana, Hong Kong, Madagascar, Malaysia, New Zealand, Niger, Queensland, Samoa, South Africa, Sri Lanka, Taiwan, Thailand, Tonga, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1645, 1839, 1840, 1841, 1857, 1912, 1919, 1923, 1924, 1933, 1936, 1960, 1997;1645;GIATAR_2024
+Misgurnus fossilis;Misgurnus fossilis;2367936;NA;NA;NA;NA;NA;NA;NA;NA;europe, middle europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Misgurnus mizolepis;Misgurnus mizolepis;2367907;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china, korea;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Monobothrium wageneri;Monobothrium wageneri;7825598;NA;NA;NA;NA;NA;NA;NA;NA;europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Monochoria korsakowii;Monochoria korsakowii;11070196;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Morone saxatilis;Morone saxatilis;2394612;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Murdannia keisak;Murdannia keisak;2764809;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Musculium transversum;Musculum transversum;2286719;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Mya arenaria;Mya arenaria;7791733;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Mylopharyngodon piceus;Mylopharyngodon piceus;2362110;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, china;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;southern america, colombia, brazil, southern south america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Mytilopsis leucophaeta;Mytilopsis leucophaeta;2287076;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Najas flexilis;Najas flexilis;5329315;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Najas gracillima;Najas gracillima;5329454;NA;NA;NA;NA;NA;NA;NA;NA;northern america, australasia, eastern asia, china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Najas graminea;Najas graminea;5329404;NA;NA;NA;NA;NA;NA;NA;NA;africa, australasia, asia-temperate, australia, asia-tropical, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Najas guadalupensis;Najas guadalupensis;5329293;NA;NA;NA;NA;NA;NA;NA;NA;southern america, central america, mexico;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Najas marina;Najas marina;5329324;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, africa, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Najas orientalis;Najas orientalis;5329463;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia, china, japan, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Nelumbo nucifera;Nelumbo nucifera;2882449;NA;NA;NA;NA;NA;NA;NA;NA;australasia, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Neoergasilus japonicus;Neoergasilus japonicus;2110451;NA;NA;NA;NA;NA;NA;NA;NA;europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Neogobius fluviatilis;Neogobius fluviatilis;2379105;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe), caucasus;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Neogobius gymnotrachelus;Neogobius gymnotrachelus;5788062;NA;NA;NA;NA;NA;NA;NA;NA;turkey (in europe);NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Neogobius kessleri;Neogobius kessleri;4285968;NA;NA;NA;NA;NA;NA;NA;NA;iran;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Netta rufina;Netta rufina;2498180;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Nuphar advena;Nuphar advena;6434985;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Nuphar pumila;Nuphar pumila;6435002;NA;NA;NA;NA;NA;NA;NA;NA;europe, southwestern europe, asia-temperate, united kingdom;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Nycticorax nycticorax;Nycticorax nycticorax;2480863;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, southwestern europe, western asia, africa, asia-temperate, eastern asia, asia-tropical, central america, northern africa, middle asia, southern africa, southwestern u.s.a., southeastern u.s.a., south-central u.s.a., indian subcontinent, malesia, western indian ocean;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Nymphaea alba;Nymphaea alba;2882437;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Nymphaea lotus;Nymphaea lotus;2882429;NA;NA;NA;NA;NA;NA;NA;NA;africa, asia-temperate, eastern asia;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Nymphaea mexicana;Nymphaea mexicana;2882420;NA;NA;NA;NA;NA;NA;NA;NA;northern america, mexico;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Nymphaea rubra;Nymphaea rubra;7365664;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Nymphaea marliacea;Nymphaea x;7802465;NA;NA;NA;NA;NA;NA;NA;NA;southeastern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, united kingdom;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Oithona plumifera;Oithona plumifera;5166646;NA;NA;NA;NA;NA;NA;NA;NA;indo-pacific region;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Oncorhynchus clarkii;Oncorhynchus clarkii;5711980;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., southwestern u.s.a., western canada, western south america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Oncorhynchus gorbuscha;Oncorhynchus gorbuscha;5204037;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., asia-tropical, pacific, japan, southwestern u.s.a., russian far east, western canada;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Oncorhynchus keta;Oncorhynchus keta;5204014;NA;NA;NA;NA;NA;NA;NA;NA;northwestern u.s.a., japan, korea;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., japan, southwestern u.s.a., russian far east, western canada;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Onoclea sensibilis;Onoclea sensibilis;2650903;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-temperate, eastern asia, china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Orchestia cavimana;Orchestia cavimana;7563173;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Orconectes limosus;Orconectes limosus;8909595;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Oreochromis aureus;Oreochromis aureus;2372367;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;NA;NA;NA;NA;NA;NA;africa, south tropical africa, swaziland;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Orontium aquaticum;Orontium aquaticum;5330733;NA;NA;NA;NA;NA;NA;NA;NA;southwestern europe, western asia, southeastern europe, eastern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Oryza sativa;Oryza sativa;2703459;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate, eastern asia, asia-tropical, arabian peninsula, china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Osmunda regalis;Osmunda regalis;8049341;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Ottelia alismoides;Ottelia alismoides;5329515;NA;NA;NA;NA;NA;NA;NA;NA;australia, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Oxyura jamaicensis;Oxyura jamaicensis;2498305;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Pacifastacus leniusculus;Pacifastacus leniusculus;2226990;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., western canada;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Palaemon macrodactylus;Palaemon macrodactylus;2224970;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china, japan, korea, china north-central;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Paraergasilus longidigitus;Paraergasilus longidigitus;2110459;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Parapoynx polydectalis;Parapoynx polydectalis;9837762;NA;NA;NA;NA;NA;NA;NA;NA;australasia, indo-china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Parkinsonia aculeata;Parkinsonia aculeata;5357217;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, central america, northern south america, western south america, brazil;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Paspalum distichum;Paspalum distichum;2705622;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, mexico, southeastern u.s.a., caribbean;France, Java, Portugal, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1802, 1887;1802;GIATAR_2024
+Paspalum vaginatum;Paspalum vaginatum;8100050;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, africa, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Pectinatella magnifica;Pectinatella magnifica;1003567;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Pelecanus crispus;Pelecanus crispus;2480353;NA;NA;NA;NA;NA;NA;NA;NA;europe, southeastern europe, middle asia, eastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Pelecanus rufescens;Pelecanus rufescens;2480352;NA;NA;NA;NA;NA;NA;NA;NA;africa, asia-temperate, arabian peninsula, southern africa, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Pellucidhaptor pricei;Pellucidhaptor pricei;4412419;NA;NA;NA;NA;NA;NA;NA;NA;europe, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Perca fluviatilis;Perca fluviatilis;8140485;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe), europe, albania, france, switzerland, mongolia, austria, hungary, slovenia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Perccottus glenii;Perccottus glenii;2390064;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Phalacrocorax carbo;Phalacrocorax carbo;2481890;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, western asia, africa, australasia, asia-temperate, eastern asia, australia, asia-tropical, southeastern europe, northern europe, middle asia, china, southern africa, indian subcontinent, indo-china, west tropical africa, west-central tropical africa, east tropical africa, south tropical africa, mongolia;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Philometroides sanguineus;Philometroides sanguinea;4556939;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, japan;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Phoenicopterus chilensis;Phoenicopterus chilensis;2481110;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Phoxinus phoxinus;Phoxinus phoxinus;4409653;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Physella gyrina;Physella gyrina;5189789;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Physella heterostropha;Physella heterostropha;5189806;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Pimephales promelas;Pimephales promelas;2367742;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern u.s.a., southeastern u.s.a., western canada, eastern canada, northeastern u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Pinellia ternata;Pinellia ternata;8678824;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, eastern asia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-temperate, asia-tropical;Florida, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Planaria torva;Planaria torva;5233371;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Planorbarius corneus;Planorbarius corneus;2290946;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Planorbella duryi;Planorbella duryi;5189745;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Platalea alba;Platalea alba;2480800;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Plecoglossus altivelis;Plecoglossus altivelis;4283980;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, pacific;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;NA;NA;NA;NA;NA;NA;southern america, northern south america, brazil, vietnam, trinidad-tobago;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, southwestern europe, africa, asia-temperate, asia-tropical, southeastern europe, northern europe;Arizona, California, New Zealand, South Australia, NA;NA;NA;NA;NA;NA;terrestrial-freshwater;1848, 1851, 1877, 1891;1848;GIATAR_2024
+Pomphorhynchus laevis;Pomphorhynchus laevis;2500685;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Pontederia cordata;Pontederia cordata;2766030;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Pontederia rotundifolia;Pontederia rotundifolia;2766055;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Porcellio laevis;Porcellio laevis;6284535;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Portulaca oleracea;Portulaca oleracea;3084719;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, southwestern europe, western asia, africa, asia-temperate, asia-tropical, southeastern europe, northern europe, northern africa, indian subcontinent, malesia;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Posthodiplostomum cuticola;Posthodiplostomum cuticola;2503625;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Potamogeton epihydrus;Potamogeton epihydrus;5301148;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;NA;australia, new zealand;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Potamopyrgus jenkinsi;Potamopyrgus jenkinsii;5192470;NA;NA;NA;NA;NA;NA;NA;NA;australia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southeastern u.s.a., south-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Proteocephalus osculatus;Proteocephalus osculatus;7012391;NA;NA;NA;NA;NA;NA;NA;NA;europe, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Pseudodactylogyrus anguillae;Pseudodactylogyrus anguillae;4343706;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Pseudodactylogyrus bini;Pseudodactylogyrus bini;4343705;NA;NA;NA;NA;NA;NA;NA;NA;eastern asia;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Pseudorasbora parva;Pseudorasbora parva;2362868;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, eastern asia, asia-tropical, china, japan, korea;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;NA;NA;western asia, africa, asia-temperate, asia-tropical, indian subcontinent, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa;Belgium, Germany, Israel, Mauritius, Turkey, UK, USA, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1868, 1997;1868;GIATAR_2024
+Pungitius pungitius;Pungitius pungitius;5739510;NA;NA;NA;NA;NA;NA;NA;NA;turkey (in europe), europe, china, japan, eastern canada, south-central u.s.a., france, korea, belarus;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate, asia-tropical, china, indian subcontinent, india, indo-china, china southeast, china south-central;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Rana temporaria;Rana temporaria;2426805;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Rhithropanopeus harrisii;Rhithropanopeus harrisii;2227663;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Rhodeus amarus;Rhodeus amarus;2360842;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe), france, hungary;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Ricinus communis;Ricinus communis;5380041;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-temperate, asia-tropical, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, south tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Rivulogammarus kischineffensis;Rivulogammarus kischineffensis;4416988;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Rorippa nasturtium-aquaticum;Rorippa nasturtium-aquaticum;7572471;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Rotala densiflora;Rotala densiflora;7286283;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical, east tropical africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Rotala ramosior;Rotala ramosior;7727923;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA, Bulgaria;NA;NA;NA;NA;NA;freshwater-terrestrial;2021;2021;GIATAR_2024
+Rutilus rutilus;Rutilus rutilus;2359706;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sagittaria graminea;Sagittaria graminea;5329038;NA;NA;NA;NA;NA;NA;NA;NA;caucasus;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Sagittaria lancifolia;Sagittaria lancifolia;5328895;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sagittaria latifolia;Sagittaria latifolia;5328909;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, northwestern u.s.a., asia-temperate, southeastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Sagittaria platyphylla;Sagittaria platyphylla;5329007;NA;NA;NA;NA;NA;NA;NA;NA;northern america, central america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sagittaria rigida;Sagittaria rigida;5329027;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-temperate, asia-tropical, eastern canada, northeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sagittaria sagittifolia;Sagittaria sagittifolia;5328882;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe);NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sagittaria subulata;Sagittaria subulata;5329014;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-temperate, asia-tropical, colombia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sagittaria trifolia;Sagittaria trifolia;5328972;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Salmo salar;Salmo salar;7595433;NA;NA;NA;NA;NA;NA;NA;NA;northern america, eastern canada, south-central u.s.a., france, italy;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Salvelinus alpinus;Salvelinus alpinus;4284021;NA;NA;NA;NA;NA;NA;NA;NA;eastern canada, south-central u.s.a., france, switzerland, italy;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., eastern canada, south-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Salvelinus malma;Salvelinus malma;4284020;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., western canada;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Salvelinus namaycush;Salvelinus namaycush;2351327;NA;NA;NA;NA;NA;NA;NA;NA;northern america, western canada, eastern canada, italy;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Salvinia auriculata;Salvinia auriculata;5274861;NA;NA;NA;NA;NA;NA;NA;NA;southern america, southwestern europe;Bangladesh, Taiwan, NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Salvinia natans;Salvinia natans;5274858;NA;NA;NA;NA;NA;NA;NA;NA;europe, southwestern europe, asia-temperate, eastern asia, asia-tropical, middle europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Salvinia molesta;Salvinia x;5274863;NA;NA;NA;NA;NA;NA;NA;NA;southern america, southwestern europe, western asia;Alabama, Arizona, California, Georgia, Hawaii, Kenya, Louisiana, Mississippi, North Carolina, Senegal, South Carolina, Sri Lanka, Texas, Virginia, Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;1939, 1984, 1995, 1998, 1999, 2000, 2004, 2017;1939;GIATAR_2024
+Sander lucioperca;Sander lucioperca;2382155;NA;NA;NA;NA;NA;NA;NA;NA;iran, europe, middle europe, eastern europe, austria, hungary;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sanguinicola inermis;Sanguinicola inermis;4414288;NA;NA;NA;NA;NA;NA;NA;NA;europe, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Saururus cernuus;Saururus cernuus;5384932;NA;NA;NA;NA;NA;NA;NA;NA;northern america, asia-temperate, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Scirpus cyperinus;Scirpus cyperinus;2720171;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Senecio inaequidens;Senecio inaequidens;3109086;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, africa, australasia, asia-temperate, southern africa, northeast tropical africa, east tropical africa;NA, Bulgaria;NA;NA;NA;NA;NA;freshwater-terrestrial;2013;2013;GIATAR_2024
+Senna obtusifolia;Senna obtusifolia;2957408;NA;NA;NA;NA;NA;NA;NA;NA;northern america, africa, asia-tropical, colombia;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Senna occidentalis;Senna occidentalis;2957966;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, africa, asia-tropical;Angola, Mozambique, Madagascar, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1853, 1950;1853;GIATAR_2024
+Sesbania punicea;Sesbania punicea;2970728;NA;NA;NA;NA;NA;NA;NA;NA;southern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Setaria parviflora;Setaria parviflora;5289679;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america, australasia, asia-tropical, arabian peninsula;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Sinanodonta woodiana;Sinanodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;NA;NA;asia-tropical;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Spartina alterniflora;Spartina alterniflora;9394776;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;europe, middle europe, united kingdom, france;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Spartina densiflora;Spartina densiflora;9258547;NA;NA;NA;NA;NA;NA;NA;NA;southern america, eastern asia;NA;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;GIATAR_2024
+Spartina patens;Spartina patens;9478836;NA;NA;NA;NA;NA;NA;NA;NA;northern america, africa, asia-tropical;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Spartina pectinata;Spartina pectinata;9592414;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southern america;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Spartina townsendii;Spartina x;9393876;NA;NA;NA;NA;NA;NA;NA;NA;europe, united kingdom;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Spartium junceum;Spartium junceum;5355395;NA;NA;NA;NA;NA;NA;NA;NA;europe, southwestern europe, africa, asia-temperate, southeastern europe;USA, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1848;1848;GIATAR_2024
+Sphaerium corneum;Sphaerium corneum;2286709;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Sphaerium rivicola;Sphaerium rivicola;5855596;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Spirodela polyrhiza;Spirodela polyrhiza;4097481;NA;NA;NA;NA;NA;NA;NA;NA;western asia, middle europe, southeastern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Spirodela punctata;Spirodela punctata;2871376;NA;NA;NA;NA;NA;NA;NA;NA;southwestern europe, western asia;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Stratiotes aloides;Stratiotes aloides;5329192;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, siberia, united kingdom;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Synidotea laevidorsalis;Synidotea laevidorsalis;2204780;NA;NA;NA;NA;NA;NA;NA;NA;china;NA;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;GIATAR_2024
+Syntrichia amplexa;Syntrichia amplexa;5711265;NA;NA;NA;NA;NA;NA;NA;NA;southwestern europe, western asia, northwestern u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Synurella ambulans;Synurella ambulans;4416920;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Tadorna ferruginea;Tadorna ferruginea;2498015;NA;NA;NA;NA;NA;NA;NA;NA;europe, western asia, africa, asia-temperate, northern africa, eastern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Tamarix ramosissima;Tamarix ramosissima;2874700;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Taxodium distichum;Taxodium distichum;2684191;NA;NA;NA;NA;NA;NA;NA;NA;northern america, southwestern europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Tetracotyle percaefluviatilis;Tetracotyle percafluviatilis;4345513;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Theodoxus fluviatilis;Theodoxus fluviatilis;2291444;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Threskiornis aethiopicus;Threskiornis aethiopicus;2480764;NA;NA;NA;NA;NA;NA;NA;NA;western asia, africa, asia-temperate, asia-tropical, arabian peninsula, northern africa, indian subcontinent, western indian ocean, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, papuasia;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Tilapia zillei;Tilapia zillii;2370703;NA;NA;NA;NA;NA;NA;NA;NA;africa;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Tinca tinca;Tinca tinca;2362524;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe), europe, china, france, switzerland, belarus, austria, hungary, slovenia;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Tracheliastes maculatus;Tracheliastes maculatus;4329506;NA;NA;NA;NA;NA;NA;NA;NA;europe, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Tracheliastes polycolpus;Tracheliastes polycolpus;4329507;NA;NA;NA;NA;NA;NA;NA;NA;europe, russian far east;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Trapa natans;Trapa natans;3188757;NA;NA;NA;NA;NA;NA;NA;NA;europe, africa, asia-temperate;Connecticut, Massachusetts, New York, Vermont, NA;NA;NA;NA;NA;NA;freshwater-terrestrial;1879, 1884, 1999;1879;GIATAR_2024
+Tribolodon brandtii;Tribolodon brandtii;5205578;NA;NA;NA;NA;NA;NA;NA;NA;pacific;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Trichinella spiralis;Trichinella spiralis;12176003;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Triturus vulgaris;Triturus vulgaris;5218405;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Tylodelphys clavata;Tylodelphys clavata;2503645;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Tylodelphys podicipina;Tylodelphys podicipina;2503644;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;GIATAR_2024
+Typha laxmannii;Typha laxmannii;5289503;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate, northern africa;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Typha minima;Typha minima;5289492;NA;NA;NA;NA;NA;NA;NA;NA;europe, asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Umbra krameri;Umbra krameri;5203115;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Urnatella gracilis;Urnatella gracilis;2284723;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Urocleidus principalis;Urocleidus principalis;4412444;NA;NA;NA;NA;NA;NA;NA;NA;northern america, northwestern u.s.a., southwestern u.s.a., southeastern u.s.a., northeastern u.s.a., south-central u.s.a., north-central u.s.a.;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Urosalpinx cinerea;Urosalpinx cinerea;2304415;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Vallisneria spiralis;Vallisneria spiralis;2865526;NA;NA;NA;NA;NA;NA;NA;NA;europe, northern america, southern america, southwestern europe, western asia, africa, asia-temperate, asia-tropical, southeastern europe, northern europe, northern south america, brazil, west tropical africa, west-central tropical africa, northeast tropical africa, east tropical africa, caribbean;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Victorella pavida;Victorella pavida;4985433;NA;NA;NA;NA;NA;NA;NA;NA;indo-pacific region;NA;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;GIATAR_2024
+Vimba vimba;Vimba vimba;2360504;NA;NA;NA;NA;NA;NA;NA;NA;iran, turkey (in europe), belarus, austria, hungary;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Viviparus viviparus;Viviparus viviparus;5725685;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Wolffia arrhiza;Wolffia arrhiza;5330092;NA;NA;NA;NA;NA;NA;NA;NA;southern america, africa, asia-temperate, asia-tropical, caucasus;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Xiphinema coxi;Xiphinema coxi;4554479;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Xiphinema pachtaicum;Xiphinema pachtaicum;4554504;NA;NA;NA;NA;NA;NA;NA;NA;europe;NA;NA;NA;NA;NA;NA;freshwater;NA;NA;GIATAR_2024
+Zantedeschia aethiopica;Zantedeschia aethiopica;2868827;NA;NA;NA;NA;NA;NA;NA;NA;northern america, africa, southern africa, egypt;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Zizania aquatica;Zizania aquatica;2703228;NA;NA;NA;NA;NA;NA;NA;NA;northern america;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024
+Zizania latifolia;Zizania latifolia;10919373;NA;NA;NA;NA;NA;NA;NA;NA;asia-temperate;NA;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;GIATAR_2024

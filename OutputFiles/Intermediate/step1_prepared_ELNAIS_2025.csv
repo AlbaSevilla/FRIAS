@@ -1,0 +1,14 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Mya arenaria;Mya arenaria;7791733;NA;NA;NA;NA;NA;ts, tc;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1984;1984;ELNAIS_2025
+Petricolaria pholadiformis;Petricolaria pholadiformis;2287615;NA;NA;NA;NA;NA;ts;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1985;1985;ELNAIS_2025
+Desdemona ornata;Desdemona ornata;5200151;NA;NA;NA;NA;NA;ts;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1986;1986;ELNAIS_2025
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;NA;NA;NA;NA;ts-hulls;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1959;1959;ELNAIS_2025
+Pseudopolydora paucibranchiata;Pseudopolydora paucibranchiata;2320993;NA;NA;NA;NA;NA;ts;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2005;2005;ELNAIS_2025
+Oithona davisae;Oithona davisae;5166638;NA;NA;NA;NA;NA;una, ts;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2018;2018;ELNAIS_2025
+Callinectes sapidus;Callinectes sapidus;2225646;NA;NA;NA;NA;NA;ts;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1947;1947;ELNAIS_2025
+Penaeus aztecus;Penaeus aztecus;2223840;NA;NA;NA;NA;NA;una;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2012;2012;ELNAIS_2025
+Sphaeroma walkeri;Sphaeroma walkeri;5176589;NA;NA;NA;NA;NA;ts;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2015, 2017;2015;ELNAIS_2025
+Lutjanus argentimaculatus;Lutjanus argentimaculatus;2385069;NA;NA;NA;NA;NA;una;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2019;2019;ELNAIS_2025
+Oncorhynchus kisutch;Oncorhynchus kisutch;5204034;NA;NA;NA;NA;NA;NA;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2021;2021;ELNAIS_2025
+Planiliza haematocheila;Planiliza haematocheila;9377860;NA;NA;NA;NA;NA;una;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;1995;1995;ELNAIS_2025
+Terapon theraps;Terapon theraps;2374535;NA;NA;NA;NA;NA;un;NA;NA;NA;Greece;NA;NA;NA;NA;NA;freshwater-marine;2008;2008;ELNAIS_2025

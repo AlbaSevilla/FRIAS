@@ -1,0 +1,339 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Agapanthus praecox;Agapanthus praecox;2854755;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Carpobrotus edulis;Carpobrotus edulis;3084842;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Drosanthemum floribundum;Drosanthemum floribundum;3084872;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Muehlenbeckia complexa;Muehlenbeckia complexa;2888859;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Carpobrotus edulis;Carpobrotus edulis;3084842;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cotoneaster integrifolius;Cotoneaster integrifolius;3026105;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Disphyma crassifolium;Disphyma crassifolium;3084850;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Ludwigia hexapetala;Ludwigia hexapetala;5421040;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southwest England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Buddleja davidii;Buddleja davidii;3173338;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cortaderia selloana;Cortaderia selloana;2704523;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Petasites pyrenaicus;Petasites pyrenaicus;3088282;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cornus sericea;Cornus sericea;3082244;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Ludwigia hexapetala;Ludwigia hexapetala;5421040;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Centranthus ruber;Centranthus ruber;2888740;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Petasites pyrenaicus;Petasites pyrenaicus;3088282;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Smyrnium olusatrum;Smyrnium olusatrum;3034782;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Cyperus eragrostis;Cyperus eragrostis;2715482;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Centranthus ruber;Centranthus ruber;2888740;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Petasites pyrenaicus;Petasites pyrenaicus;3088282;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Alnus cordata;Alnus cordata;2876607;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Petasites pyrenaicus;Petasites pyrenaicus;3088282;NA;NA;NA;NA;NA;NA;NA;NA;NA;Southeast England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Rosa rugosa;Rosa rugosa;3003979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Stratiotes aloides;Stratiotes aloides;5329192;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Carpobrotus edulis;Carpobrotus edulis;3084842;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;2;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;2;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cotoneaster integrifolius;Cotoneaster integrifolius;3026105;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Rosa rugosa;Rosa rugosa;3003979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Wales;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;5;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Bidens frondosa;Bidens frondosa;5392174;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens capensis;Impatiens capensis;2891774;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Midlands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Rosa rugosa;Rosa rugosa;3003979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Allium paradoxum;Allium paradoxum;2857017;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Buddleja davidii;Buddleja davidii;3173338;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Symphytum tuberosum;Symphytum tuberosum;2926065;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Acaena novae-zelandiae;Acaena novae-zelandiae;5370755;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Allium paradoxum;Allium paradoxum;2857017;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Pinus sylvestris;Pinus sylvestris;5285637;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Rosa rugosa;Rosa rugosa;3003979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Sarracenia purpurea;Sarracenia purpurea;5421389;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Northern England;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Erythranthe;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;5;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Symphytum uplandicum;Symphytum x;2926068;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tolmiea menziesii;Tolmiea menziesii;5371605;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Erythranthe;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria sachalinensis;Reynoutria sachalinensis;2889088;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Erythranthe;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Symphytum uplandicum;Symphytum x;2926068;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tolmiea menziesii;Tolmiea menziesii;5371605;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Centranthus ruber;Centranthus ruber;2888740;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Gunnera tinctoria;Gunnera tinctoria;2984306;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Allium paradoxum;Allium paradoxum;2857017;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+NA;Lupinus x;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tolmiea menziesii;Tolmiea menziesii;5371605;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Erythranthe;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Ranunculus;Ranunculus subg;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Allium paradoxum;Allium paradoxum;2857017;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Petasites albus;Petasites albus;7749287;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish lowlands;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Tolmiea menziesii;Tolmiea menziesii;5371605;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cotoneaster integrifolius;Cotoneaster integrifolius;3026105;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Erythranthe;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;2;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cortaderia richardii;Cortaderia richardii;6067827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Cotoneaster integrifolius;Cotoneaster integrifolius;3026105;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Gaultheria mucronata;Gaultheria mucronata;7418599;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Gunnera tinctoria;Gunnera tinctoria;2984306;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;4;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Typha latifolia;Typha latifolia;5289423;NA;NA;NA;NA;NA;NA;NA;NA;NA;Scottish highlands and islands;NA;NA;2;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Pinus contorta;Pinus contorta;5285750;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Juncus planifolius;Juncus planifolius;2701447;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Gunnera tinctoria;Gunnera tinctoria;2984306;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Gunnera tinctoria;Gunnera tinctoria;2984306;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;fen- marsh- swamp;NA;NA;dehnen_schmutz_et_al_2022
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Pinus contorta;Pinus contorta;5285750;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Pinus contorta;Pinus contorta;5285750;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Allium paradoxum;Allium paradoxum;2857017;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tellima grandiflora;Tellima grandiflora;3032698;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Cornus sericea;Cornus sericea;3082244;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Rosa rugosa;Rosa rugosa;3003979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Cyperus eragrostis;Cyperus eragrostis;2715482;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Cotoneaster integrifolius;Cotoneaster integrifolius;3026105;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Picea sitchensis;Picea sitchensis;5284827;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Rosa rugosa;Rosa rugosa;3003979;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Tracheophyta;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;2;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Heracleum mantegazzianum;Heracleum mantegazzianum;3034825;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Impatiens glandulifera;Impatiens glandulifera;2891770;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;5;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;standing open waters/canals;NA;NA;dehnen_schmutz_et_al_2022
+Reynoutria japonica;Reynoutria japonica;2889173;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;rivers and streams;NA;NA;dehnen_schmutz_et_al_2022
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;4;NA;NA;littoral habitat;NA;NA;dehnen_schmutz_et_al_2022
+Rhododendron ponticum;Rhododendron ponticum;7327990;NA;NA;NA;NA;NA;NA;NA;NA;NA;Ireland;NA;NA;3;NA;NA;bogs;NA;NA;dehnen_schmutz_et_al_2022

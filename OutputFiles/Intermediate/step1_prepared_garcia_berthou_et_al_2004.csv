@@ -1,0 +1,36 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Aphanomyces astaci;Aphanomyces astaci;3202936;NA;NA;NA;NA;NA;NA;NA;NA;maria josep puyol colome;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;NA;s. ivonne paico vera;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;NA;matteo belpinati;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;ivan bustamante, joan font &amp,amp, lluis vilar;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;NA;NA;eduard adrobau;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Artemia franciscana;Artemia franciscana;5180090;NA;NA;NA;NA;NA;NA;NA;NA;francisco amat domenech;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Cherax destructor;Cherax destructor;4417558;NA;NA;NA;NA;NA;NA;NA;NA;maria josep puyol colome;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;NA;marta diaz munoz;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Lernaea cyprinacea;Lernaea cyprinacea;2117035;NA;NA;NA;NA;NA;NA;NA;NA;sandra soto bayo;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Orconectes limosus;Orconectes limosus;8909595;NA;NA;NA;NA;NA;NA;NA;NA;adra felipe risueno;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Pacifastacus leniusculus;Pacifastacus leniusculus;2226990;NA;NA;NA;NA;NA;NA;NA;NA;fernando alonso gutierrez;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;NA;NA;NA;elisenda montserrat freixa y dani boix masafret;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;garcia_berthou_et_al_2004
+Anguillicoloides crassus;Anguillicoloides crassus;4346612;NA;NA;NA;NA;NA;NA;NA;NA;dolors ferrer maza;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Craspedacusta sowerbii;Craspedacusta sowerbii;4408321;NA;NA;NA;NA;NA;NA;NA;NA;joan canals illa;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;NA;enrique navarro rodriguez y dani boix masafret;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;NA;NA;NA;NA;NA;NA;NA;stephani gascon garcia y dani boix masafret;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Girardia tigrina;Girardia tigrina;5892120;NA;NA;NA;NA;NA;NA;NA;NA;claudia m. rodriguez hidalgo;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Pomacea insularum;Pomacea insularum;7532642;NA;NA;NA;NA;NA;NA;NA;NA;ariadna gabarda mallorqui;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;NA;miriam pascual andueza;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Alburnus alburnus;Alburnus alburnus;2362925;NA;NA;NA;NA;NA;NA;NA;NA;lluis benejam;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;NA;aida m. cuni;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;NA;joaquim carol bruguera;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Esox lucius;Esox lucius;2346633;NA;NA;NA;NA;NA;NA;NA;NA;carles alcaraz;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Fundulus heteroclitus;Fundulus heteroclitus;5712056;NA;NA;NA;NA;NA;NA;NA;NA;irene sanchez laureano;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;garcia_berthou_et_al_2004
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;NA;NA;NA;carles alcaraz;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;NA;emili garcia-berthou;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;NA;quim pou i rovira;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;NA;NA;xavier busquets, ferran martin, giacomo pizzinato;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Discoglossus pictus;Discoglossus pictus;2426617;NA;NA;NA;NA;NA;NA;NA;NA;dani boix masafret y jordi compte ciurana;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;NA;NA;andreu cufi garrido;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Oxyura jamaicensis;Oxyura jamaicensis;2498305;NA;NA;NA;NA;NA;NA;NA;NA;maria bertran y mariona picart (estudiantes de biologia, facultad de ciencias, univ. de girona) y grupo de biologia animal de la udg;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;NA;NA;marta diaz munoz;Spain, Portugal;NA;NA;NA;NA;NA;freshwater;NA;NA;garcia_berthou_et_al_2004
+Mustela vison;Mustela vison;5218823;NA;NA;NA;NA;NA;NA;NA;NA;judit roca y david ribas;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;NA;NA;mireia codina diago y vanessa rubio mendoza (estudiantes de biologia de la univ. de girona), y patricia  zunini cespedes;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;NA;NA;NA;NA;NA;NA;NA;joan canals illa;Spain, Portugal;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;garcia_berthou_et_al_2004

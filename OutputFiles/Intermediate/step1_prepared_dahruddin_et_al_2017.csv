@@ -1,0 +1,15 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Amphilophus citrinellus;Amphilophus citrinellus;2370102;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Andinoacara rivulatus;Andinoacara rivulatus;7570042;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Archocentrus nigrofasciatus;Archocentrus nigrofasciatus;2370027;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Clarias gariepinus;Clarias gariepinus;5202793;NA;NA;Clariidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Colossoma macropomum;Colossoma macropomum;2353152;NA;NA;Serrasalmidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;dahruddin_et_al_2017
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;Cyprinidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;Poeciliidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;dahruddin_et_al_2017
+Liposarcus pardalis;Liposarcus pardalis;2339971;NA;NA;Loricariidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Pangasianodon hypophthalmus;Pangasianodon hypophthalmus;2340714;NA;NA;Pangasiidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;dahruddin_et_al_2017
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Paraneetroplus fenestrata;Paraneetroplus fenestrata;2372020;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Paraneetroplus maculicauda;Paraneetroplus maculicauda;2372045;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017
+Poecilia latipinna;Poecilia latipinna;5203752;NA;NA;Poeciliidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;dahruddin_et_al_2017
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;Poeciliidae;NA;NA;NA;NA;NA;NA;Indonesia;NA;NA;NA;NA;NA;freshwater;NA;NA;dahruddin_et_al_2017

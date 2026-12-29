@@ -1,0 +1,25 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Carassius auratus;Carassius auratus;4286942;NA;NA;Cyprinidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1946, 1947, 1971;1946;elias_et_al_2022
+Colossoma macropomum;Colossoma macropomum;2353152;NA;NA;Serrasalmidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1989;1989;elias_et_al_2022
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;Xenocyprididae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1979, 1999, 2016, 2018;1979;elias_et_al_2022
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;Cyprinidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1926, 1947, 1954, 2012, 2013;1926;elias_et_al_2022
+Hypostomus;Hypostomus sp;NA;NA;NA;Loricariidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1996;1996;elias_et_al_2022
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;Ictaluridae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1940;1940;elias_et_al_2022
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;Centrarchidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1960;1960;elias_et_al_2022
+Lepomis macrochirus;Lepomis macrochirus;2394503;NA;NA;Centrarchidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1954, 1974, 1976, 2002, 2005, 2012, 2013;1954;elias_et_al_2022
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;Centrarchidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1954, 1958, 1959, 1976, 1995, 2002, 2005, 2006, 2012, 2013, 2015;1954;elias_et_al_2022
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;Salmonidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1982;1982;elias_et_al_2022
+Oreochromis aureus;Oreochromis aureus;2372367;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1974, 2000, 2002, 2005, 2006;1974;elias_et_al_2022
+Oreochromis mossambicus;Oreochromis mossambicus;2372396;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1955, 1966, 1973, 2005, 2015;1955;elias_et_al_2022
+Oreochromis niloticus;Oreochromis niloticus;4285694;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1954, 1974, 1994, 2010, 2012;1954;elias_et_al_2022
+Oreochromis;Oreochromis sp;NA;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1989, 1990, 2000, 2004, 2012, 2013, 2015, 2016, 2017, 2018, 2019;1989;elias_et_al_2022
+Oreochromis urolepis;Oreochromis urolepis;4285689;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1974;1974;elias_et_al_2022
+Parachromis dovii;Parachromis dovii;5208207;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1974;1974;elias_et_al_2022
+Parachromis managuensis;Parachromis managuensis;5208202;NA;NA;Cichlidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1934, 1971, 1974, 1979, 1988, 1989, 1990, 1995, 1996, 1997, 1998, 2000, 2004, 2005, 2006, 2011, 2013, 2015, 2016, 2017, 2018, 2019;1934;elias_et_al_2022
+Piaractus brachypomus;Piaractus brachypomus;2353225;NA;NA;Serrasalmidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;2017;2017;elias_et_al_2022
+Poecilia reticulata;Poecilia reticulata;2350050;NA;NA;Poeciliidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;2006;2006;elias_et_al_2022
+Pomoxis nigromaculatus;Pomoxis nigromaculatus;2394526;NA;NA;Centrarchidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1958, 1976, 1996, 2005, 2012;1958;elias_et_al_2022
+Pterygoplichthys disjunctivus;Pterygoplichthys disjunctivus;2340003;NA;NA;Loricariidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;2011, 2012, 2014, 2017, 2018;2011;elias_et_al_2022
+Pterygoplichthys pardalis;Pterygoplichthys pardalis;2339971;NA;NA;Loricariidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;2011, 2012, 2014, 2018;2011;elias_et_al_2022
+Pterygoplichthys;Pterygoplichthys sp;NA;NA;NA;Loricariidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;2009, 2011, 2013, 2014, 2016, 2017, 2018, 2019;2009;elias_et_al_2022
+Salmo trutta;Salmo trutta;8215487;NA;NA;Salmonidae;NA;NA;NA;NA;NA;NA;Guatemala;NA;NA;NA;NA;NA;freshwater;1993;1993;elias_et_al_2022

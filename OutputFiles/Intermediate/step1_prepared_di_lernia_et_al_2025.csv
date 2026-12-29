@@ -1,0 +1,14 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;NA;NA;ES, FR, IT, NL, PT;NA;NA;NA;NA;NA;freshwater;2017;2017;di_lernia_et_al_2025
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;NA;NA;BE, CH, DE, DK, FR, HU, NL, PL, RO, SE, UK;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;NA;AT, BE, BG, CH, DE, DK, ES, FI, FR, HU, IE, IT, LT, NL, PL, RO, SE, UK;NA;NA;NA;NA;NA;freshwater;2017;2017;di_lernia_et_al_2025
+Gymnocoronis spilanthoides;Gymnocoronis spilanthoides;6063677;NA;NA;NA;NA;NA;NA;NA;NA;NA;HU, IT, NL, SE;NA;NA;NA;NA;NA;freshwater;2019;2019;di_lernia_et_al_2025
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;NA;NA;BE, CH, DE, DK, ES, FR, HU, IE, IT, NL, UK;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;NA;NA;AT, BE, CH, DE, FR, IE, IT, NL, PT, UK;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Ludwigia grandiflora;Ludwigia grandiflora;5421039;NA;NA;NA;NA;NA;NA;NA;NA;NA;AT, BE, CH, ES, FR, HU, IE, IT, NL, PT, UK;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;NA;NA;BE, ES, FR, IT, NL, PT;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;NA;NA;AT, BE, CH, DE, ES, FR, IE, IT, NL, PT, RO, UK;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;NA;NA;NA;NA;NA;NA;NA;NA;AT, BE, CH, DE, ES, FR, HU, NL, SE, UK;NA;NA;NA;NA;NA;freshwater;2017;2017;di_lernia_et_al_2025
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;NA;NA;BE, CH, DE, ES, FR, HR, IT, NL, PL, SE, SK, UK;NA;NA;NA;NA;NA;freshwater;2022;2022;di_lernia_et_al_2025
+Pontederia crassipes;Pontederia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;NA;BE, DE, ES, FR, HU, IT, NL, PL, PT, UK;NA;NA;NA;NA;NA;freshwater;2016;2016;di_lernia_et_al_2025
+Salvinia molesta;Salvinia molesta;5274863;NA;NA;NA;NA;NA;NA;NA;NA;NA;AT, BE, CH, DE, ES, FR, HU, IT, NL, PT;NA;NA;NA;NA;NA;freshwater;2019;2019;di_lernia_et_al_2025

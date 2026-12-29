@@ -1,0 +1,14 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;1927;1927;draga_et_al_2024
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2011;2011;draga_et_al_2024
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2009;2009;draga_et_al_2024
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;1990, 1993;1990;draga_et_al_2024
+Hygrophila polysperma;Hygrophila polysperma;5415355;NA;NA;NA;NA;NA;NA;NA;NA;asia;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2008;2008;draga_et_al_2024
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;1995;1995;draga_et_al_2024
+Lemna turionifera;Lemna turionifera;2867631;NA;NA;NA;NA;NA;NA;NA;NA;am, as;Poland;NA;NA;NA;NA;NA;freshwater;1994;1994;draga_et_al_2024
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2020;2020;draga_et_al_2024
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2007;2007;draga_et_al_2024
+Pontederia cordata;Pontederia cordata;2766030;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2021;2021;draga_et_al_2024
+Pontederia crassipes;Pontederia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2010;2010;draga_et_al_2024
+Salvinia molesta;Salvinia molesta;5274863;NA;NA;NA;NA;NA;NA;NA;NA;america;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2016;2016;draga_et_al_2024
+Vallisneria spiralis;Vallisneria spiralis;2865526;NA;NA;NA;NA;NA;NA;NA;NA;af, am,;Poland;NA;NA;NA;NA;NA;freshwater-terrestrial;2001;2001;draga_et_al_2024

@@ -1,0 +1,74 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Aedes albopictus;Aedes albopictus;1651430;NA;NA;NA;NA;NA;NA;NA;artropodos no crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Alburnus alburnus;Alburnus alburnus;2362925;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Alopochen aegyptiaca;Alopochen aegyptiaca;2498252;NA;NA;NA;NA;NA;NA;NA;aves;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;CEEEI_2023
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Ameiurus melas;Ameiurus melas;2340977;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;hongos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Branta canadensis;Branta canadensis;5232437;NA;NA;NA;NA;NA;NA;NA;aves;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Cherax destructor;Cherax destructor;4417558;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Chrysemys picta;Chrysemys picta;2443133;NA;NA;NA;NA;NA;NA;NA;reptiles;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Cordylophora caspia;Cordylophora caspia;2266009;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;CEEEI_2023
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Didymosphenia geminatum;Didymosphenia geminatum;8030069;NA;NA;NA;NA;NA;NA;NA;algas;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Dikerogammarus villosus;Dikerogammarus villosus;4315705;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Dreissena bugensis;Dreissena bugensis;2287073;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Duttaphrynus melanostictus;Duttaphrynus melanostictus;2422538;NA;NA;NA;NA;NA;NA;NA;anfibios;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Elodea canadensis;Elodea canadensis;NA;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Esox lucius;Esox lucius;2346633;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Fundulus heteroclitus;Fundulus heteroclitus;5712056;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Melanoides tuberculata;Melanoides tuberculata;4362965;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Mustela vison;Mustela vison;5218823;NA;NA;NA;NA;NA;NA;NA;mamiferos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;NA;mamiferos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Mytilopsis leucophaeata;Mytilopsis leucophaeata;2287076;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Nymphaea mexicana;Nymphaea mexicana;2882420;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;CEEEI_2023
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;NA;NA;NA;NA;NA;NA;mamiferos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Orconectes limosus;Orconectes limosus;8909595;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Oxyura jamaicensis;Oxyura jamaicensis;2498305;NA;NA;NA;NA;NA;NA;NA;aves;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Pacifastacus leniusculus;Pacifastacus leniusculus;2226990;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Paramisgurnus dabryanus;Paramisgurnus dabryanus;2368319;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Perca fluviatilis;Perca fluviatilis;8140485;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Potamocorbula amurensis;Potamocorbula amurensis;2288926;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;CEEEI_2023
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;CEEEI_2023
+Pseudorasbora parva;Pseudorasbora parva;2362868;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;NA;aves;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Pterois volitans;Pterois volitans;2334438;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;marine-freshwater;NA;NA;CEEEI_2023
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;NA;NA;NA;NA;NA;NA;NA;aves;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Rhithropanopeus harrisii;Rhithropanopeus harrisii;2227663;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Ricinus communis;Ricinus communis;5380041;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Rutilus rutilus;Rutilus rutilus;2359706;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;CEEEI_2023
+Sander lucioperca;Sander lucioperca;2382155;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Senecio inaequidens;Senecio inaequidens;3109086;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Silurus glanis;Silurus glanis;2337607;NA;NA;NA;NA;NA;NA;NA;peces;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Sinanodonta woodiana;Sinanodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;NA;invertebrados no artropodos;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Spartina alterniflora;Spartina alterniflora;9394776;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;CEEEI_2023
+Spartina densiflora;Spartina densiflora;9258547;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Spartina patens;Spartina patens;9478836;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;CEEEI_2023
+Spartium junceum;Spartium junceum;5355395;NA;NA;NA;NA;NA;NA;NA;flora;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Threskiornis aethiopicus;Threskiornis aethiopicus;2480764;NA;NA;NA;NA;NA;NA;NA;aves;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;NA;reptiles;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023
+Triops longicaudatus;Triops longicaudatus;2235060;NA;NA;NA;NA;NA;NA;NA;crustaceos;NA;Spain;NA;NA;NA;NA;NA;freshwater;NA;NA;CEEEI_2023
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;NA;anfibios;NA;Spain;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;CEEEI_2023

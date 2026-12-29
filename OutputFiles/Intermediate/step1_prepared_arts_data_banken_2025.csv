@@ -1,0 +1,521 @@
+AcceptedNameGBIF;OriginalNameDB;ID_GBIF;Kingdom;Order;Family;Phylum;Class;pathway;FunctionalGroup;Group;NativeRange;RecipientRange;RecipientRangeISO3;AffectedTaxa;Impact;Mechanisms;Impact_by_Mechanism;Habitat;ReportYear;EarliestReport;Source_Data
+Abramis brama;Abramis brama;9809222;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Acipenser baerii;Acipenser baerii;4287131;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Acipenser gueldenstaedtii;Acipenser gueldenstaedtii;2402129;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Acipenser ruthenus;Acipenser ruthenus;2402168;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Acipenser stellatus;Acipenser stellatus;2402159;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Acorus calamus;Acorus calamus;2873769;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Aedes albopictus;Aedes (Stegomyia);1651430;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Aedes japonicus;Aedes japonicus;1652212;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Aedes koreicus;Aedes koreicus;1652150;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Aegla platensis;Aegla platensis;4312488;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Aix galericulata;Aix galericulata;2498388;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Aix sponsa;Aix sponsa;2498387;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Alopochen aegyptiaca;Alopochen aegyptiaca;2498252;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Alternanthera philoxeroides;Alternanthera philoxeroides;3084923;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Alytes obstetricans;Alytes obstetricans;2426612;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Ameiurus melas;Ameiurus melas;2340977;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ameiurus nebulosus;Ameiurus nebulosus;2340989;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ammannia coccinea;Ammannia coccinea;3188711;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Amphibalanus improvisus;Amphibalanus improvisus;6467647;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Amynthas corticis;Amynthas corticis;2307610;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Anas bahamensis;Anas bahamensis;2498090;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Anas capensis;Anas capensis;2498094;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Anas erythrorhyncha;Anas erythrorhyncha;2498064;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Anas flavirostris;Anas flavirostris;2498065;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Anguilla japonica;Anguilla japonica;5213022;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Anguilla rostrata;Anguilla rostrata;5212956;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Anguillicoloides crassus;Anguillicoloides crassus;4346612;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Anser caerulescens;Anser caerulescens;2498167;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Anser canagicus;Anser canagicus;2498163;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Anser cygnoides;Anser cygnoides;2498034;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Anser indicus;Anser indicus;2498035;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Anser rossii;Anser rossii;2498161;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Aonyx cinereus;Aonyx cinereus;5218899;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Apalone spinifera;Apalone spinifera;2442680;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Aphanomyces astaci;Aphanomyces astaci;3202936;NA;NA;NA;NA;NA;NA;NA;sopper, det gule riket og bakterier;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Aponogeton distachyos;Aponogeton distachyos;5328593;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Arachnochium kulsiense;Arachnochium kulsiense;6456946;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Arachnochium mirabile;Arachnochium mirabile;6456948;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ardeola bacchus;Ardeola bacchus;2480907;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Arum italicum;Arum italicum;5330661;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Arum maculatum;Arum maculatum;5330580;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Arundo donax;Arundo donax;2703041;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Atractolytocestus huronensis;Atractolytocestus huronensis;4413919;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Atya gabonensis;Atya gabonensis;2223031;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Atyaephyra desmarestii;Atyaephyra desmarestii;4309705;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Atyoida pilipes;Atyoida pilipes;5863005;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Atyopsis moluccensis;Atyopsis moluccensis;5863069;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Austrominius modestus;Austrominius modestus;2115769;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Azolla filiculoides;Azolla filiculoides;2650107;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Babka gymnotrachelus;Babka gymnotrachelus;5788062;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Bacopa monnieri;Bacopa monnieri;3171169;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Barbatula barbatula;Barbatula barbatula;5204862;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Barbus barbus;Barbus barbus;5739539;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Batrachochytrium dendrobatidis;Batrachochytrium dendrobatidis;2627503;NA;NA;NA;NA;NA;NA;NA;sopper, det gule riket og bakterier;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Batrachochytrium salamandrivorans;Batrachochytrium salamandrivorans;7670473;NA;NA;NA;NA;NA;NA;NA;sopper, det gule riket og bakterier;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Bellamya chinensis;Bellamya chinensis;9738098;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Benthophilus durrelli;Benthophilus durrelli;2378887;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Benthophilus nudus;Benthophilus nudus;2378883;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Bithynia tentaculata;Bithynia (Bithynia);2299854;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Blicca bjoerkna;Blicca bjoerkna;2359471;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Boccardiella hamata;Boccardiella hamata;2320998;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Bombina orientalis;Bombina orientalis;2423441;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Branchiura sowerbyi;Branchiura sowerbyi;2308574;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Branta canadensis;Branta canadensis;5232437;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Branta hutchinsii;Branta hutchinsii;5232452;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Bubalus bubalis;Bubalus bubalis;7422937;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Bucephala albeola;Bucephala albeola;2498329;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Bulbostylis capillaris;Bulbostylis capillaris;5292341;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Butorides striata;Butorides striata;2480824;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Cabomba caroliniana;Cabomba caroliniana;2882443;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Cairina moschata;Cairina moschata;9751099;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Callinectes sapidus;Callinectes sapidus;2225646;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Callonetta leucophrys;Callonetta leucophrys;2498384;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Cambarellus chapalanus;Cambarellus chapalanus;2227441;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus diminutus;Cambarellus diminutus;2227427;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus montezumae;Cambarellus montezumae;2227437;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus ninae;Cambarellus ninae;2227428;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus patzcuarensis;Cambarellus patzcuarensis;2227438;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus puer;Cambarellus puer;2227434;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus schmitti;Cambarellus schmitti;2227440;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus shufeldtii;Cambarellus shufeldtii;2227429;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cambarellus texanus;Cambarellus texanus;2227435;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Canna indica;Canna indica;8034409;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Carassius auratus;Carassius auratus;4286942;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Carassius carassius;Carassius carassius;2366645;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Carassius gibelio;Carassius gibelio;2366634;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Caridina babaulti;Caridina babaulti;5863044;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina brachydactyla;Caridina brachydactyla;5863020;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina breviata;Caridina breviata;6454940;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina brevicarpalis;Caridina brevicarpalis;5863040;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina caerulea;Caridina caerulea;6455124;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina cantonensis;Caridina cantonensis;5863061;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina dennerli;Caridina dennerli;6454959;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina gracilirostris;Caridina gracilirostris;5178428;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina logemanni;Caridina logemanni;8468716;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina mariae;Caridina mariae;8452952;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina multidentata;Caridina multidentata;5863054;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina parvidentata;Caridina parvidentata;6455157;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina propinqua;Caridina propinqua;5178427;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina richtersi;Caridina richtersii;6455173;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina rubropunctata;Caridina rubropunctata;10893451;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina serratirostris;Caridina serratirostris;5799208;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina simoni;Caridina simoni;6454952;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina spinata;Caridina spinata;5863056;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caridina woltereckae;Caridina woltereckae;6455143;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Caspiobdella fadejewi;Caspiobdella fadejewi;2307856;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Castor canadensis;Castor canadensis;2439838;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Catostomus catostomus;Catostomus catostomus;4286868;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Catostomus commersonii;Catostomus commersonii;2359014;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cenchrus clandestinus;Cenchrus clandestinus;5828201;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Centella asiatica;Centella asiatica;3034128;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Ceratophrys ornata;Ceratophrys ornata;2424454;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Ceratophyllum submersum;Ceratophyllum submersum;2882404;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Cercopagis pengoi;Cercopagis pengoi;2234642;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Cercyon laminatus;Cercyon laminatus;1034447;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Ceylonthelphusa kandambyi;Ceylonthelphusa kandambyi;5790917;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Channa argus;Channa argus;4284921;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Chelicorophium curvispinum;Chelicorophium curvispinum;4314683;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Chelicorophium robustum;Chelicorophium robustum;6460946;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Chelicorophium sowinskyi;Chelicorophium sowinskyi;8439213;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Chelydra serpentina;Chelydra serpentina;2441905;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Cherax boesemani;Cherax boesemani;5789935;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax communis;Cherax communis;8822905;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax destructor;Cherax destructor;4417558;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax holthuisi;Cherax holthuisi;5789936;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax lorentzi;Cherax lorentzi;5789934;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax monticola;Cherax monticola;5789932;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax papuanus;Cherax papuanus;5789933;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax peknyi;Cherax peknyi;5789930;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax preissii;Cherax preissii;4648616;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax pulcher;Cherax pulcher;9227560;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax quadricarinatus;Cherax quadricarinatus;4648609;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Cherax snowden;Cherax snowden;8682286;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cherax tenuimanus;Cherax tenuimanus;4648604;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Chloephaga picta;Chloephaga picta;5232428;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Chrysemys picta;Chrysemys picta;2443133;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Clarias gariepinus;Clarias gariepinus;5202793;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Clupeonella tscharchalensis;Clupeonella tscharchalensis;5214541;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cobitis bilineata;Cobitis bilineata;2368222;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cobitis taenia;Cobitis taenia;2368185;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Corambe obscura;Corambe obscura;2291865;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;marine-freshwater;NA;NA;arts_data_banken_2025
+Corbicula fluminalis;Corbicula fluminalis;5189032;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Corbicula fluminea;Corbicula fluminea;8190231;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Cordylophora caspia;Cordylophora caspia;2266009;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Coregonus albula;Coregonus albula;2351027;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Coregonus lavaretus;Coregonus lavaretus;2351211;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Coregonus muksun;Coregonus muksun;2351196;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Coregonus peled;Coregonus peled;2351136;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Cornigerius maeoticus;Cornigerius maeoticus;4309237;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Cottus gobio;Cottus gobio;7807208;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cotula coronopifolia;Cotula coronopifolia;3112110;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Crangonyx floridanus;Crangonyx floridanus;2217983;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Crangonyx pseudogracilis;Crangonyx pseudogracilis;2217982;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Craspedacusta sowerbii;Craspedacusta sowerbyi;4408321;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Crassostrea gigas;Crassostrea gigas;7820753;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Crassula helmsii;Crassula helmsii;5362054;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Creaserinus fodiens;Creaserinus fodiens;9062851;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cryptopleurum subtile;Cryptopleurum subtile;1034244;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Ctenopharyngodon idella;Ctenopharyngodon idella;2362030;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cucumis melo;Cucumis melo;2874570;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cucurbita maxima;Cucurbita maxima;2874515;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Culaea inconstans;Culaea inconstans;2356556;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cygnus atratus;Cygnus atratus;2498344;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Cynodon dactylon;Cynodon dactylon;6109637;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cynops pyrrhogaster;Cynops pyrrhogaster;2431862;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cyperus alternifolius;Cyperus alternifolius;2714156;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Cyperus esculentus;Cyperus esculentus;2716226;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cyperus rotundus;Cyperus rotundus;2714818;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Cyprinus carpio;Cyprinus carpio;4286975;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Daphnia ambigua;Daphnia ambigua;2234836;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Daphnia lumholtzi;Daphnia lumholtzi;2234817;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Daphnia parvula;Daphnia parvula;2234831;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Dasya sessilis;Dasya sessilis;2659095;NA;NA;NA;NA;NA;NA;NA;alger;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Desdemona ornata;Desdemona ornata;5200151;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Desmocaris trispinosa;Desmocaris trispinosa;4310125;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Dikerogammarus aralychensis;Dikerogammarus aralychensis;6463381;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Dikerogammarus bispinosus;Dikerogammarus bispinosus;4315704;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Dikerogammarus haemobaphes;Dikerogammarus haemobaphes;4315703;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Dikerogammarus villosus;Dikerogammarus villosus;4315705;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Dohrniphora cornuta;Dohrniphora cornuta;1548900;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Dreissena bugensis;Dreissena bugensis;2287073;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Dreissena polymorpha;Dreissena polymorpha;2287072;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Echinocystis lobata;Echinocystis lobata;5331404;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Echinogammarus ischnus;Echinogammarus ischnus;4315713;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Echinogammarus trichiatus;Echinogammarus trichiatus;4417132;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Echinogammarus warpachowskyi;Echinogammarus warpachowskyi;4315708;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Egeria densa;Egeria densa;5329263;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Eichhornia crassipes;Eichhornia crassipes;2765942;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Elaphe schrenckii;Elaphe schrenckii;2458438;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Eleutherodactylus planirostris;Eleutherodactylus planirostris;2424089;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Elodea callitrichoides;Elodea callitrichoides;5329198;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Elodea nuttallii;Elodea nuttallii;5329212;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Emys orbicularis;Emys orbicularis;8909809;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Epidalea calamita;Epidalea calamita;2422507;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Eriocheir japonica;Eriocheir japonica;5863367;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Eriocheir sinensis;Eriocheir sinensis;2225776;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Esox lucius;Esox lucius;2346633;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Euryrhynchus amazoniensis;Euryrhynchus amazoniensis;6456608;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Evadne anonyx;Evadne anonyx;5716488;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Fascioloides magna;Fascioloides magna;2505826;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Faxonius immunis;Faxonius immunis;8930656;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Faxonius juvenilis;Faxonius juvenilis;8721209;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Faxonius limosus;Faxonius limosus;8909595;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Faxonius rusticus;Faxonius rusticus;8979506;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Faxonius virilis;Faxonius virilis;8971201;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ferrissia californica;Ferrissia californica;9520065;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ficopomatus enigmaticus;Ficopomatus enigmaticus;2327735;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Fundulus heteroclitus;Fundulus heteroclitus;5712056;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Gambusia affinis;Gambusia affinis;2350580;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Gambusia holbrooki;Gambusia holbrooki;2350570;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gammarus fasciatus;Gammarus fasciatus;2219837;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gammarus tigrinus;Gammarus tigrinus;2219863;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Geosesarma bicolor;Geosesarma bicolor;5974653;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Geosesarma tiomanicum;Geosesarma tiomanicum;5974706;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Glyceria maxima;Glyceria maxima;2705484;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Gmelinoides fasciatus;Gmelinoides fasciatus;8918476;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gobio gobio;Gobio gobio;4409628;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gobiosoma bosc;Gobiosoma bosc;5208832;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Grandidierella japonica;Grandidierella japonica;2219149;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Graptemys pseudogeographica;Graptemys pseudogeographica;9228211;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Groenlandia densa;Groenlandia densa;4009380;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gymnocoronis spilanthoides;Gymnocoronis spilanthoides;6063677;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Gyraulus parvus;Gyraulus parvus;2290996;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gyrodactylus nebulosus;Gyrodactylus nebulosus;9743926;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Gyrodactylus salaris;Gyrodactylus salaris;5233598;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer, marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Habrotrocha constricta;Habrotrocha constricta;1001263;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Haitia acuta;Haitia acuta;5189806;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Halerpestes cymbalaria;Halerpestes cymbalaria;3033443;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Halocaridina rubra;Halocaridina rubra;2223082;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Hedychium coronarium;Hedychium coronarium;7883492;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Heleobia australis;Heleobia australis;4963626;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Helminthotheca echioides;Helminthotheca echioides;3141855;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Helophorus porculus;Helophorus porculus;5745192;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Hemigrapsus sanguineus;Hemigrapsus sanguineus;2225772;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Hemigrapsus takanoi;Hemigrapsus takanoi;4382841;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Hemimysis anomala;Hemimysis anomala;2220312;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Heterochelamon tessellatum;Heterochelamon tessellatum;8701057;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Holcus lanatus;Holcus lanatus;2706164;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Hottonia palustris;Hottonia palustris;4006551;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Huso huso;Huso huso;2402105;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Hydrilla verticillata;Hydrilla verticillata;5329570;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Hydrochoerus hydrochaeris;Hydrochoerus hydrochaeris;5786666;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Hydrocotyle ranunculoides;Hydrocotyle ranunculoides;7978544;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Hydropotes inermis;Hydropotes inermis;2440931;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Hygrophila polysperma;Hygrophila polysperma;5415355;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Hypania invalida;Hypania invalida;5199161;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Hypophthalmichthys molitrix;Hypophthalmichthys molitrix;2362473;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Hypophthalmichthys nobilis;Hypophthalmichthys nobilis;2362486;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Ichthyosaura alpestris;Ichthyosaura alpestris;2431783;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Ictalurus punctatus;Ictalurus punctatus;5202520;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ictiobus niger;Ictiobus niger;2359079;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ipomoea aquatica;Ipomoea aquatica;2928525;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Jaera istri;Jaera (Jaera);5177089;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Juncus effusus;Juncus effusus;2701311;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Juncus tenuis;Juncus tenuis;2702084;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Katamysis warpachowskyi;Katamysis warpachowskyi;2221273;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Kellicottia bostoniensis;Kellicottia bostoniensis;1002572;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Khawia japonensis;Khawia japonensis;7010031;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Khawia sinensis;Khawia sinensis;4413920;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Knipowitschia longecaudata;Knipowitschia longecaudata;2375668;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Lagarosiphon major;Lagarosiphon major;2865565;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lancaris kumariae;Lancaris kumariae;6454847;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lemna japonica;Lemna japonica;2867611;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lemna minuta;Lemna minuta;2867614;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lemna turionifera;Lemna turionifera;2867631;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lepidothelphusa cognettii;Lepidothelphusa cognettii;5791112;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lepomis cyanellus;Lepomis cyanellus;2394494;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lepomis gibbosus;Lepomis gibbosus;2394486;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lepomis macrochirus;Lepomis macrochirus;2394503;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Leucaspius delineatus;Leucaspius delineatus;2362881;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Leuciscus cephalus;Leuciscus cephalus;2365685;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Leuciscus idus;Leuciscus idus;4409643;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ligictaluridus pricei;Ligictaluridus pricei;9696951;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Limnodrilus cervix;Limnodrilus cervix;2308541;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Limnomysis benedeni;Limnomysis benedeni;2220347;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Limnoperna fortunei;Limnoperna fortunei;5855350;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Limnopilos naiyanetri;Limnopilos naiyanetri;5973999;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Lithobates catesbeianus;Lithobates catesbeianus;2427091;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lithoglyphus naticoides;Lithoglyphus naticoides;5777912;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Longidorus macrosoma;Longidorus macrosoma;4554353;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lophodytes cucullatus;Lophodytes cucullatus;2498408;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Ludwigia grandiflora;Ludwigia grandiflora;5421039;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Ludwigia peploides;Ludwigia peploides;5420991;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lunularia cruciata;Lunularia cruciata;5286308;NA;NA;NA;NA;NA;NA;NA;moser;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lysichiton americanus;Lysichiton americanus;2869311;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Lysichiton camtschatcensis;Lysichiton camtschatcensis;2869301;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Macrobrachium agwi;Macrobrachium agwi;6457185;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium dayanum;Macrobrachium dayanum;2224763;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium dienbienphuense;Macrobrachium dienbienphuense;5863220;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium gracilirostre;Macrobrachium gracilirostre;2224744;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium idae;Macrobrachium idae;2224652;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium lanchesteri;Macrobrachium lanchesteri;2224668;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium pilimanus;Macrobrachium pilimanus;2224787;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrobrachium rosenbergii;Macrobrachium rosenbergii;2224546;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Macrobrachium scabriculum;Macrobrachium scabriculum;2224522;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Macrochelys temminckii;Macrochelys temminckii;5220318;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Mareca falcata;Mareca falcata;9480191;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Mareca sibilatrix;Mareca sibilatrix;9508460;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Marenzelleria arctia;Marenzelleria arctia;2321011;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Marenzelleria neglecta;Marenzelleria neglecta;2321010;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Marenzelleria viridis;Marenzelleria viridis;2321012;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Marisa cornuarietis;Marisa cornuarietis;2292586;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Marsilea quadrifolia;Marsilea quadrifolia;5274875;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Mauremys leprosa;Mauremys leprosa;2443341;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Melanoides tuberculata;Melanoides tuberculata;4362965;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Melinis repens;Melinis repens;2702504;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Menetus dilatatus;Menetus dilatatus;5189713;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Mesopodopsis slabberi;Mesopodopsis slabberi;2220955;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Metorchis bilis;Metorchis bilis;4415346;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Micropogonias undulatus;Micropogonias undulatus;2399874;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Micropterus dolomieu;Micropterus dolomieu;5211250;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Micropterus salmoides;Micropterus salmoides;2394563;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Mimosa pigra;Mimosa pigra;2969431;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Misgurnus anguillicaudatus;Misgurnus anguillicaudatus;2367919;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Misgurnus fossilis;Misgurnus fossilis;2367936;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Moraria sphagnicola;Moraria sphagnicola;4318331;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Morone americana;Morone americana;2394604;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Mulinia lateralis;Mulinia lateralis;2286388;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Mya arenaria;Mya arenaria;7791733;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Myocastor coypus;Myocastor coypus;4264680;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Myriophyllum aquaticum;Myriophyllum aquaticum;5361785;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Myriophyllum heterophyllum;Myriophyllum heterophyllum;5361762;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Myriophyllum quitense;Myriophyllum quitense;5361788;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Mytilopsis leucophaeata;Mytilopsis leucophaeata;2287076;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Mytilopsis sallei;Mytilopsis sallei;5189109;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;marine-freshwater;NA;NA;arts_data_banken_2025
+Najas graminea;Najas graminea;5329404;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Najas guadalupensis;Najas guadalupensis;5329293;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Najas minor;Najas minor;5329434;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Nasturtium microphyllum;Nasturtium microphyllum;9184619;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Nasturtium officinale;Nasturtium officinale;7701037;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Neocaridina davidi;Neocaridina davidi;11689892;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Neocaridina palmata;Neocaridina palmata;5862985;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Neogobius fluviatilis;Neogobius fluviatilis;2379105;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Neogobius melanostomus;Neogobius melanostomus;2379089;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Neogobius pallasi;Neogobius pallasi;2379080;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Neovison vison;Neovison vison;5218823;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Netta peposaca;Netta peposaca;2498181;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Nymphoides peltata;Nymphoides peltata;8810827;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Obesogammarus crassus;Obesogammarus crassus;4315742;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Obesogammarus obesus;Obesogammarus obesus;4417156;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oithona davisae;Oithona davisae;5166638;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oithona similis;Oithona similis;5166639;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Onchocleidus dispar;Onchocleidus dispar;4412446;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Oncorhynchus clarkii;Oncorhynchus clarkii;5711980;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oncorhynchus gorbuscha;Oncorhynchus gorbuscha;5204037;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oncorhynchus keta;Oncorhynchus keta;5204014;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oncorhynchus kisutch;Oncorhynchus kisutch;5204034;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oncorhynchus mykiss;Oncorhynchus mykiss;5204019;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Oncorhynchus nerka;Oncorhynchus nerka;5204039;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Oncorhynchus tshawytscha;Oncorhynchus tshawytscha;5204024;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Ondatra zibethicus;Ondatra zibethicus;5219858;NA;NA;NA;NA;NA;NA;NA;pattedyr;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Onoclea sensibilis;Onoclea sensibilis;2650903;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Orontium aquaticum;Orontium aquaticum;5330733;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Osmerus eperlanus;Osmerus eperlanus;2410854;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Osteopilus septentrionalis;Osteopilus septentrionalis;2428083;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Oxyura jamaicensis;Oxyura jamaicensis;2498305;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Pacifastacus leniusculus;Pacifastacus leniusculus;2226990;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Palaemon macrodactylus;Palaemon macrodactylus;2224970;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Paracaridina zijinica;Paracaridina zijinica;4309708;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Parachondrostoma toxostoma;Parachondrostoma toxostoma;2359289;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Paralongidorus maximus;Paralongidorus maximus;4554426;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Paramysis lacustris;Paramysis lacustris;2220142;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Parathelphusa bogorensis;Parathelphusa bogorensis;5790861;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Parathelphusa pantherina;Parathelphusa pantherina;5790840;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Paratya compressa;Paratya compressa;2223071;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Paspalum distichum;Paspalum distichum;2705622;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Pectinatella magnifica;Pectinatella magnifica;1003567;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pelecanus crispus;Pelecanus crispus;2480353;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Pelecanus onocrotalus;Pelecanus onocrotalus;2480350;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Pelecanus rufescens;Pelecanus rufescens;2480352;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Pelecus cultratus;Pelecus cultratus;2367038;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pelophylax bedriagae;Pelophylax bedriagae;2426640;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Pelophylax esculentus;Pelophylax esculentus;2426654;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Pelophylax kurtmuelleri;Pelophylax kurtmuelleri;2426650;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pelophylax ridibundus;Pelophylax ridibundus;2426661;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Penaeus aztecus;Penaeus aztecus;2223840;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Penilia avirostris;Penilia avirostris;2234729;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Perca fluviatilis;Perca fluviatilis;8140485;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Perccottus glenii;Perccottus glenii;2390064;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Petricolaria pholadiformis;Petricolaria pholadiformis;2287615;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Phoenicopterus chilensis;Phoenicopterus chilensis;2481110;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Phoenicopterus roseus;Phoenicopterus roseus;4352332;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Phoenicopterus ruber;Phoenicopterus ruber;9691034;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Phoxinus phoxinus;Phoxinus phoxinus;4409653;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pimephales promelas;Pimephales promelas;2367742;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pinus patula;Pinus patula;5285090;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Pistia stratiotes;Pistia stratiotes;2870583;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Planiliza haematocheila;Planiliza haematocheila;9377860;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Planorbarius corneus;Planorbarius corneus;2290946;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Planorbella duryi;Planorbella duryi;5189745;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Planorbis carinatus;Planorbis carinatus;5778419;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Platalea alba;Platalea alba;2480800;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Polypogon monspeliensis;Polypogon monspeliensis;5289917;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Polysiphonia senticulosa;Polysiphonia senticulosa;5277987;NA;NA;NA;NA;NA;NA;NA;alger;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pomacea canaliculata;Pomacea canaliculata;2292582;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pomacea maculata;Pomacea maculata;7532642;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pomoxis annularis;Pomoxis annularis;2394534;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pomoxis nigromaculatus;Pomoxis nigromaculatus;2394526;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pontastacus leptodactylus;Pontastacus leptodactylus;8946295;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pontederia cordata;Pontederia cordata;2766030;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Ponticola gorlap;Ponticola gorlap;5788058;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Ponticola kessleri;Ponticola kessleri;4285968;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pontogammarus maeoticus;Pontogammarus maeoticus;7392352;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pontogammarus robustoides;Pontogammarus robustoides;4315140;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Potamocorbula amurensis;Potamocorbula amurensis;2288926;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Potamodrilus fluviatilis;Potamodrilus fluviatilis;4411190;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton acutifolius;Potamogeton acutifolius;7361877;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton diversifolius;Potamogeton diversifolius;5301163;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton epihydrus;Potamogeton epihydrus;5301148;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton ferrugineus;Potamogeton ferrugineus;5642110;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton illinoensis;Potamogeton illinoensis;5301138;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton nodosus;Potamogeton nodosus;5301233;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Potamogeton schweinfurthii;Potamogeton schweinfurthii;5642195;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamogeton strictifolius;Potamogeton strictifolius;5301217;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamon fluviatile;Potamon fluviatile;8699970;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamon ibericum;Potamon ibericum;4417542;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Potamonautes lirrangensis;Potamonautes lirrangensis;11449736;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Potamopyrgus antipodarum;Potamopyrgus antipodarum;5192470;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Proasellus coxalis;Proasellus coxalis;2205951;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus acutus;Procambarus acutus;2227289;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus alleni;Procambarus alleni;2227203;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus braswelli;Procambarus braswelli;2227248;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus clarkii;Procambarus clarkii;2227300;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Procambarus cubensis;Procambarus cubensis;2227139;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus fallax;Procambarus fallax;2227309;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus llamasi;Procambarus llamasi;2227310;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus ouachitae;Procambarus ouachitae;2227194;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus paeninsulanus;Procambarus paeninsulanus;2227175;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus pubescens;Procambarus pubescens;2227254;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus spiculifer;Procambarus spiculifer;2227230;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus vazquezae;Procambarus vazquezae;5789994;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Procambarus versutus;Procambarus versutus;2227224;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Proterorhinus marmoratus;Proterorhinus marmoratus;2379235;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Proterorhinus semilunaris;Proterorhinus semilunaris;2379245;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pseudamphistomum truncatum;Pseudamphistomum truncatum;4345792;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Pseudodactylogyrus anguillae;Pseudodactylogyrus anguillae;4343706;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pseudodactylogyrus bini;Pseudodactylogyrus bini;4343705;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pseudodiaptomus forbesi;Pseudodiaptomus forbesi;2114770;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pseudopolydora paucibranchiata;Pseudopolydora paucibranchiata;2320993;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Pseudorasbora parva;Pseudorasbora parva;2362868;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pseudosuccinea columella;Pseudosuccinea columella;2291334;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Psittacula krameri;Psittacula krameri;2479226;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pycnonotus jocosus;Pycnonotus jocosus;2486151;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Pylodictis olivaris;Pylodictis olivaris;2341077;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Python molurus;Python molurus;2465369;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Rangia cuneata;Rangia cuneata;5188971;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Rhinella marina;Rhinella marina;5216933;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Rhithropanopeus harrisii;Rhithropanopeus harrisii;2227663;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Rhodeus amarus;Rhodeus amarus;2360842;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Rhodeus sericeus;Rhodeus sericeus;2360803;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ricciocarpos natans;Ricciocarpos natans;2688638;NA;NA;NA;NA;NA;NA;NA;moser;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Ricinus communis;Ricinus communis;5380041;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Romanogobio belingi;Romanogobio belingi;2360795;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Rotylenchus robustus;Rotylenchus robustus;2284117;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Rutilus rutilus;Rutilus rutilus;2359706;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sagittaria graminea;Sagittaria graminea;5329038;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Sagittaria latifolia;Sagittaria latifolia;5328909;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Salamandra salamandra;Salamandra salamandra;2431776;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Salmo trutta;Salmo trutta;8215487;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Salvelinus fontinalis;Salvelinus fontinalis;2351271;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Salvelinus namaycush;Salvelinus namaycush;2351327;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Salvinia adnata;Salvinia adnata;5274863;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Salvinia natans;Salvinia natans;5274858;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Sander lucioperca;Sander lucioperca;2382155;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sartoriana spinigera;Sartoriana spinigera;5790740;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Saururus cernuus;Saururus cernuus;5384932;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Sayamia bangkokensis;Sayamia bangkokensis;5791117;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Scardinius erythrophthalmus;Scardinius erythrophthalmus;2362635;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Schyzocotyle acheilognathi;Schyzocotyle acheilognathi;7758879;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Sebastes schlegelii;Sebastes schlegelii;2335435;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Senecio inaequidens;Senecio inaequidens;3109086;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Senna obtusifolia;Senna obtusifolia;2957408;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sesbania punicea;Sesbania punicea;2970728;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Setaria parviflora;Setaria parviflora;5289679;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sibirionetta formosa;Sibirionetta formosa;9235549;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Silurus glanis;Silurus glanis;2337607;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sinanodonta woodiana;Sinanodonta woodiana;4559541;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sinelobus vanhaareni;Sinelobus vanhaareni;7547256;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Spartina alterniflora;Spartina alterniflora;9394776;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Spartina anglica;Spartina anglica;9398259;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Spartina townsendii;Spartina xtownsendii;9393876;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Spartium junceum;Spartium junceum;5355395;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Spatula cyanoptera;Spatula cyanoptera;9345027;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Sphaeroma walkeri;Sphaeroma walkeri;5176589;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Spirometra mansoni;Spirometra mansoni;11112037;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Stenopelmus rufinasus;Stenopelmus rufinasus;1247584;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Stratiotes aloides;Stratiotes aloides;5329192;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;terrestrial-freshwater;NA;NA;arts_data_banken_2025
+Streblospio benedicti;Streblospio benedicti;2321343;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Syngnathus abaster;Syngnathus abaster;8056718;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Syntripsa matannensis;Syntripsa matannensis;5791017;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Tadorna ferruginea;Tadorna ferruginea;2498015;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Tadorna tadornoides;Tadorna tadornoides;2498007;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Tadorna variegata;Tadorna variegata;2498011;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial-marine;NA;NA;arts_data_banken_2025
+Taxodium distichum;Taxodium distichum;2684191;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Telmatogeton japonicus;Telmatogeton japonicus;1450317;NA;NA;NA;NA;NA;NA;NA;terrestriske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine-terrestrial;NA;NA;arts_data_banken_2025
+Tenuipedium palaemonoides;Tenuipedium palaemonoides;6456940;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Theodoxus danubialis;Theodoxus danubialis;4561966;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Threskiornis aethiopicus;Threskiornis aethiopicus;2480764;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Thymallus baicalensis;Thymallus baicalensis;5816794;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Tinca tinca;Tinca tinca;2362524;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Trachemys scripta;Trachemys scripta;2443002;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Trachycephalus resinifictrix;Trachycephalus resinifictrix;5217956;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Trapa natans;Trapa natans;3188757;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Triturus carnifex;Triturus carnifex;2431887;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Typha laxmannii;Typha laxmannii;5289503;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Umbra pygmaea;Umbra pygmaea;5203111;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Urnatella gracilis;Urnatella gracilis;2284723;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Urosalpinx cinerea;Urosalpinx cinerea;2304415;NA;NA;NA;NA;NA;NA;NA;marine invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater-marine;NA;NA;arts_data_banken_2025
+Valipora campylancristrota;Valipora campylancristrota;4412847;NA;NA;NA;NA;NA;NA;NA;rundormer og flatormer;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Vallisneria spiralis;Vallisneria spiralis;2865526;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Vimba vimba;Vimba vimba;2360504;NA;NA;NA;NA;NA;NA;NA;fisker;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Viviparus viviparus;Viviparus viviparus;5725685;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Wolffia arrhiza;Wolffia arrhiza;5330092;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Xanthocephalus xanthocephalus;Xanthocephalus xanthocephalus;2484195;NA;NA;NA;NA;NA;NA;NA;fugler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Xenopus laevis;Xenopus laevis;5217334;NA;NA;NA;NA;NA;NA;NA;amfibier og reptiler;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Xiphocaris elongata;Xiphocaris elongata;5862976;NA;NA;NA;NA;NA;NA;NA;limniske invertebrater;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Zantedeschia aethiopica;Zantedeschia aethiopica;2868827;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater;NA;NA;arts_data_banken_2025
+Zizania aquatica;Zizania aquatica;2703228;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Zizania latifolia;Zizania latifolia;10919373;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;freshwater-terrestrial;NA;NA;arts_data_banken_2025
+Zostera japonica;Zostera japonica;2863943;NA;NA;NA;NA;NA;NA;NA;karplanter;NA;Norway;NA;NA;NA;NA;NA;marine-freshwater;NA;NA;arts_data_banken_2025
